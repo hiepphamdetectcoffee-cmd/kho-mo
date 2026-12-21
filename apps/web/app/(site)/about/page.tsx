@@ -3,41 +3,33 @@ import { JsonLd } from "@/components/JsonLd";
 import { abs, breadcrumbSchema } from "@/lib/seo";
 import Link from "@/components/Link";
 
-export const metadata: Metadata = { alternates: { canonical: "/about" }, description: "How GetFoss finds, checks and lists free open-source apps from GitHub releases.", title: "About" };
+export const metadata: Metadata = { alternates: { canonical: "/about" }, description: "Kho Mở tìm, kiểm tra và giới thiệu app mã nguồn mở miễn phí từ bản phát hành GitHub như thế nào.", title: "Giới thiệu" };
 
 export default function About() {
   return (
     <article className="prose">
-      <JsonLd data={[{ "@context": "https://schema.org", "@type": "AboutPage", name: "About GetFoss", url: abs("/about") }, breadcrumbSchema([{ name: "Home", path: "/" }, { name: "About GetFoss", path: "/about" }])]} />
-      <h1>About GetFoss</h1>
-      <p className="lead">GetFoss is an app store for free and open-source software: one place to find and download apps for Android, iOS, Windows, macOS, Linux and the web.</p>
-
-      <h2>How it works</h2>
-      <p>GetFoss doesn’t host any files. Every day it scans public GitHub repositories, keeps the ones with an open-source license, and reads each project’s latest release to find installers for each platform. The Download button on every app is a direct link to that file on GitHub, so you always get the developer’s own build.</p>
-
-      <h2>What gets listed</h2>
+      <JsonLd data={[{ "@context": "https://schema.org", "@type": "AboutPage", name: "Giới thiệu Kho Mở", url: abs("/about") }, breadcrumbSchema([{ name: "Trang chủ", path: "/" }, { name: "Giới thiệu", path: "/about" }])]} />
+      <h1>Giới thiệu Kho Mở</h1>
+      <p className="lead">Kho Mở là kho app mã nguồn mở cho người Việt: một nơi để tìm và tải app miễn phí cho Android, iOS, Windows, macOS, Linux và web.</p>
+      <h2>Cách Kho Mở hoạt động</h2>
+      <p>Kho Mở không lưu trữ file cài đặt. Mỗi ngày hệ thống quét các kho mã công khai trên GitHub, giữ lại những dự án có giấy phép mã nguồn mở rõ ràng và đọc bản phát hành mới nhất để tìm file cài cho từng nền tảng. Nút Tải trên mỗi app dẫn thẳng về file đó trên GitHub, nên bạn luôn nhận bản chính thức của tác giả, không qua trung gian đóng gói lại.</p>
+      <h2>App nào được lên kho</h2>
       <ul>
-        <li>Public, non-archived, non-fork repositories with a recognised open-source license.</li>
-        <li>A published release with a file for the platform: <code>.apk</code>, <code>.ipa</code>, <code>.exe</code>/<code>.msi</code>, <code>.dmg</code>/<code>.pkg</code>, or <code>.AppImage</code>/<code>.deb</code>/<code>.rpm</code>/<code>.flatpak</code>/<code>.snap</code>.</li>
-        <li>Web apps are self-hosted projects, linked to their site or source.</li>
+        <li>Kho mã công khai, đang hoạt động, không phải bản sao (fork).</li>
+        <li>Có giấy phép mã nguồn mở được công nhận (MIT, Apache-2.0, GPL, BSD…).</li>
+        <li>Có bản phát hành tải được cho ít nhất một nền tảng, hoặc là ứng dụng web tự host.</li>
+        <li>Kho Mở loại bỏ app nhạy cảm: proxy/VPN, đọc truyện lậu, chặn quảng cáo, công cụ xâm nhập, torrent và tải nội dung lậu.</li>
       </ul>
-
-      <h2>Open source, by Setups Works</h2>
-      <p>GetFoss is itself open source (MIT) and is built and maintained by <a href="https://github.com/Setups-Works" target="_blank" rel="noopener noreferrer">Setups Works</a>. The code is on <a href="https://github.com/Setups-Works/getfoss" target="_blank" rel="noopener noreferrer">GitHub</a>: star it, file issues or send a pull request.</p>
-
-      <h2>List your open-source app</h2>
-      <p>Any open-source project can be listed. Publish a release with installable files, keep an open-source <code>LICENSE</code>, and add a topic such as <code>android</code>, <code>windows</code> or <code>self-hosted</code>. Not showing up yet? Use <Link href="/submit">Submit</Link> to check what’s missing and request a listing.</p>
-
-      <h2>A note on safety</h2>
-      <p>Listing doesn’t mean audited, and GetFoss never promises that an app is safe. Each app page says what was and wasn’t checked:</p>
+      <h2 id="tool-nha">Tool nhà Kho Mở</h2>
+      <p>Bên cạnh catalog mã nguồn mở, Kho Mở tự làm một số công cụ cho người Việt, ghi nhãn cam đất “Tool nhà Kho Mở” để phân biệt với app của tác giả khác:</p>
       <ul>
-        <li><b>Malware scan.</b> The main download for each platform is scanned with <a href="https://www.clamav.net" target="_blank" rel="noopener noreferrer">ClamAV</a>. It only recognises known malware and cannot open every installer format. A flagged project has its downloads withheld until somebody reviews it.</li>
-        <li><b>Fingerprint.</b> Results belong to the exact file, by its SHA-256. A new or replaced file shows as not scanned. The Android app also compares each download with GitHub’s fingerprint before installing it.</li>
-        <li><b>Vulnerabilities.</b> The security advisories the project has published on GitHub, and its <a href="https://scorecard.dev" target="_blank" rel="noopener noreferrer">OpenSSF Scorecard</a>, which rates development practices.</li>
+        <li><b>Nhà Sao Lưu</b> — sao lưu iPhone về máy tính Windows, dữ liệu nằm trong tay bạn. Sắp mở bán.</li>
+        <li><b>Chữ Tay Việt</b> — gõ chữ, ra vở viết tay: 16 font tay có dấu tiếng Việt, giấy ô ly, viết sai gạch sửa, xuất PNG/PDF. Dùng thử được ngay.</li>
       </ul>
-      <p>The checks are open source too: read the <a href="https://github.com/Setups-Works/getfoss/blob/main/apps/web/scripts/scan.ts" target="_blank" rel="noopener noreferrer">scanner</a> and the <a href="https://github.com/Setups-Works/getfoss/actions/workflows/scan.yml" target="_blank" rel="noopener noreferrer">scan runs</a>. GetFoss doesn’t review the apps’ source code, so check a project before installing anything.</p>
-
-      <p><Link href="/submit">Check whether your app is listed →</Link></p>
+      <p>App của tác giả khác được Kho Mở viết bài giới thiệu tiếng Việt sẽ ghi nhãn xanh lá “Kho Mở giới thiệu”.</p>
+      <h2>Nguồn gốc</h2>
+      <p>Kho Mở là bản tiếng Việt dựa trên <a href="https://github.com/Setups-Works/getfoss" target="_blank" rel="noreferrer">GetFoss</a> của Setups Works, giấy phép MIT. Tên, giao diện, nội dung tiếng Việt và bộ lọc của Kho Mở là phần riêng; thông báo bản quyền gốc được giữ nguyên trong mã nguồn.</p>
+      <p>Muốn app của bạn lên kho? Xem trang <Link href="/submit">Gửi app</Link>. Thấy thông tin sai? <Link href="/contact">Liên hệ</Link> với Kho Mở.</p>
     </article>
   );
 }

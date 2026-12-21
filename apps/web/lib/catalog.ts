@@ -3,6 +3,7 @@ import type { App } from "./github";
 import type { PlatformId } from "./platforms";
 import { autoCategories, isCategory, type CategoryId } from "./categories";
 import { runtime } from "./admin/runtime";
+import { isSensitive, VN_DESCRIPTIONS, VN_FEATURED } from "./vn";
 
 interface Catalog { generatedAt: string; apps: App[] }
 const catalog = raw as unknown as Catalog;
@@ -65,8 +66,8 @@ function visible(): App[] {
   const hidden = new Set(o.hidden.map(lc));
   const out: App[] = [];
   for (const a of catalogEverything()) {
-    if (hidden.has(lc(a.fullName)) || isBlocked(a.fullName)) continue;
-    const d = o.descriptions[a.fullName];
+    if (hidden.has(lc(a.fullName)) || isBlocked(a.fullName) || isSensitive(a)) continue;
+    const d = o.descriptions[a.fullName] ?? VN_DESCRIPTIONS[a.fullName];
     const app = d ? { ...a, description: d } : a;
     out.push({ ...app, categories: categoriesOf(app) });
   }
@@ -78,7 +79,8 @@ export const catalogAll = visible;
 /** Editor's picks, in the admin's chosen order. */
 export function catalogFeatured(n = 8): App[] {
   const v = visible();
-  return runtime().o.featured.map((f) => v.find((a) => lc(a.fullName) === lc(f))).filter((a): a is App => !!a).slice(0, n);
+  const chosen = runtime().o.featured.length ? runtime().o.featured : VN_FEATURED;
+  return chosen.map((f) => v.find((a) => lc(a.fullName) === lc(f))).filter((a): a is App => !!a).slice(0, n);
 }
 
 /** Apps with an active paid placement (labelled Sponsored). */

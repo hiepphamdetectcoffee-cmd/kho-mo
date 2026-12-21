@@ -5,9 +5,10 @@ import { useState } from "react";
 import { Icon } from "./Icon";
 
 export const LogoMark = ({ size = 36 }: { size?: number }) => (
-  <svg className="i" viewBox="0 0 24 24" style={{ width: size, height: size, strokeWidth: 2.2, color: "var(--accent)" }}>
-    <rect x="3" y="3" width="18" height="18" rx="5" />
-    <path d="M8 9.5h8M8 14.5h5" />
+  <svg className="i" viewBox="0 0 24 24" style={{ width: size, height: size, strokeWidth: 2, color: "var(--accent)" }} aria-hidden="true">
+    <path d="M3 9.5 12 5l9 4.5" />
+    <path d="M4.5 9.5v9A1.5 1.5 0 0 0 6 20h12a1.5 1.5 0 0 0 1.5-1.5v-9" />
+    <path d="M4.5 13.5h15" />
   </svg>
 );
 
@@ -17,10 +18,10 @@ const ITEMS = [
   { href: "/platform/windows", icon: "windows", label: "Windows" },
   { href: "/platform/macos", icon: "macos", label: "macOS" },
   { href: "/platform/linux", icon: "linux", label: "Linux" },
-  { href: "/platform/web", icon: "web", label: "Web" },
-  { href: "/command-line", icon: "terminal", label: "Command line" },
-  { href: "/agent-skills", icon: "sparkle", label: "AI agent skills" },
-  { href: "/guides", icon: "book", label: "Guides" },
+  { href: "/platform/web", icon: "web", label: "Web tự host" },
+  { href: "/command-line", icon: "terminal", label: "Dòng lệnh" },
+  { href: "/agent-skills", icon: "sparkle", label: "Kỹ năng AI agent" },
+  { href: "/guides", icon: "book", label: "Hướng dẫn" },
 ];
 
 export function Sidebar() {
@@ -29,16 +30,16 @@ export function Sidebar() {
   const on = (p: string) => path === p;
   return (
     <aside className="side">
-      <Link className="brand" href="/" aria-label="GetFoss home">
+      <Link className="brand" href="/" aria-label="Kho Mở — trang chủ">
         <LogoMark />
-        <span className="brand-t" translate="no">Get<b>Foss</b></span>
+        <span className="brand-t" translate="no">Kho <b>Mở</b></span>
       </Link>
-      <nav aria-label="Platforms">
-        <Link href="/" className={"nav-i" + (on("/") ? " active" : "")}><Icon n="home" /><span className="lbl">Discover</span></Link>
+      <nav aria-label="Nền tảng">
+        <Link href="/" className={"nav-i" + (on("/") ? " active" : "")}><Icon n="home" /><span className="lbl">Khám phá</span></Link>
 
         {/* desktop: expandable Mobile group */}
         <button className={"nav-i desk" + (mob ? " open" : "")} onClick={() => setMob(!mob)} aria-expanded={mob}>
-          <Icon n="mobile" /><span className="lbl">Mobile</span><span className="ch"><Icon n="chevron" size={20} /></span>
+          <Icon n="mobile" /><span className="lbl">Di động</span><span className="ch"><Icon n="chevron" size={20} /></span>
         </button>
         <div className={"sub desk" + (mob ? " open" : "")}>
           <Link href="/platform/android" className={on("/platform/android") ? "active" : ""}>Android</Link>
@@ -55,12 +56,12 @@ export function Sidebar() {
             <Icon n={it.icon} /><span className="lbl">{it.label}</span>
           </Link>
         ))}
-        <Link href="/categories" className={"nav-i" + (on("/categories") ? " active" : "")}><Icon n="fa-list" /><span className="lbl">Categories</span></Link>
-        <Link href="/get-app?download=1" className={"nav-i get" + (on("/get-app") ? " active" : "")}><Icon n="download" /><span className="lbl">Download app</span></Link>
-        <Link href="/sponsor" className={"nav-i sponsor-nav" + (on("/sponsor") ? " active" : "")}><Icon n="heart" /><span className="lbl">Sponsor</span></Link>
+        <Link href="/categories" className={"nav-i" + (on("/categories") ? " active" : "")}><Icon n="fa-list" /><span className="lbl">Danh mục</span></Link>
+        <Link href="/get-app?download=1" className={"nav-i get" + (on("/get-app") ? " active" : "")}><Icon n="download" /><span className="lbl">Tải app Kho Mở</span></Link>
+        <Link href="/sponsor" className={"nav-i sponsor-nav" + (on("/sponsor") ? " active" : "")}><Icon n="heart" /><span className="lbl">Tài trợ</span></Link>
       </nav>
       <div className="foot">
-        <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a> , <Link href="/guides">Guides</Link> , <Link href="/about">About</Link> , <Link href="/privacy">Privacy</Link> , <Link href="/terms">Terms</Link> , <Link href="/contact">Contact</Link> , <Link href="/submit">Submit an app</Link> , <Link href="/sponsor">Sponsor</Link>
+        <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a> , <Link href="/guides">Hướng dẫn</Link> , <Link href="/about">Giới thiệu</Link> , <Link href="/privacy">Riêng tư</Link> , <Link href="/terms">Điều khoản</Link> , <Link href="/contact">Liên hệ</Link> , <Link href="/submit">Gửi app</Link> , <Link href="/sponsor">Tài trợ</Link>
       </div>
     </aside>
   );

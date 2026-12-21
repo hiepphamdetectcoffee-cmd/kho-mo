@@ -106,8 +106,8 @@ export function Header({ repo }: { repo?: string }) {
           onChange={(e) => { setQ(e.target.value); setOpen(true); }}
           onFocus={() => setOpen(true)}
           onKeyDown={onKey}
-          placeholder="Search open-source apps"
-          aria-label="Search"
+          placeholder="Tìm app mã nguồn mở…"
+          aria-label="Tìm kiếm"
           aria-expanded={showList}
           aria-controls="suggest"
           autoComplete="off"
@@ -134,7 +134,7 @@ export function Header({ repo }: { repo?: string }) {
             ))}
             <li>
               <button type="submit" className="all">
-                <Icon n="search" size={18} /> Search all for “{q.trim()}”
+                <Icon n="search" size={18} /> Tìm tất cả với “{q.trim()}”
               </button>
             </li>
           </ul>

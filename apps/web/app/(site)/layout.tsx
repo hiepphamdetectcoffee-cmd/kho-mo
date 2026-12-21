@@ -10,6 +10,7 @@ import { Analytics } from "@/components/Analytics";
 import { StarPrompt } from "@/components/StarPrompt";
 import { Translator } from "@/components/Translator";
 import { SponsorBar } from "@/components/SponsorBar";
+import { CookieConsent } from "@/components/CookieConsent";
 
 export default async function SiteLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -21,10 +22,11 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
         <Header repo={SITE.repo || undefined} />
         {children}
         <footer className="site-foot">
-          <Link href="/categories">Categories</Link><Link href="/get-app?download=1">Get the app</Link><Link href="/submit">Submit an app</Link><Link href="/sponsor">Sponsor</Link><Link href="/about">About</Link><Link href="/privacy">Privacy policy</Link><Link href="/terms">Terms</Link><Link href="/refund">Refund policy</Link><Link href="/contact">Contact</Link>
+          <Link href="/categories">Danh mục</Link><Link href="/submit">Gửi app</Link><Link href="/sponsor">Tài trợ</Link><Link href="/about">Giới thiệu</Link><Link href="/privacy">Chính sách riêng tư</Link><Link href="/terms">Điều khoản</Link><Link href="/contact">Liên hệ</Link><span>Kho Mở là bản tiếng Việt dựa trên GetFoss (MIT) của Setups Works.</span>
         </footer>
       </main>
       <MobileNav />
+      <CookieConsent />
       <ToTop />
       <Translator />
       <Analytics />

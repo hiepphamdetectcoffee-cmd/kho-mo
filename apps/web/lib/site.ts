@@ -1,14 +1,10 @@
-/** Fill these in before launch. Empty values are hidden from the UI. */
+/** Kho Mở — fork tiếng Việt của GetFoss (MIT, Setups Works). Giữ thông báo bản quyền gốc trong LICENSE. */
 export const SITE = {
-  name: "GetFoss",
-  /** Public origin, no trailing slash. Set NEXT_PUBLIC_SITE_URL in production (used by sitemap, canonicals, schema). */
-  url: (process.env.NEXT_PUBLIC_SITE_URL ?? (process.env.NODE_ENV === "production" ? "https://getfoss.space" : "http://localhost:3000")).replace(/\/$/, ""),
-  tagline: "Free and open-source apps for Android, iOS, Windows, macOS, Linux and the web",
-  /** e.g. "https://github.com/your-org/getfoss": enables the "open an issue" links */
+  name: "Kho Mở",
+  url: (process.env.NEXT_PUBLIC_SITE_URL ?? (process.env.NODE_ENV === "production" ? "https://khomo.vn" : "http://localhost:3000")).replace(/\/$/, ""),
+  tagline: "Kho app mã nguồn mở cho người Việt",
   repo: "https://github.com/Setups-Works/getfoss",
-  /** public contact address */
-  email: "nitheeraj1@gmail.com",
-  updated: "15 December 2026",
-  /** Products built by Setups Works / its maintainers: always in the sitemap, even before they meet the catalog's star bar. */
-  products: ["Setups-Works/Naazhi", "nitheeshdr/AI-Expense-Tracker-App"],
+  email: "",
+  updated: "21 tháng 12 năm 2026",
+  products: [] as string[],
 };

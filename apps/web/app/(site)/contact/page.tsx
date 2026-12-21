@@ -2,39 +2,22 @@ import type { Metadata } from "next";
 import { JsonLd } from "@/components/JsonLd";
 import { abs, breadcrumbSchema } from "@/lib/seo";
 import Link from "@/components/Link";
-import { SITE } from "@/lib/site";
 
-export const metadata: Metadata = { alternates: { canonical: "/contact" }, description: "Report a wrong download, a missing app or ask for removal.", title: "Contact" };
+export const metadata: Metadata = { alternates: { canonical: "/contact" }, description: "Báo link tải sai, app còn thiếu, hoặc yêu cầu gỡ app khỏi Kho Mở.", title: "Liên hệ" };
 
 export default function Contact() {
   return (
     <article className="prose">
-      <JsonLd data={[{ "@context": "https://schema.org", "@type": "ContactPage", name: "Contact", url: abs("/contact") }, breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Contact", path: "/contact" }])]} />
-      <h1>Contact</h1>
-      <p className="lead">Found a wrong download, a missing app, or want an app removed? Tell us.</p>
-
-      <div className="contact-grid">
-        {SITE.repo && (
-          <a className="card pad" href={`${SITE.repo}/issues/new`} target="_blank" rel="noreferrer">
-            <b>Open an issue</b><span>Best for bugs, wrong listings and feature ideas.</span>
-          </a>
-        )}
-        {SITE.email && (
-          <a className="card pad" href={`mailto:${SITE.email}`}>
-            <b>Email</b><span>{SITE.email}</span>
-          </a>
-        )}
-        <Link className="card pad" href="/submit">
-          <b>Add or check an app</b><span>See if your repo qualifies, and why not if it doesn’t.</span>
-        </Link>
-      </div>
-
-      {!SITE.repo && !SITE.email && (
-        <p className="note-box">Contact details haven’t been configured yet. Set <code>repo</code> and <code>email</code> in <code>lib/site.ts</code>.</p>
-      )}
-
-      <h2>Removal requests</h2>
-      <p>GetFoss only links to public GitHub releases. To stop an app being listed, make the repository private, archive it, or remove the release files, and the next daily refresh drops it. For anything else, get in touch.</p>
+      <JsonLd data={[{ "@context": "https://schema.org", "@type": "ContactPage", name: "Liên hệ", url: abs("/contact") }, breadcrumbSchema([{ name: "Trang chủ", path: "/" }, { name: "Liên hệ", path: "/contact" }])]} />
+      <h1>Liên hệ</h1>
+      <p className="lead">Thấy link tải sai, app còn thiếu, hoặc muốn gỡ một app khỏi kho? Cho Kho Mở biết.</p>
+      <ul>
+        <li><b>Link tải sai hoặc app lỗi thời</b>: gửi tên app và link trang app trên Kho Mở.</li>
+        <li><b>App của bạn chưa lên kho</b>: kiểm tra điều kiện ở trang <Link href="/submit">Gửi app</Link> trước.</li>
+        <li><b>Yêu cầu gỡ app</b>: nếu bạn là tác giả và không muốn app xuất hiện trên Kho Mở, gửi kèm link kho mã để xác minh.</li>
+        <li><b>Tài trợ / quảng cáo</b>: xem trang <Link href="/sponsor">Tài trợ</Link>.</li>
+      </ul>
+      <p>Kho Mở là dự án nhỏ, phản hồi có thể chậm vài ngày. Cảm ơn bạn đã giúp kho sạch và đúng.</p>
     </article>
   );
 }

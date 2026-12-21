@@ -43,7 +43,7 @@ async function scorecard(repo: string): Promise<Security["scorecard"]> {
   const hit = cacheGet(key);
   if (hit && Date.now() - hit.at < 86_400_000) return JSON.parse(hit.body);
   try {
-    const res = await fetch(`https://api.securityscorecards.dev/projects/github.com/${repo}`, { ...FRESH, signal: AbortSignal.timeout(3000) });
+    const res = await fetch(`https://api.securityscorecards.dev/projects/github.com/${repo}`, { next: { revalidate: 86400 }, signal: AbortSignal.timeout(3000) });
     if (!res.ok && res.status !== 404) return hit ? JSON.parse(hit.body) : null;
     const j = res.ok ? ((await res.json()) as { score?: number; date?: string }) : null;
     const value = j && typeof j.score === "number" && j.score >= 0 ? { score: j.score, date: (j.date ?? "").slice(0, 10), url: `https://scorecard.dev/viewer/?uri=github.com/${repo}` } : null;

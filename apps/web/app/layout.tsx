@@ -7,21 +7,20 @@ export const viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: [{ media: "(prefers-color-scheme: light)", color: "#ffffff" }, { media: "(prefers-color-scheme: dark)", color: "#0b0b0f" }],
+  themeColor: [{ media: "(prefers-color-scheme: light)", color: "#f7f3ea" }, { media: "(prefers-color-scheme: dark)", color: "#171512" }],
 } as const;
 
 const base: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: { default: "GetFoss: free and open-source apps", template: "%s — GetFoss" },
-  description: "Discover and download free, open-source apps for Android, iOS, Windows, macOS, Linux and the web. Direct download links from each project's GitHub releases.",
+  title: { default: "Kho Mở: kho app mã nguồn mở cho người Việt", template: "%s — Kho Mở" },
+  description: "Khám phá và tải app mã nguồn mở miễn phí cho Android, iOS, Windows, macOS, Linux và web. Nút tải dẫn thẳng về bản phát hành chính thức của tác giả trên GitHub.",
   applicationName: SITE.name,
-  keywords: ["open source apps", "free software", "FOSS", "Android APK", "Windows apps", "macOS apps", "Linux apps", "self-hosted", "GitHub releases", "app store"],
-  alternates: { canonical: "/", types: { "application/rss+xml": [{ url: "/feed.xml", title: "GetFoss: recently updated apps" }] } },
-  authors: [{ name: "Nitheesh Rajendran", url: "https://github.com/nitheeshdr" }, { name: "Setups Works", url: "https://github.com/Setups-Works" }],
-  creator: "Setups Works",
-  publisher: "Setups Works",
+  keywords: ["app mã nguồn mở", "phần mềm miễn phí", "FOSS", "Android APK", "app Windows", "app macOS", "app Linux", "tự host", "GitHub releases", "kho app"],
+  alternates: { canonical: "/", types: { "application/rss+xml": [{ url: "/feed.xml", title: "Kho Mở: app mới cập nhật" }] } },
+  creator: "Kho Mở",
+  publisher: "Kho Mở",
   formatDetection: { telephone: false, email: false, address: false },
-  openGraph: { type: "website", siteName: SITE.name, locale: "en_US", url: "/", images: ["/og.png"] },
+  openGraph: { type: "website", siteName: SITE.name, locale: "vi_VN", url: "/", images: ["/og.png"] },
   twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   category: "technology",
@@ -44,7 +43,7 @@ const themeScript = `try{var t=localStorage.getItem('theme')||(matchMedia('(pref
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" data-theme="light" suppressHydrationWarning>
+    <html lang="vi" data-theme="light" suppressHydrationWarning>
       <head><script dangerouslySetInnerHTML={{ __html: themeScript }} /></head>
       <body>{children}</body>
     </html>

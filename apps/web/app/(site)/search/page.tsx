@@ -14,7 +14,7 @@ export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ searchParams }: { searchParams: Promise<Sp> }): Promise<Metadata> {
   const { q } = await searchParams;
-  return { title: q ? `Search: ${q}` : "Search", robots: { index: false, follow: true } };
+  return { title: q ? `Tìm kiếm: ${q}` : "Tìm kiếm", robots: { index: false, follow: true } };
 }
 
 type Sp = { q?: string; type?: string; platform?: string };
@@ -73,7 +73,7 @@ export default async function Search({ searchParams }: { searchParams: Promise<S
 
       {(type === "all" || type === "apps") && (
         <div className="res-sec">
-          {type === "all" && <h3 className="res-h">Apps</h3>}
+          {type === "all" && <h3 className="res-h">Ứng dụng</h3>}
           <Grid apps={appHits} platform={platform} empty={noneText(platform ? `${platform} apps` : "apps")} />
           {type === "all" && appHits.length >= 12 && (
             <p style={{ marginTop: 12 }}><Link className="link" href={`/search?q=${encodeURIComponent(q)}&type=apps`}>See all apps →</Link></p>
@@ -83,7 +83,7 @@ export default async function Search({ searchParams }: { searchParams: Promise<S
 
       {(type === "all" || type === "devs") && (devs.length > 0 || type === "devs") && (
         <div className="res-sec">
-          {type === "all" && <h3 className="res-h">Developers</h3>}
+          {type === "all" && <h3 className="res-h">Nhà phát triển</h3>}
           <DevGrid devs={devs} empty={`No developers found for “${q}”.`} />
         </div>
       )}

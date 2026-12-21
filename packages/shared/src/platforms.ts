@@ -16,7 +16,7 @@ export const PLATFORMS: Record<PlatformId, Platform> = {
   windows: { id: "windows", label: "Windows", topics: ["windows-app", "windows"], minStars: 500, asset: /(\.exe|\.msi|\.msix|win(dows)?[-_.]?.*\.zip)$/i },
   macos: { id: "macos", label: "macOS", topics: ["macos-app", "macos"], minStars: 500, asset: /(\.dmg|\.pkg|(mac|darwin|osx).*\.zip)$/i },
   linux: { id: "linux", label: "Linux", topics: ["linux-app", "linux"], minStars: 500, asset: /(\.appimage|\.deb|\.rpm|\.flatpak|\.snap|linux.*\.tar\.(gz|xz))$/i },
-  web: { id: "web", label: "Web apps", topics: ["self-hosted"], minStars: 1500, asset: /^$/ },
+  web: { id: "web", label: "Web tự host", topics: ["self-hosted"], minStars: 1500, asset: /^$/ },
 };
 
 export const PLATFORM_ORDER: PlatformId[] = ["android", "ios", "windows", "macos", "linux", "web"];
