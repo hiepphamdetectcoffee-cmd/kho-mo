@@ -57,11 +57,11 @@ export function Sidebar() {
           </Link>
         ))}
         <Link href="/categories" className={"nav-i" + (on("/categories") ? " active" : "")}><Icon n="fa-list" /><span className="lbl">Danh mục</span></Link>
-        <Link href="/get-app?download=1" className={"nav-i get" + (on("/get-app") ? " active" : "")}><Icon n="download" /><span className="lbl">Tải app Repo Xịn</span></Link>
-        <Link href="/sponsor" className={"nav-i sponsor-nav" + (on("/sponsor") ? " active" : "")}><Icon n="heart" /><span className="lbl">Tài trợ</span></Link>
+        <Link href="/get-app" className={"nav-i get" + (on("/get-app") ? " active" : "")}><Icon n="download" /><span className="lbl">Repo Xịn trên web</span></Link>
+        <Link href="/sponsor" className={"nav-i sponsor-nav" + (on("/sponsor") ? " active" : "")}><Icon n="heart" /><span className="lbl">Quảng cáo</span></Link>
       </nav>
       <div className="foot">
-        <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a> , <Link href="/guides">Hướng dẫn</Link> , <Link href="/about">Giới thiệu</Link> , <Link href="/privacy">Riêng tư</Link> , <Link href="/terms">Điều khoản</Link> , <Link href="/contact">Liên hệ</Link> , <Link href="/submit">Gửi app</Link> , <Link href="/sponsor">Tài trợ</Link>
+        <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a> , <Link href="/guides">Hướng dẫn</Link> , <Link href="/about">Giới thiệu</Link> , <Link href="/privacy">Riêng tư</Link> , <Link href="/terms">Điều khoản</Link> , <Link href="/contact">Liên hệ</Link> , <Link href="/submit">Gửi app</Link> , <Link href="/sponsor">Quảng cáo</Link>
       </div>
     </aside>
   );

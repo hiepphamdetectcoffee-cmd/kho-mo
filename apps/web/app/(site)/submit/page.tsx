@@ -3,14 +3,14 @@ import { JsonLd } from "@/components/JsonLd";
 import { abs, breadcrumbSchema } from "@/lib/seo";
 import { SubmitChecker } from "@/components/SubmitChecker";
 
-export const metadata: Metadata = { alternates: { canonical: "/submit" }, description: "Kiểm tra kho mã GitHub của bạn có đủ điều kiện lên Kho Mở tự động hay không.", title: "Gửi app" };
+export const metadata: Metadata = { alternates: { canonical: "/submit" }, description: "Kiểm tra kho mã GitHub của bạn có đủ điều kiện lên Repo Xịn tự động hay không.", title: "Gửi app" };
 
 export default function Submit() {
   return (
     <article className="prose">
       <JsonLd data={[{ "@context": "https://schema.org", "@type": "WebPage", name: "Gửi app", url: abs("/submit") }, breadcrumbSchema([{ name: "Trang chủ", path: "/" }, { name: "Gửi app", path: "/submit" }])]} />
       <h1>Gửi app</h1>
-      <p className="lead">Không cần điền biểu mẫu: Kho Mở tự tìm app trên GitHub mỗi ngày. Dán kho mã của bạn để xem có đủ điều kiện không.</p>
+      <p className="lead">Không cần điền biểu mẫu: Repo Xịn tự tìm app trên GitHub mỗi ngày. Dán kho mã của bạn để xem có đủ điều kiện không.</p>
       <SubmitChecker />
       <h2>Điều kiện lên kho</h2>
       <ul>

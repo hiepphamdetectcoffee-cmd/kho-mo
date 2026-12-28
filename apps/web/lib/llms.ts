@@ -16,7 +16,7 @@ export function llmsTxt(): string {
     "",
     `> ${SITE.tagline}. ${apps.length.toLocaleString("en")} apps with direct download links taken from each project's own GitHub releases. Every app is open source; no account needed.`,
     "",
-    "GetFoss lists apps found on GitHub. Each app page has the latest version, license, release notes, per-platform direct downloads and, for command-line tools, copyable install commands.",
+    "Repo Xịn lists open-source apps found on GitHub for Vietnamese users. Each app page has the latest version, license, release notes, per-platform direct downloads and, for command-line tools, copyable install commands.",
     "",
     "## Browse",
     ...PLATFORM_ORDER.map((id) => `- [${PLATFORMS[id].label}](${abs(`/platform/${id}`)}): open-source ${id === "web" ? "web and self-hosted" : PLATFORMS[id].label} apps, most-starred first`),

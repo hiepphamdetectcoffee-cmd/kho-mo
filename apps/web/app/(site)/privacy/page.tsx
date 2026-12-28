@@ -4,18 +4,18 @@ import { JsonLd } from "@/components/JsonLd";
 import { abs, breadcrumbSchema } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 
-export const metadata: Metadata = { alternates: { canonical: "/privacy" }, description: "Kho Mở thu thập gì, bên thứ ba nào liên quan, cookie và quảng cáo hoạt động ra sao.", title: "Chính sách riêng tư" };
+export const metadata: Metadata = { alternates: { canonical: "/privacy" }, description: "Repo Xịn thu thập gì, bên thứ ba nào liên quan, cookie và quảng cáo hoạt động ra sao.", title: "Chính sách riêng tư" };
 
 export default function Privacy() {
   return (
     <article className="prose">
       <JsonLd data={[{ "@context": "https://schema.org", "@type": "WebPage", name: "Chính sách riêng tư", url: abs("/privacy") }, breadcrumbSchema([{ name: "Trang chủ", path: "/" }, { name: "Chính sách riêng tư", path: "/privacy" }])]} />
       <h1>Chính sách riêng tư</h1>
-      <p className="lead">Kho Mở không cần tài khoản. Cập nhật lần cuối {SITE.updated}.</p>
-      <h2>Kho Mở thu thập gì</h2>
-      <p>Bạn không cần đăng ký để xem và tải app. Kho Mở chỉ lưu trên trình duyệt của bạn một số lựa chọn giao diện (sáng/tối, ngôn ngữ, đồng ý cookie) bằng bộ nhớ cục bộ. Máy chủ ghi nhật ký truy cập cơ bản (địa chỉ IP, trang đã xem, thời gian) để vận hành và chống lạm dụng, không bán cho bên thứ ba.</p>
+      <p className="lead">Repo Xịn không cần tài khoản. Cập nhật lần cuối {SITE.updated}.</p>
+      <h2>Repo Xịn thu thập gì</h2>
+      <p>Bạn không cần đăng ký để xem và tải app. Repo Xịn chỉ lưu trên trình duyệt của bạn một số lựa chọn giao diện (sáng/tối, ngôn ngữ, đồng ý cookie) bằng bộ nhớ cục bộ. Máy chủ ghi nhật ký truy cập cơ bản (địa chỉ IP, trang đã xem, thời gian) để vận hành và chống lạm dụng, không bán cho bên thứ ba.</p>
       <h2>Cookie và quảng cáo</h2>
-      <p>Khi Kho Mở hiển thị quảng cáo Google AdSense, Google và các đối tác có thể dùng cookie để hiển thị quảng cáo dựa trên lượt truy cập của bạn tới trang này và các trang khác. Bạn có thể tắt quảng cáo cá nhân hóa tại <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Cài đặt quảng cáo của Google</a>. Hộp đồng ý cookie ở lần truy cập đầu cho phép bạn chọn chỉ dùng cookie cần thiết.</p>
+      <p>Khi Repo Xịn hiển thị quảng cáo Google AdSense, Google và các đối tác có thể dùng cookie để hiển thị quảng cáo dựa trên lượt truy cập của bạn tới trang này và các trang khác. Bạn có thể tắt quảng cáo cá nhân hóa tại <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Cài đặt quảng cáo của Google</a>. Hộp đồng ý cookie ở lần truy cập đầu cho phép bạn chọn chỉ dùng cookie cần thiết.</p>
       <p>Quảng cáo không bao giờ đặt cạnh nút Tải. Vị trí trả phí (tài trợ) luôn ghi nhãn rõ ràng.</p>
       <h2>Bên thứ ba</h2>
       <ul>

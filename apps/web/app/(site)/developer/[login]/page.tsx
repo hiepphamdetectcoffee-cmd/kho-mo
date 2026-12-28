@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ login: st
   await ensureRuntime();
   const dev = !isBlocked(`${login}/x`) && /^[\w.-]+$/.test(login) ? await loadDeveloper(login).catch(() => null) : null;
   if (!dev) return { title: "Developer not found", robots: { index: false } };
-  const description = (dev.bio ? `${dev.bio.replace(/\s+/g, " ").slice(0, 150)} ` : "") + `Open-source apps and repositories by ${dev.name || dev.login}, free to download on GetFoss.`;
+  const description = (dev.bio ? `${dev.bio.replace(/\s+/g, " ").slice(0, 150)} ` : "") + `Open-source apps and repositories by ${dev.name || dev.login}, tải miễn phí trên Repo Xịn.`;
   return {
     title: `${dev.name || dev.login} (@${dev.login}): open-source apps`,
     description,
@@ -96,7 +96,7 @@ export default async function DeveloperPage({ params }: { params: Promise<{ logi
 
       {apps.length > 0 && (
         <section className="sec">
-          <div className="sec-h"><h2>Apps on GetFoss</h2><span style={{ fontSize: 14 }}>{apps.length}</span></div>
+          <div className="sec-h"><h2>App trên Repo Xịn</h2><span style={{ fontSize: 14 }}>{apps.length}</span></div>
           <Grid apps={apps} />
         </section>
       )}

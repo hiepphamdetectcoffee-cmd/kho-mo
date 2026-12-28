@@ -20,11 +20,10 @@ export const NAV_LINKS: { name: string; path: string; description: string }[] = 
   { name: "Categories", path: "/categories", description: "Browse open-source apps by category and platform" },
   { name: "Guides", path: "/guides", description: "How to install, verify and choose open-source apps" },
   { name: "Submit your app", path: "/submit", description: "Check and request a listing for your open-source app" },
-  { name: "About GetFoss", path: "/about", description: "How GetFoss finds and lists open-source apps" },
+  { name: "Giới thiệu Repo Xịn", path: "/about", description: "Repo Xịn tìm và giới thiệu app mã nguồn mở cho người Việt như thế nào" },
 ];
 
 export function siteSchema(): Json {
-  const GH_ORG = "https://github.com/Setups-Works";
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -32,22 +31,22 @@ export function siteSchema(): Json {
         "@type": "Organization",
         "@id": ORG_ID,
         name: SITE.name,
-        alternateName: ["GetFoss", "Get Foss", "GetFoss.space"],
+        alternateName: ["Repo Xịn", "Sườn studio"],
         url: SITE.url,
         logo: { "@type": "ImageObject", url: abs("/icon.svg"), width: 512, height: 512 },
         description: SITE.tagline,
-        founder: { "@type": "Person", name: "Nitheesh Rajendran", url: "https://github.com/nitheeshdr" },
-        parentOrganization: { "@type": "Organization", name: "Setups Works", url: GH_ORG },
-        sameAs: [GH_ORG, ...(SITE.repo ? [SITE.repo] : [])],
+        parentOrganization: { "@type": "Organization", name: "Sườn studio" },
+        email: SITE.email,
+        sameAs: [...(SITE.repo ? [SITE.repo] : [])],
       },
       {
         "@type": "WebSite",
         "@id": SITE_ID,
         url: SITE.url,
         name: SITE.name,
-        alternateName: "GetFoss: the open-source app store",
+        alternateName: "Repo Xịn — Kho app mã nguồn mở cho người Việt",
         description: SITE.tagline,
-        inLanguage: "en",
+        inLanguage: "vi",
         publisher: { "@id": ORG_ID },
         potentialAction: {
           "@type": "SearchAction",

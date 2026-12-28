@@ -4,30 +4,26 @@ import { JsonLd } from "@/components/JsonLd";
 import { abs, breadcrumbSchema } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 
-export const metadata: Metadata = { alternates: { canonical: "/refund" }, description: "Cancellation, refund and delivery policy for GetFoss sponsorships.", title: "Cancellation and refund policy" };
+export const metadata: Metadata = { alternates: { canonical: "/refund" }, description: "Chính sách hoàn tiền của Repo Xịn: trang miễn phí, không bán hàng trực tiếp và không thu tiền người dùng.", title: "Chính sách hoàn tiền" };
 
 export default function Refund() {
   return (
     <article className="prose">
-      <JsonLd data={[{ "@context": "https://schema.org", "@type": "WebPage", name: "Cancellation and refund policy", url: abs("/refund") }, breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Refunds", path: "/refund" }])]} />
-      <h1>Cancellation and refund policy</h1>
-      <p className="lead">This covers sponsorship payments made to Setups Works through Razorpay on GetFoss. Support sent on Buy Me a Coffee, including monthly support, is managed there under its terms. Last updated {SITE.updated}.</p>
+      <JsonLd data={[{ "@context": "https://schema.org", "@type": "WebPage", name: "Chính sách hoàn tiền", url: abs("/refund") }, breadcrumbSchema([{ name: "Trang chủ", path: "/" }, { name: "Hoàn tiền", path: "/refund" }])]} />
+      <h1>Chính sách hoàn tiền</h1>
+      <p className="lead">Repo Xịn là trang miễn phí do Sườn studio vận hành. Cập nhật lần cuối {SITE.updated}.</p>
 
-      <h2>Cancellation</h2>
-      <p>A sponsorship is a single payment, not a subscription, so there is nothing to cancel afterwards. You can close the payment window at any time before paying and nothing is charged.</p>
+      <h2>Không bán hàng trực tiếp</h2>
+      <p>Repo Xịn không bán app, không thu phí tải và không có cổng thanh toán trên trang này. Mọi app trong kho đều tải miễn phí thẳng từ tác giả trên GitHub. Vì vậy không có giao dịch mua hàng nào để hủy hay hoàn tiền tại đây.</p>
 
-      <h2>Refunds</h2>
-      <p>Sponsorships are voluntary and non-refundable, except for a payment that was charged twice, was for a wrong amount by mistake, or was made without your permission.</p>
-      <p>Ask within 7 days of the payment, with the Razorpay payment id, the amount and the date. An approved refund goes back to the original payment method and usually arrives in 5 to 7 business days, depending on your bank.</p>
+      <h2>Nếu bạn bị trừ tiền ở nơi khác</h2>
+      <p>Nếu bạn đã thanh toán cho một dịch vụ bên ngoài sau khi bấm vào quảng cáo hoặc link trên Repo Xịn, giao dịch đó thuộc về nhà cung cấp dịch vụ ấy và chịu điều khoản của họ. Hãy liên hệ trực tiếp nhà cung cấp để yêu cầu hoàn tiền.</p>
 
-      <h2>Failed payments</h2>
-      <p>If money left your account but the payment failed, it is normally returned automatically within 5 to 7 business days. If it isn’t, contact us.</p>
+      <h2>Quảng cáo và hợp tác</h2>
+      <p>Các thỏa thuận quảng cáo hoặc hợp tác với Sườn studio (nếu có) được trao đổi riêng qua email và ghi rõ điều kiện hủy/hoàn trong thỏa thuận đó. Xem trang <Link href="/sponsor">Quảng cáo cùng Sườn studio</Link>.</p>
 
-      <h2>Delivery and shipping</h2>
-      <p>Nothing is shipped. A sponsorship is confirmed on screen as soon as the payment succeeds.</p>
-
-      <h2>Contact</h2>
-      <p>{SITE.email ? <>Write to <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</> : <>See the <Link href="/contact">Contact page</Link>.</>}</p>
+      <h2>Liên hệ</h2>
+      <p>Thắc mắc thêm, viết cho <a href={`mailto:${SITE.email}`}>{SITE.email}</a> hoặc xem trang <Link href="/contact">Liên hệ</Link>.</p>
     </article>
   );
 }

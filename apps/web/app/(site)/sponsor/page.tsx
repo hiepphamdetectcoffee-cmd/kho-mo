@@ -1,68 +1,32 @@
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/JsonLd";
 import Link from "@/components/Link";
-import { RazorpayButton } from "@/components/RazorpayButton";
-import { SponsorForm } from "@/components/SponsorForm";
-import { razorpayKeys } from "@/lib/razorpay";
 import { abs, breadcrumbSchema } from "@/lib/seo";
+import { SITE } from "@/lib/site";
 
-export const revalidate = 3600; // cached: the form picks the currency from the visitor's time zone in the browser, so no server run per visit
-export const metadata: Metadata = { alternates: { canonical: "/sponsor" }, description: "Sponsor the server and web hosting of GetFoss, the free directory of open-source apps, with a one-time payment.", title: "Sponsor" };
+export const metadata: Metadata = { alternates: { canonical: "/sponsor" }, description: "Đặt quảng cáo và hợp tác cùng Repo Xịn — kho app mã nguồn mở cho người Việt, vận hành bởi Sườn studio.", title: "Quảng cáo cùng Sườn studio" };
 
-export default async function Sponsor() {
+export default function Sponsor() {
   return (
     <article className="prose sponsor-page">
-      <JsonLd data={[{ "@context": "https://schema.org", "@type": "WebPage", name: "Sponsor GetFoss", url: abs("/sponsor") }, breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Sponsor", path: "/sponsor" }])]} />
-      <h1>Sponsor GetFoss</h1>
-      <p className="lead">GetFoss is free and open source. Your sponsorship is used only for the server and web hosting that keep this website running.</p>
-      <div className="sponsor-cols">
-        <section>
-          <h2>Choose a currency and amount</h2>
-          <div data-sponsor="Amount form">
-            <SponsorForm country="" ready={!!razorpayKeys()} />
-          </div>
-        </section>
+      <JsonLd data={[{ "@context": "https://schema.org", "@type": "WebPage", name: "Quảng cáo cùng Sườn studio", url: abs("/sponsor") }, breadcrumbSchema([{ name: "Trang chủ", path: "/" }, { name: "Quảng cáo", path: "/sponsor" }])]} />
+      <h1>Ủng hộ Repo Xịn — Quảng cáo cùng Sườn studio</h1>
+      <p className="lead">Repo Xịn là kho app mã nguồn mở miễn phí cho người Việt, vận hành bởi Sườn studio. Trang sống nhờ quảng cáo và hợp tác với các thương hiệu phù hợp với cộng đồng công nghệ.</p>
 
-        <section>
-          <h2>Or pay with a button</h2>
-          <div className="card pad sponsor">
-            <p>Press a button, choose your amount and pay securely.</p>
-            <div className="sponsor-buttons">
-              <div data-sponsor="Razorpay button">
-                <RazorpayButton id="pl_UBzgLjUwljktJD" />
-              </div>
-              <div data-sponsor="Buy Me a Coffee">
-                <a className="sponsor-bmc" href="https://www.buymeacoffee.com/getfoss" target="_blank" rel="noopener noreferrer">
-                  {/* Buy Me a Coffee's own button, drawn by their server */}
-                  <img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=getfoss&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff" alt="Buy me a coffee" height={40} />
-                </a>
-              </div>
-            </div>
-            <p className="sponsor-fine">GetFoss never sees your card, UPI or bank details. <Link href="/refund">Refund policy</Link></p>
-          </div>
+      <h2>Đặt quảng cáo trên Repo Xịn</h2>
+      <p>Nếu bạn có sản phẩm, khóa học, dịch vụ hoặc công cụ hướng tới người dùng yêu công nghệ tại Việt Nam, Sườn studio có thể bố trí vị trí quảng cáo rõ ràng, ghi nhãn minh bạch trên Repo Xịn và trang chị em <a href="https://motionpromptvn.ai.studio" target="_blank" rel="noopener noreferrer">MotionPrompt VN</a> — kho prompt video AI.</p>
+      <ul>
+        <li>Vị trí quảng cáo ghi nhãn rõ, không đặt cạnh nút Tải để tránh nhầm lẫn.</li>
+        <li>Không quảng cáo lừa đảo, cờ bạc, vay nóng hay nội dung vi phạm pháp luật Việt Nam.</li>
+        <li>Giá và hình thức: liên hệ để trao đổi theo nhu cầu của bạn.</li>
+      </ul>
 
-          <aside className="sponsor-usage">
-            <p><em>Urgent</em>Our free server limit is almost used up. The site may go offline soon.</p>
-            <dl>
-              <div><dt>Processor time</dt><dd>3h 18m of 4h</dd><meter min={0} max={240} value={198} aria-label="Processor time used" /></div>
-              <div><dt>Origin transfer</dt><dd>6.48 of 10 GB</dd><meter min={0} max={10} value={6.48} aria-label="Origin transfer used" /></div>
-            </dl>
-            <small>As of 14 December 2026 · <a href="/sponsor-usage.png" target="_blank" rel="noopener">See screenshot</a></small>
-          </aside>
-        </section>
-      </div>
+      <h2>Hợp tác nội dung</h2>
+      <p>Bạn là tác giả app mã nguồn mở muốn được giới thiệu bằng tiếng Việt, hoặc muốn cùng làm nội dung hướng dẫn cho cộng đồng? Xem thêm trang <Link href="/submit">Gửi app</Link> rồi nhắn cho Sườn studio.</p>
 
-      <div className="sponsor-about">
-        <h2>Where your money goes</h2>
-        <p>Sponsorships are spent only on the server and web hosting for GetFoss. They are not used for anything else.</p>
-
-        <h2>Good to know</h2>
-        <ul>
-          <li>Payments made here are single payments. On Buy Me a Coffee you can also choose to support monthly, and cancel it there.</li>
-          <li>GetFoss stays free for everyone. Sponsoring does not buy a product, a feature or a listing.</li>
-          <li>GetFoss is run by Setups Works. Questions? <Link href="/contact">Contact us</Link>.</li>
-        </ul>
-      </div>
+      <h2>Liên hệ</h2>
+      <p>Email: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>. Ghi rõ bạn muốn quảng cáo hay hợp tác, sản phẩm là gì và thời gian dự kiến; Sườn studio sẽ phản hồi trong vài ngày làm việc.</p>
+      <p>Repo Xịn không thu tiền của người dùng và không bán hàng trực tiếp trên trang này. Xem thêm <Link href="/refund">chính sách hoàn tiền</Link> và <Link href="/terms">điều khoản sử dụng</Link>.</p>
     </article>
   );
 }

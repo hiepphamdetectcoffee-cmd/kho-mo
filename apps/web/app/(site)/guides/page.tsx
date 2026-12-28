@@ -13,9 +13,9 @@ export const metadata: Metadata = {
 export default function Guides() {
   return (
     <article className="prose">
-      <JsonLd data={[breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Guides", path: "/guides" }]), { "@context": "https://schema.org", "@type": "CollectionPage", name: "GetFoss guides", url: abs("/guides") }]} />
+      <JsonLd data={[breadcrumbSchema([{ name: "Home", path: "/" }, { name: "Guides", path: "/guides" }]), { "@context": "https://schema.org", "@type": "CollectionPage", name: "Hướng dẫn Repo Xịn", url: abs("/guides") }]} />
       <h1>Guides</h1>
-      <p className="lead">Short, practical articles on installing, checking and choosing open-source apps. Written by the GetFoss team.</p>
+      <p className="lead">Bài viết ngắn, thực tế về cài đặt, kiểm tra và chọn app mã nguồn mở, do Sườn studio biên soạn cho người Việt.</p>
       <ul style={{ listStyle: "none", margin: "24px 0 0" }}>
         {GUIDES.map((g) => (
           <li key={g.slug} style={{ marginTop: 18 }}>

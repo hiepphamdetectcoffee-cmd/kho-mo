@@ -90,7 +90,7 @@ export function Header({ repo }: { repo?: string }) {
 
   return (
     <header className="top">
-      <Link className="hbrand" href="/" aria-label="GetFoss home"><LogoMark size={32} /></Link>
+      <Link className="hbrand" href="/" aria-label="Repo Xịn — trang chủ"><LogoMark size={32} /></Link>
       <form
         ref={box}
         className="search"
@@ -145,9 +145,9 @@ export function Header({ repo }: { repo?: string }) {
         <Icon n="web" />
         <LanguagePicker />
       </label>
-      <Link className="hheart" href="/sponsor" aria-label="Sponsor GetFoss" title="Sponsor GetFoss"><Icon n="heart" /></Link>
+      <Link className="hheart" href="/sponsor" aria-label="Quảng cáo cùng Sườn studio" title="Quảng cáo cùng Sườn studio"><Icon n="heart" /></Link>
       {repo && (
-        <a className="gh-star" href={repo} target="_blank" rel="noreferrer" aria-label={`Star GetFoss on GitHub${stars != null ? ` (${stars} stars)` : ""}`}>
+        <a className="gh-star" href={repo} target="_blank" rel="noreferrer" aria-label={`Star Repo Xịn on GitHub${stars != null ? ` (${stars} stars)` : ""}`}>
           <Icon n="github" size={20} />
           <span className="t">Star</span>
           {stars != null && <b><Icon n="star" size={14} />{compact(stars)}</b>}

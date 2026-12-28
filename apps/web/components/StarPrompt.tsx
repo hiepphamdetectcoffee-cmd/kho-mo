@@ -22,7 +22,7 @@ function remember(v: string) {
   try { localStorage.setItem(KEY, v); } catch { /* private mode: just show it again next time */ }
 }
 
-/** After a visitor downloads any app, ask them (at most once a week) to star GetFoss on GitHub. */
+/** After a visitor downloads any app, ask them (at most once a week) to star Repo Xịn on GitHub. */
 export function StarPrompt({ repo }: { repo: string }) {
   const [open, setOpen] = useState(false);
   const [app, setApp] = useState("");
@@ -59,17 +59,17 @@ export function StarPrompt({ repo }: { repo: string }) {
   return createPortal(
     <div className="modal-bg" onMouseDown={(e) => e.target === e.currentTarget && later()}>
       <div className="modal star-pop" role="dialog" aria-modal="true" aria-labelledby="star-pop-h">
-        <button type="button" className="modal-x star-x" onClick={later} aria-label="Close"><Icon n="close" /></button>
+        <button type="button" className="modal-x star-x" onClick={later} aria-label="Đóng"><Icon n="close" /></button>
         <div className="star-ic"><Icon n="star" filled size={40} /></div>
-        <h2 id="star-pop-h">Your download has started</h2>
+        <h2 id="star-pop-h">Bản tải của bạn đã bắt đầu</h2>
         <p>
-          {app ? <>Enjoy <b>{app}</b>! </> : "Enjoy your app! "}
-          GetFoss is free and open source too. If it helped you, a star on GitHub helps other people find it.
+          {app ? <>Chúc bạn dùng <b>{app}</b> vui vẻ! </> : "Chúc bạn dùng app vui vẻ! "}
+          Repo Xịn miễn phí cho mọi người. Nếu trang hữu ích, một sao trên GitHub giúp nhiều người Việt biết tới kho hơn.
         </p>
         <a className="btn-dl" href={repo} target="_blank" rel="noreferrer" onClick={() => { remember("starred"); setOpen(false); }}>
-          <Icon n="github" size={20} />Star on GitHub{stars !== null && <span className="star-n"><Icon n="star" filled size={14} />{compact(stars)}</span>}
+          <Icon n="github" size={20} />Tặng sao trên GitHub{stars !== null && <span className="star-n"><Icon n="star" filled size={14} />{compact(stars)}</span>}
         </a>
-        <button type="button" className="btn-2" onClick={later}>Maybe later</button>
+        <button type="button" className="btn-2" onClick={later}>Để sau</button>
       </div>
     </div>,
     document.body,

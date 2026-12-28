@@ -76,7 +76,7 @@ export function SubmitChecker() {
             </div>
           </div>
 
-          {res.listed && <p className="check-msg ok"><Icon n="shield" size={18} /> Already listed on GetFoss.</p>}
+          {res.listed && <p className="check-msg ok"><Icon n="shield" size={18} /> App đã có trên Repo Xịn.</p>}
           {!res.listed && res.eligible && (
             <p className="check-msg ok"><Icon n="shield" size={18} /> Eligible. It will appear automatically after the next daily refresh.</p>
           )}

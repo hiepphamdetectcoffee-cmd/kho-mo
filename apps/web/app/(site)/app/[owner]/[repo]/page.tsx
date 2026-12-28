@@ -1,6 +1,5 @@
 import { AdSense } from "@/components/AdSense";
 import { ApkLink } from "@/components/ApkLink";
-import { GetFossButton } from "@/components/GetFossButton";
 import { SidebarAd } from "@/components/SidebarAd";
 import { adsAllowed } from "@/lib/ads";
 import { ensureRuntime } from "@/lib/admin/runtime";
@@ -225,7 +224,6 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
                 )}
               </>
             )}
-            {!held && apk && <GetFossButton repo={app.fullName} name={app.name} url={apk.url} />}
             {!held && playId && (
               <a className="btn-2" href={playUrl(playId)} target="_blank" rel="noreferrer">
                 <Icon n="android" size={18} />Get it on Google Play

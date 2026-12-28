@@ -30,7 +30,7 @@ export const GUIDES: Guide[] = [
       {
         h: "1. Download from the project’s own release page",
         p: [
-          "Open the app’s page on GetFoss and use the Download button. It links straight to the file in the project’s GitHub release, so you get the developer’s own build and not a re-upload from a third-party mirror.",
+          "Open the app’s page on Repo Xịn and use the Download button. It links straight to the file in the project’s GitHub release, so you get the developer’s own build and not a re-upload from a third-party mirror.",
           "Avoid APK sites that re-host files. A repackaged APK can contain anything, and Android will install it the same way as the real one.",
         ],
       },
@@ -53,14 +53,14 @@ export const GUIDES: Guide[] = [
       {
         h: "4. Check the file before you install",
         p: [
-          "If the release page shows a SHA-256 checksum, compare it with the file you downloaded (our checksum guide shows how). GetFoss app pages also show a malware-scan result for the file. A scan only catches known malware, so treat it as one signal and not a guarantee.",
+          "If the release page shows a SHA-256 checksum, compare it with the file you downloaded (our checksum guide shows how). Repo Xịn app pages also show a malware-scan result for the file. A scan only catches known malware, so treat it as one signal and not a guarantee.",
           "Look at the permissions Android lists when it asks to install. A flashlight app that wants your contacts and SMS is a reason to stop.",
         ],
       },
       {
         h: "5. Keep it updated",
         p: [
-          "Apps installed this way do not update on their own. Either check the GetFoss page for a new version now and then, or use an updater that watches GitHub releases. Updating over the old install keeps your data as long as both builds are signed by the same developer key. If Android refuses the update, that mismatch is why, and it is worth finding out before you uninstall.",
+          "Apps installed this way do not update on their own. Either check the Repo Xịn page for a new version now and then, or use an updater that watches GitHub releases. Updating over the old install keeps your data as long as both builds are signed by the same developer key. If Android refuses the update, that mismatch is why, and it is worth finding out before you uninstall.",
         ],
       },
     ],
@@ -284,7 +284,7 @@ export const GUIDES: Guide[] = [
     title: "Open-source licenses explained: MIT, Apache, GPL and AGPL",
     description: "What the common open-source licenses allow, what they require, and what it means when you are just a user of the app.",
     updated: "2026-12-12",
-    intro: "Every app on GetFoss has an open-source license. For users the practical effect is simple, but the differences matter if you plan to change, share or build on the code.",
+    intro: "Every app on Repo Xịn has an open-source license. For users the practical effect is simple, but the differences matter if you plan to change, share or build on the code.",
     sections: [
       {
         h: "If you just want to use the app",
@@ -313,12 +313,12 @@ export const GUIDES: Guide[] = [
       {
         h: "What “no license” means",
         p: [
-          "A repository with no license is not open source. By default, the author keeps all rights, so you have no permission to copy or reuse the code. GetFoss marks apps that have no license for this reason.",
+          "A repository with no license is not open source. By default, the author keeps all rights, so you have no permission to copy or reuse the code. Repo Xịn marks apps that have no license for this reason.",
         ],
       },
       {
         h: "This is not legal advice",
-        p: ["If a license decision matters for a business, read the license text itself and ask a lawyer. Each app page on GetFoss links to the license the project declares on GitHub."],
+        p: ["If a license decision matters for a business, read the license text itself and ask a lawyer. Each app page on Repo Xịn links to the license the project declares on GitHub."],
       },
     ],
   },
@@ -327,7 +327,7 @@ export const GUIDES: Guide[] = [
     title: "Naazhi: an open-source workspace for notes, tasks and journal with swappable AI",
     description: "What Naazhi is, which platforms it runs on, how its AI can be swapped or switched off, and how to download and check the desktop and Android builds.",
     updated: "2026-12-12",
-    intro: "Naazhi is a workspace that puts notes, to-dos, a journal, chat and a calendar in one account. It is built by Setups Works, the same team that runs GetFoss, so treat this as a first-party description and read the project’s own pages for the final word.",
+    intro: "Naazhi is a workspace that puts notes, to-dos, a journal, chat and a calendar in one account. Read the project’s own pages for the final word before installing.",
     sections: [
       {
         h: "What it does",
@@ -360,7 +360,7 @@ export const GUIDES: Guide[] = [
       {
         h: "Installing and checking the download",
         ul: [
-          "Download from the project’s GitHub release, which GetFoss links to, and not from a mirror.",
+          "Download from the project’s GitHub release, which Repo Xịn links to, and not from a mirror.",
           "Each release includes .sha256 files. Compare them with your download using our checksum guide.",
           "Windows may show a SmartScreen warning and macOS may ask you to confirm the first launch. Our warnings guide explains both.",
           "On Android, follow our APK guide and pick the .apk file.",
@@ -374,7 +374,7 @@ export const GUIDES: Guide[] = [
     title: "AI Expense Tracker: automatic budgeting from bank SMS, kept on your phone",
     description: "How the open-source AI Expense Tracker reads bank and UPI messages on the device, what permissions it needs, how its AI assistant works, and how to install it.",
     updated: "2026-12-12",
-    intro: "AI Expense Tracker is a free Android app that turns the SMS alerts your bank already sends into a running view of your spending. It is built by GetFoss’s maintainer, so this is a first-party description. Read the project’s README for current details.",
+    intro: "AI Expense Tracker is a free Android app that turns the SMS alerts your bank already sends into a running view of your spending. Read the project’s README for current details before installing.",
     sections: [
       {
         h: "How it works",
@@ -407,7 +407,7 @@ export const GUIDES: Guide[] = [
       {
         h: "Install it",
         ul: [
-          "Open the app page on GetFoss and download the latest release APK. Releases also include an .aab file, which is for app stores and not for installing directly.",
+          "Open the app page on Repo Xịn and download the latest release APK. Releases also include an .aab file, which is for app stores and not for installing directly.",
           "Follow our APK guide to allow the install for your browser or file manager.",
           "Updates are manual: check the release page for a newer version.",
         ],
@@ -469,7 +469,7 @@ export const GUIDES: Guide[] = [
       { h: "1. Recent releases", p: ["Check the date of the latest release, not just the last commit. A project can have commits but no usable release for years."] },
       { h: "2. Response to issues", p: ["Skim recent issues. You do not need every bug fixed, but a maintainer who replies, even to say no, is a good sign. Hundreds of unanswered reports are a warning."] },
       { h: "3. Number of contributors", p: ["One developer can build great software, but there is a risk when they leave. Several active contributors reduce it."] },
-      { h: "4. Security signals", ul: ["A security policy that says how to report vulnerabilities.", "Published security advisories, which show that problems get handled in the open.", "The OpenSSF Scorecard, which grades development practices. GetFoss shows both on app pages."] },
+      { h: "4. Security signals", ul: ["A security policy that says how to report vulnerabilities.", "Published security advisories, which show that problems get handled in the open.", "The OpenSSF Scorecard, which grades development practices. Repo Xịn shows both on app pages."] },
       { h: "5. Your exit plan", p: ["Check that your data can be exported in a standard format. If a project disappears, that is what lets you move on."] },
     ],
   },
