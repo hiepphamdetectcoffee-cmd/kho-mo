@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${c.label}: open-source apps`,
     description: c.blurb,
     alternates: { canonical: `/category/${slug}` },
-    openGraph: { type: "website", url: `/category/${slug}`, title: `Open-source ${c.label.toLowerCase()} apps`, description: c.blurb, images: ["/og.png"] },
+    openGraph: { type: "website", url: `/category/${slug}`, title: `Open-source ${c.label.toLowerCase()} apps`, description: c.blurb, images: ["/og-repoxin.png"] },
   };
 }
 

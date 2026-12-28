@@ -3,16 +3,14 @@ import { SITE } from "@/lib/site";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: `${SITE.name}: the open-source app store`,
+    name: `${SITE.name} — Kho app mã nguồn mở cho người Việt`,
     short_name: SITE.name,
     description: SITE.tagline,
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",
-    theme_color: "#0C85FF",
+    theme_color: "#2451e6",
     categories: ["utilities", "productivity", "developer tools"],
-    // lets Chrome on Android tell the site that the GetFoss app is installed
-    related_applications: [{ platform: "play", id: "com.setupsworks.getfoss", url: "https://getfoss.space/get-app" }],
     icons: [{ src: "/icon.svg", sizes: "any", type: "image/svg+xml", purpose: "any" }],
     shortcuts: [
       { name: "Android apps", url: "/platform/android" },

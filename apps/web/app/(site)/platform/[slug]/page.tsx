@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `Open-source ${label} apps`,
     description: BLURB[slug],
     alternates: { canonical: `/platform/${slug}` },
-    openGraph: { type: "website", url: `/platform/${slug}`, title: `Open-source ${label} apps`, description: BLURB[slug], images: ["/og.png"] },
+    openGraph: { type: "website", url: `/platform/${slug}`, title: `Open-source ${label} apps`, description: BLURB[slug], images: ["/og-repoxin.png"] },
   };
 }
 
