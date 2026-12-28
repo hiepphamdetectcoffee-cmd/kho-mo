@@ -2,16 +2,16 @@
 export function HouseTools() {
   return (
     <section className="sec" id="tool-nha">
-      <div className="sec-h"><h2>Tool nhà Kho Mở</h2></div>
+      <div className="sec-h"><h2>Tool nhà Repo Xịn</h2></div>
       <div className="house-grid">
         <a className="house-card" href="/about#tool-nha">
-          <span className="badge">Tool nhà Kho Mở</span>
+          <span className="badge">Tool nhà Repo Xịn</span>
           <h3>Nhà Sao Lưu</h3>
           <p>Sao lưu iPhone về máy tính Windows, dữ liệu nằm trong tay bạn. Sắp mở bán.</p>
           <span className="go">Sắp mở bán →</span>
         </a>
         <a className="house-card" href="/about#tool-nha">
-          <span className="badge">Tool nhà Kho Mở</span>
+          <span className="badge">Tool nhà Repo Xịn</span>
           <h3>Chữ Tay Việt</h3>
           <p>Gõ chữ, ra vở viết tay: 16 font tay có dấu tiếng Việt, giấy ô ly, viết sai gạch sửa, xuất PNG/PDF.</p>
           <span className="go">Dùng thử được ngay →</span>

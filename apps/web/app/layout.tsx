@@ -7,18 +7,18 @@ export const viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: [{ media: "(prefers-color-scheme: light)", color: "#f7f3ea" }, { media: "(prefers-color-scheme: dark)", color: "#171512" }],
+  themeColor: [{ media: "(prefers-color-scheme: light)", color: "#edf1f6" }, { media: "(prefers-color-scheme: dark)", color: "#0a0f1c" }],
 } as const;
 
 const base: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: { default: "Kho Mở: kho app mã nguồn mở cho người Việt", template: "%s — Kho Mở" },
+  title: { default: "Repo Xịn — Kho app mã nguồn mở cho người Việt", template: "%s — Repo Xịn" },
   description: "Khám phá và tải app mã nguồn mở miễn phí cho Android, iOS, Windows, macOS, Linux và web. Nút tải dẫn thẳng về bản phát hành chính thức của tác giả trên GitHub.",
   applicationName: SITE.name,
   keywords: ["app mã nguồn mở", "phần mềm miễn phí", "FOSS", "Android APK", "app Windows", "app macOS", "app Linux", "tự host", "GitHub releases", "kho app"],
-  alternates: { canonical: "/", types: { "application/rss+xml": [{ url: "/feed.xml", title: "Kho Mở: app mới cập nhật" }] } },
-  creator: "Kho Mở",
-  publisher: "Kho Mở",
+  alternates: { canonical: "/", types: { "application/rss+xml": [{ url: "/feed.xml", title: "Repo Xịn: app mới cập nhật" }] } },
+  creator: "Repo Xịn",
+  publisher: "Repo Xịn",
   formatDetection: { telephone: false, email: false, address: false },
   openGraph: { type: "website", siteName: SITE.name, locale: "vi_VN", url: "/", images: ["/og.png"] },
   twitter: { card: "summary_large_image" },
@@ -44,7 +44,7 @@ const themeScript = `try{var t=localStorage.getItem('theme')||(matchMedia('(pref
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="vi" data-theme="light" suppressHydrationWarning>
-      <head><script dangerouslySetInnerHTML={{ __html: themeScript }} /></head>
+      <head><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" /><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" /><script dangerouslySetInnerHTML={{ __html: themeScript }} /></head>
       <body>{children}</body>
     </html>
   );

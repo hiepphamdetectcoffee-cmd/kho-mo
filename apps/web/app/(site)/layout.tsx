@@ -22,7 +22,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
         <Header repo={SITE.repo || undefined} />
         {children}
         <footer className="site-foot">
-          <Link href="/categories">Danh mục</Link><Link href="/submit">Gửi app</Link><Link href="/sponsor">Tài trợ</Link><Link href="/about">Giới thiệu</Link><Link href="/privacy">Chính sách riêng tư</Link><Link href="/terms">Điều khoản</Link><Link href="/contact">Liên hệ</Link><span>Kho Mở là bản tiếng Việt dựa trên GetFoss (MIT) của Setups Works.</span>
+          <Link href="/categories">Danh mục</Link><Link href="/submit">Gửi app</Link><Link href="/sponsor">Tài trợ</Link><Link href="/about">Giới thiệu</Link><Link href="/privacy">Chính sách riêng tư</Link><Link href="/terms">Điều khoản</Link><Link href="/contact">Liên hệ</Link><span>Repo Xịn là bản tiếng Việt dựa trên GetFoss (MIT) của Setups Works.</span>
         </footer>
       </main>
       <MobileNav />

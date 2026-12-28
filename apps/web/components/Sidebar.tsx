@@ -5,10 +5,10 @@ import { useState } from "react";
 import { Icon } from "./Icon";
 
 export const LogoMark = ({ size = 36 }: { size?: number }) => (
-  <svg className="i" viewBox="0 0 24 24" style={{ width: size, height: size, strokeWidth: 2, color: "var(--accent)" }} aria-hidden="true">
-    <path d="M3 9.5 12 5l9 4.5" />
-    <path d="M4.5 9.5v9A1.5 1.5 0 0 0 6 20h12a1.5 1.5 0 0 0 1.5-1.5v-9" />
-    <path d="M4.5 13.5h15" />
+  <svg className="i logo-mark" viewBox="0 0 24 24" style={{ width: size, height: size }} aria-hidden="true">
+    <rect x="2.5" y="2.5" width="19" height="19" rx="6" fill="var(--ink)" stroke="none" />
+    <path d="M8.5 8 5.8 12l2.7 4M15.5 8l2.7 4-2.7 4" stroke="var(--lime)" strokeWidth="2.1" fill="none" />
+    <circle cx="12" cy="12" r="1.35" fill="var(--coral)" stroke="none" />
   </svg>
 );
 
@@ -30,9 +30,9 @@ export function Sidebar() {
   const on = (p: string) => path === p;
   return (
     <aside className="side">
-      <Link className="brand" href="/" aria-label="Kho Mở — trang chủ">
+      <Link className="brand" href="/" aria-label="Repo Xịn — trang chủ">
         <LogoMark />
-        <span className="brand-t" translate="no">Kho <b>Mở</b></span>
+        <span className="brand-t" translate="no">Repo <b>Xịn</b></span>
       </Link>
       <nav aria-label="Nền tảng">
         <Link href="/" className={"nav-i" + (on("/") ? " active" : "")}><Icon n="home" /><span className="lbl">Khám phá</span></Link>
@@ -57,7 +57,7 @@ export function Sidebar() {
           </Link>
         ))}
         <Link href="/categories" className={"nav-i" + (on("/categories") ? " active" : "")}><Icon n="fa-list" /><span className="lbl">Danh mục</span></Link>
-        <Link href="/get-app?download=1" className={"nav-i get" + (on("/get-app") ? " active" : "")}><Icon n="download" /><span className="lbl">Tải app Kho Mở</span></Link>
+        <Link href="/get-app?download=1" className={"nav-i get" + (on("/get-app") ? " active" : "")}><Icon n="download" /><span className="lbl">Tải app Repo Xịn</span></Link>
         <Link href="/sponsor" className={"nav-i sponsor-nav" + (on("/sponsor") ? " active" : "")}><Icon n="heart" /><span className="lbl">Tài trợ</span></Link>
       </nav>
       <div className="foot">
