@@ -10,6 +10,7 @@ import { Analytics } from "@/components/Analytics";
 import { StarPrompt } from "@/components/StarPrompt";
 import { Translator } from "@/components/Translator";
 import { CookieConsent } from "@/components/CookieConsent";
+import { CoffeeButton } from "@/components/CoffeeButton";
 
 export default async function SiteLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -26,6 +27,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       <MobileNav />
       <CookieConsent />
       <ToTop />
+      <CoffeeButton />
       <Translator />
       <Analytics />
       {SITE.repo && <StarPrompt repo={SITE.repo} />}

@@ -938,3 +938,34 @@ body{background:
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
   .rx-marquee-track{animation:none}
 }
+
+/* ───────── nút nổi mời cà phê + modal QR ───────── */
+.totop{bottom:calc(84px + env(safe-area-inset-bottom))}
+.coffee-fab{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:50;display:inline-flex;align-items:center;gap:10px;padding:10px 18px 10px 10px;border:1px solid color-mix(in srgb,var(--lime) 55%,transparent);border-radius:999px;background:#0a0f1c;color:#fff;font:700 15px/1 var(--font);box-shadow:0 16px 36px -12px rgba(10,15,28,.55);cursor:pointer;transition:transform .2s var(--ease-out),background .2s}
+.coffee-fab:hover{background:#2451e6;transform:translateY(-2px)}
+.coffee-fab:active{transform:translateY(0) scale(.98)}
+.coffee-fab:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.coffee-fab-ic{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--lime);color:#0a0f1c;flex:none}
+.coffee-fab-ic svg{width:19px;height:19px}
+.coffee-backdrop{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:20px;background:rgba(10,15,28,.62);backdrop-filter:blur(6px);animation:coffee-fade .18s ease-out}
+.coffee-modal{position:relative;width:min(400px,100%);max-height:calc(100dvh - 40px);overflow:auto;padding:30px 28px 26px;border-radius:28px;background:#0a0f1c;color:#fff;text-align:center;box-shadow:0 32px 80px -24px rgba(0,0,0,.7);animation:coffee-pop .24s var(--ease-out)}
+.coffee-pill{display:inline-block;padding:6px 14px;border-radius:999px;background:var(--lime);color:#0a0f1c;font:800 12px/1 var(--font);letter-spacing:.08em;text-transform:uppercase}
+.coffee-modal h2{margin-top:16px;font:800 32px/1.15 var(--font);letter-spacing:-.01em}
+.coffee-desc{margin-top:10px;color:#b9c6e2;font-size:15px;line-height:1.55}
+.coffee-qr{margin:22px auto 0;width:min(260px,72vw);padding:14px;border-radius:20px;background:#fff}
+.coffee-qr img{display:block;width:100%;height:auto;border-radius:8px}
+.coffee-scan{margin-top:16px;font:700 15px/1.4 var(--font);color:var(--lime)}
+.coffee-close{position:absolute;top:14px;right:14px;display:grid;place-items:center;width:38px;height:38px;border:0;border-radius:50%;background:rgba(255,255,255,.1);color:#fff;cursor:pointer;transition:background .15s}
+.coffee-close:hover{background:rgba(255,255,255,.22)}
+.coffee-close:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+.coffee-close svg{width:18px;height:18px}
+@keyframes coffee-fade{from{opacity:0}}
+@keyframes coffee-pop{from{opacity:0;transform:translateY(14px) scale(.97)}}
+@media (max-width:760px){
+  .coffee-fab{right:12px;bottom:calc(92px + env(safe-area-inset-bottom));gap:8px;padding:8px 14px 8px 8px;font-size:14px}
+  .coffee-fab-ic{width:30px;height:30px}
+  .coffee-fab-ic svg{width:17px;height:17px}
+  .totop{bottom:calc(150px + env(safe-area-inset-bottom))}
+  .coffee-modal{padding:26px 20px 22px;border-radius:24px}
+  .coffee-modal h2{font-size:27px}
+}
