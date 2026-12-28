@@ -16,7 +16,7 @@ const DEFAULTS = (): Settings => ({
   clarity: process.env.NEXT_PUBLIC_CLARITY_ID ?? "",
   googleVerify: process.env.GOOGLE_SITE_VERIFICATION ?? "",
   bingVerify: process.env.BING_SITE_VERIFICATION ?? "",
-  adsense: process.env.ADSENSE_PUBLISHER_ID ?? "",
+  adsense: process.env.ADSENSE_PUBLISHER_ID ?? "ca-pub-9756794616594991",
   adsenseSlot: process.env.ADSENSE_SIDEBAR_SLOT ?? "",
   track: true,
 });
