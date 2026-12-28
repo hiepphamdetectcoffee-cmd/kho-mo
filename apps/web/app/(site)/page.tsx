@@ -9,7 +9,6 @@ import { Grid } from "@/components/AppTile";
 import type { App } from "@/lib/github";
 import { catalogFeatured, catalogPlatform, catalogSponsored } from "@/lib/catalog";
 import { PLATFORMS, PLATFORM_ORDER, type PlatformId } from "@/lib/platforms";
-import { HouseTools } from "@/components/HouseTools";
 import { AdSlot } from "@/components/AdSlot";
 
 export const revalidate = 3600; // admin changes show up at once: the admin actions revalidate
@@ -18,7 +17,6 @@ export const metadata: Metadata = { title: { absolute: "Repo Xịn — Kho app m
 
 const slides: Slide[] = [
   { over: "Repo Xịn", title: "591 app mã nguồn mở, tải thẳng từ tác giả", cta: "Khám phá ngay", href: "/categories", bg: "linear-gradient(130deg,#0a0f1c 0%,#12265e 58%,#2451e6 100%)", tags: ["Miễn phí", "Mã nguồn mở", "Tiếng Việt"] },
-  { over: "Tool nhà Repo Xịn", title: "Chữ Tay Việt: gõ chữ, ra vở viết tay", cta: "Dùng thử ngay", href: "/about#tool-nha", bg: "linear-gradient(130deg,#eaf3c8,#cde86b)", light: true, tags: ["16 font tay", "Dấu tiếng Việt", "Xuất PNG/PDF"] },
   { over: "Windows", title: "App Windows miễn phí, không quảng cáo rác", cta: "Xem app Windows", href: "/platform/windows", bg: "linear-gradient(130deg,#0b2a4a,#0e7cc4)" },
   { over: "Android", title: "Thay app đóng bằng app mã nguồn mở", cta: "Xem app Android", href: "/platform/android", bg: "linear-gradient(130deg,#123524,#1d9e6b)" },
   { over: "Web tự host", title: "Tự chạy dịch vụ của riêng bạn", cta: "Xem web tự host", href: "/platform/web", bg: "linear-gradient(130deg,#3a1030,#c22a5c)" },
@@ -38,7 +36,6 @@ export default async function Home() {
       <AdSense />
       <Hero slides={slides} />
       <div className="rx-marquee" aria-hidden="true"><div className="rx-marquee-track"><span>591 app mã nguồn mở ✦ Tải thẳng từ tác giả ✦ Không quảng cáo rác ✦ Android · iOS · Windows · macOS · Linux · Web ✦&nbsp;</span><span>591 app mã nguồn mở ✦ Tải thẳng từ tác giả ✦ Không quảng cáo rác ✦ Android · iOS · Windows · macOS · Linux · Web ✦&nbsp;</span></div></div>
-      <HouseTools />
       {sponsored.length > 0 && (
         <section className="sec" id="sponsored">
           <div className="sec-h"><h2>Tài trợ</h2><span style={{ fontSize: 13 }}>Vị trí trả phí, ghi nhãn rõ ràng</span></div>

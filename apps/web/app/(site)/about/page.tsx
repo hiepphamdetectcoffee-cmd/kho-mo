@@ -20,13 +20,6 @@ export default function About() {
         <li>Có bản phát hành tải được cho ít nhất một nền tảng, hoặc là ứng dụng web tự host.</li>
         <li>Repo Xịn loại bỏ app nhạy cảm: proxy/VPN, đọc truyện lậu, chặn quảng cáo, công cụ xâm nhập, torrent và tải nội dung lậu.</li>
       </ul>
-      <h2 id="tool-nha">Tool nhà Sườn studio</h2>
-      <p>Bên cạnh catalog mã nguồn mở, Sườn studio tự làm một số công cụ cho người Việt, ghi nhãn riêng để phân biệt với app của tác giả khác:</p>
-      <ul>
-        <li><b>Nhà Sao Lưu</b> — sao lưu iPhone về máy tính Windows, dữ liệu nằm trong tay bạn.</li>
-        <li><b>Chữ Tay Việt</b> — gõ chữ, ra vở viết tay: font tay có dấu tiếng Việt, giấy ô ly, xuất PNG/PDF.</li>
-        <li><b>MotionPrompt VN</b> — <a href="https://motionpromptvn.ai.studio" target="_blank" rel="noopener noreferrer">kho prompt video AI</a> của Sườn studio.</li>
-      </ul>
       <p>Muốn app của bạn lên kho? Xem trang <Link href="/submit">Gửi app</Link>. Thấy thông tin sai? <Link href="/contact">Liên hệ</Link> với Sườn studio.</p>
     </article>
   );

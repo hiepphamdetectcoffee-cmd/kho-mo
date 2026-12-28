@@ -3,6 +3,7 @@ import Link from "@/components/Link";
 import { useBarePath } from "@/lib/useLocale";
 import { useState } from "react";
 import { Icon } from "./Icon";
+import { SITE } from "@/lib/site";
 
 export const LogoMark = ({ size = 36 }: { size?: number }) => (
   <svg className="i logo-mark" viewBox="0 0 24 24" style={{ width: size, height: size }} aria-hidden="true">
@@ -61,7 +62,7 @@ export function Sidebar() {
         <Link href="/sponsor" className={"nav-i sponsor-nav" + (on("/sponsor") ? " active" : "")}><Icon n="heart" /><span className="lbl">Quảng cáo</span></Link>
       </nav>
       <div className="foot">
-        <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a> , <Link href="/guides">Hướng dẫn</Link> , <Link href="/about">Giới thiệu</Link> , <Link href="/privacy">Riêng tư</Link> , <Link href="/terms">Điều khoản</Link> , <Link href="/contact">Liên hệ</Link> , <Link href="/submit">Gửi app</Link> , <Link href="/sponsor">Quảng cáo</Link>
+        <a href={SITE.repo} target="_blank" rel="noreferrer">GitHub</a> , <Link href="/guides">Hướng dẫn</Link> , <Link href="/about">Giới thiệu</Link> , <Link href="/privacy">Riêng tư</Link> , <Link href="/terms">Điều khoản</Link> , <Link href="/contact">Liên hệ</Link> , <Link href="/submit">Gửi app</Link> , <Link href="/sponsor">Quảng cáo</Link>
       </div>
     </aside>
   );
