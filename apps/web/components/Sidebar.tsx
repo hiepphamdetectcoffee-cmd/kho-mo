@@ -62,7 +62,7 @@ export function Sidebar() {
         <Link href="/sponsor" className={"nav-i sponsor-nav" + (on("/sponsor") ? " active" : "")}><Icon n="heart" /><span className="lbl">Quảng cáo</span></Link>
       </nav>
       <div className="foot">
-        <a href={SITE.repo} target="_blank" rel="noreferrer">GitHub</a> , <Link href="/guides">Hướng dẫn</Link> , <Link href="/about">Giới thiệu</Link> , <Link href="/privacy">Riêng tư</Link> , <Link href="/terms">Điều khoản</Link> , <Link href="/contact">Liên hệ</Link> , <Link href="/submit">Gửi app</Link> , <Link href="/sponsor">Quảng cáo</Link>
+        <Link href="/guides">Hướng dẫn</Link> , <Link href="/about">Giới thiệu</Link> , <Link href="/privacy">Riêng tư</Link> , <Link href="/terms">Điều khoản</Link> , <Link href="/contact">Liên hệ</Link> , <Link href="/submit">Gửi app</Link> , <Link href="/sponsor">Quảng cáo</Link>
       </div>
     </aside>
   );

@@ -65,7 +65,6 @@ export function MobileNav() {
               <Link href="/terms">Terms</Link>
               <Link href="/refund">Refund policy</Link>
               <Link href="/contact">Contact</Link>
-              <a href={SITE.repo} target="_blank" rel="noreferrer">GitHub <Icon n="external" size={18} /></a>
               <label className="menu-lang">
                 Language
                 <LanguagePicker />

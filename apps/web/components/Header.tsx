@@ -146,13 +146,6 @@ export function Header({ repo }: { repo?: string }) {
         <LanguagePicker />
       </label>
       <Link className="hheart" href="/sponsor" aria-label="Quảng cáo cùng Sườn studio" title="Quảng cáo cùng Sườn studio"><Icon n="heart" /></Link>
-      {repo && (
-        <a className="gh-star" href={repo} target="_blank" rel="noreferrer" aria-label={`Star Repo Xịn on GitHub${stars != null ? ` (${stars} stars)` : ""}`}>
-          <Icon n="github" size={20} />
-          <span className="t">Star</span>
-          {stars != null && <b><Icon n="star" size={14} />{compact(stars)}</b>}
-        </a>
-      )}
     </header>
   );
 }
