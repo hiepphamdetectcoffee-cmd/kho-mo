@@ -10,11 +10,13 @@ const REPOS = "https://repos.ecosyste.ms/api/v1/hosts/GitHub";
 const ADVISORIES = "https://advisories.ecosyste.ms/api/v1/advisories";
 
 /**
- * Throws GhError: 404 = not in the index, anything else = could not ask. Not kept in Next's data cache:
- * every entry is a cache write, which free hosting plans limit (Cloudflare KV, Vercel ISR writes).
+ * Throws GhError: 404 = not in the index, anything else = could not ask.
+ * The revalidate option is required: app detail pages are ISR (revalidate = 3600), and an
+ * uncached fetch inside one makes Next throw at runtime on Cloud Run ("page changed from
+ * static to dynamic"), which surfaced as Internal Server Error on every app page.
  */
 async function eco<T>(url: string): Promise<T> {
-  const res = await fetch(url, { headers: { Accept: "application/json" }, signal: AbortSignal.timeout(8000) }).catch(() => null);
+  const res = await fetch(url, { headers: { Accept: "application/json" }, next: { revalidate: 3600 }, signal: AbortSignal.timeout(8000) }).catch(() => null);
   if (!res?.ok) throw new GhError(res?.status ?? 503, url);
   return (await res.json()) as T;
 }

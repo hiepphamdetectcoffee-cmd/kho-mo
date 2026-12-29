@@ -8,7 +8,7 @@ import { notFound } from "next/navigation";
 import Link from "@/components/Link";
 import { LicenseShield } from "@/components/LicenseShield";
 import { Icon } from "@/components/Icon";
-import { GhError, getIcon, getInstallCommands, getPlayPackage, getScreenshots, pickAsset, type Asset } from "@/lib/github";
+import { GhError, getIcon, getInstallCommands, getPlayPackage, getScreenshots, pickAsset, safe, type Asset } from "@/lib/github";
 import { loadRepo } from "@/lib/repo";
 import { playUrl } from "@/lib/playstore";
 import { catalogGet, catalogSimilar, categoriesOf, isBlocked, isHeld } from "@/lib/catalog";
@@ -78,12 +78,13 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
     else if (e instanceof GhError && !e.missing) return <Busy what={`${owner}/${repo}`} />;
     else notFound();
   }
+  // every external lookup is best-effort: a GitHub/Play outage must not 500 a page the catalog can render
   const [similar, liveIcon, installs, shots, playId] = await Promise.all([
-    Promise.resolve(catalogSimilar(app, 4)),
-    catalogGet(app.fullName)?.icon ? Promise.resolve(undefined) : getIcon(owner, repo, false),
-    catalogGet(app.fullName)?.installs ? Promise.resolve(catalogGet(app.fullName)!.installs!) : getInstallCommands(owner, repo),
-    catalogGet(app.fullName)?.screenshots ? Promise.resolve(catalogGet(app.fullName)!.screenshots!) : getScreenshots(owner, repo),
-    getPlayPackage(owner, repo, !!release && !!pickAsset(release.assets, "android")),
+    safe(Promise.resolve(catalogSimilar(app, 4)), []),
+    catalogGet(app.fullName)?.icon ? Promise.resolve(undefined) : safe(getIcon(owner, repo, false), undefined),
+    catalogGet(app.fullName)?.installs ? Promise.resolve(catalogGet(app.fullName)!.installs!) : safe(getInstallCommands(owner, repo), []),
+    catalogGet(app.fullName)?.screenshots ? Promise.resolve(catalogGet(app.fullName)!.screenshots!) : safe(getScreenshots(owner, repo), []),
+    safe(getPlayPackage(owner, repo, !!release && !!pickAsset(release.assets, "android")), undefined),
   ]);
   const icon = catalogGet(app.fullName)?.icon ?? liveIcon;
   const cats = categoriesOf(app);
@@ -105,7 +106,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
   const apk = perPlatform.find((x) => x.p === "android")?.a;
   // the files behind the buttons; the catalog's list stands in while GitHub is busy
   const listed: ListedFile[] = release ? perPlatform.map((x) => x.a) : Object.values(catalogGet(app.fullName)?.downloads ?? {}).filter((d) => d.file);
-  const security = await securityOf(app.fullName, listed, release?.tag ?? catalogGet(app.fullName)?.version);
+  const security = await safe(securityOf(app.fullName, listed, release?.tag ?? catalogGet(app.fullName)?.version), { state: "none" as const, queued: false, files: [], advisories: null, scorecard: null });
   const held = isHeld(app.fullName); // flagged by the malware scan: nothing to download until reviewed
 
   const platformNames = perPlatform.map((x) => PLATFORMS[x.p].label);

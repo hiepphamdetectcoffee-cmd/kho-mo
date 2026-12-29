@@ -21,7 +21,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
         <Header repo={SITE.repo || undefined} />
         {children}
         <footer className="site-foot">
-          <Link href="/categories">Danh mục</Link><Link href="/submit">Gửi app</Link><Link href="/sponsor">Quảng cáo</Link><Link href="/about">Giới thiệu</Link><Link href="/privacy">Chính sách riêng tư</Link><Link href="/terms">Điều khoản</Link><Link href="/contact">Liên hệ</Link><span>© 2026 Sườn studio. Dữ liệu catalog kế thừa dự án mã nguồn mở GetFoss (MIT).</span>
+          <Link href="/categories">Danh mục</Link><Link href="/submit">Gửi app</Link><Link href="/sponsor">Quảng cáo</Link><Link href="/about">Giới thiệu</Link><Link href="/privacy">Chính sách riêng tư</Link><Link href="/terms">Điều khoản</Link><Link href="/contact">Liên hệ</Link><span>© 2026 Sườn studio.</span>
         </footer>
       </main>
       <MobileNav />

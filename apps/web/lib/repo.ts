@@ -45,7 +45,7 @@ async function latestRelease(owner: string, repo: string): Promise<Release | nul
   const pick = list.find((r) => r.tag === version) ?? list.find((r) => !r.prerelease) ?? null;
   if (!pick || pick.body) return pick;
   // the index has no notes for this release (it lags, or does not know the repo): one cached call asks GitHub for them
-  const live = await getLatestRelease(owner, repo, 3600, true);
+  const live = await getLatestRelease(owner, repo, 3600, true).catch(() => null); // GitHub busy/rate-limited: catalog data still renders
   return live && live.tag === pick.tag ? { ...pick, body: live.body, publishedAt: pick.publishedAt || live.publishedAt } : pick;
 }
 
@@ -54,8 +54,14 @@ async function latestRelease(owner: string, repo: string): Promise<Release | nul
  * Throws GhError(404) for a repo neither of them has. Memoised per request.
  */
 export const loadRepo = cache(async (owner: string, repo: string): Promise<RepoView> => {
-  const app = catalogGet(`${owner}/${repo}`) ?? (await getApp(owner, repo));
-  return { app, release: await latestRelease(owner, repo) };
+  const known = catalogGet(`${owner}/${repo}`);
+  const app = known ?? (await getApp(owner, repo));
+  try {
+    return { app, release: await latestRelease(owner, repo) };
+  } catch (e) {
+    if (known) return { app, release: catalogRelease(known) }; // external APIs down: serve catalog, never 500
+    throw e;
+  }
 });
 
 /** Developer profile. Throws GhError(404) only if neither source knows the account. */
