@@ -4,6 +4,7 @@ import type { PlatformId } from "./platforms";
 import { autoCategories, isCategory, type CategoryId } from "./categories";
 import { runtime } from "./admin/runtime";
 import { isSensitive, VN_DESCRIPTIONS, VN_FEATURED } from "./vn";
+import { matchesFilter, sortApps, type AppFilter } from "./filters";
 
 interface Catalog { generatedAt: string; apps: App[] }
 const catalog = raw as unknown as Catalog;
@@ -106,12 +107,13 @@ export function catalogPlatform(id: PlatformId, n: number): App[] {
     .map((a) => ({ ...a, download: a.downloads![id], ...(rank(a) === 0 ? { sponsored: true } : {}) }));
 }
 
-export function catalogSearch(q: string, n = 48, platform?: PlatformId): App[] {
+export function catalogSearch(q: string, n = 48, platform?: PlatformId, filter?: AppFilter): App[] {
   const terms = q.toLowerCase().split(/\s+/).filter(Boolean);
   if (!terms.length) return [];
   const scored: { a: App; s: number }[] = [];
   for (const a of visible()) {
     if (platform && !a.downloads?.[platform]) continue;
+    if (filter && !matchesFilter(a, filter)) continue;
     const name = a.name.toLowerCase();
     const desc = a.description.toLowerCase();
     let s = 0;
@@ -125,10 +127,10 @@ export function catalogSearch(q: string, n = 48, platform?: PlatformId): App[] {
     }
     if (s > 0) scored.push({ a, s: s + Math.log10(a.stars + 1) });
   }
-  return scored
-    .sort((x, y) => y.s - x.s)
+  const ranked = scored.sort((x, y) => y.s - x.s).map(({ a }) => a);
+  return sortApps(ranked, filter?.sort)
     .slice(0, n)
-    .map(({ a }) => ({ ...a, download: platform ? a.downloads?.[platform] : a.downloads ? Object.values(a.downloads)[0] : undefined }));
+    .map((a) => ({ ...a, download: platform ? a.downloads?.[platform] : a.downloads ? Object.values(a.downloads)[0] : undefined }));
 }
 
 export function catalogHas(fullName: string): boolean {

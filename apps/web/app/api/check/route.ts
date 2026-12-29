@@ -30,7 +30,7 @@ export async function GET(req: Request) {
   if (!app.license) issues.push("No recognised open-source license. Add a LICENSE file (MIT, GPL, Apache-2.0, …).");
   if (!release) issues.push("No published GitHub release. Publish a release and attach installers to it.");
   else if (!platforms.length)
-    issues.push("The latest release has no installable files GetFoss recognises (.apk, .ipa, .exe/.msi, .dmg/.pkg, .AppImage/.deb/.rpm/.flatpak/.snap).");
+    issues.push("The latest release has no installable files Repo Xịn recognises (.apk, .ipa, .exe/.msi, .dmg/.pkg, .AppImage/.deb/.rpm/.flatpak/.snap).");
   const minStars = platforms.length ? Math.min(...platforms.map((p) => PLATFORMS[p.id as keyof typeof PLATFORMS].minStars)) : 0;
   if (platforms.length && app.stars < minStars)
     issues.push(`Needs at least ${minStars} stars to be discovered automatically (has ${app.stars}).`);

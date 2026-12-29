@@ -47,19 +47,19 @@ export function securitySummary(s: Security): { tone: Tone; title: string; detai
   const affected = s.advisories?.filter((a) => a.status === "affected").length ?? 0;
   const also = affected ? ` The project reports ${affected} ${affected === 1 ? "vulnerability" : "vulnerabilities"} affecting this version.` : "";
   if (s.state === "held")
-    return { tone: "bad", title: "Downloads held: a file was flagged", detail: "The malware scan flagged a file in this project. GetFoss has withheld the downloads until somebody reviews it. A scanner can be wrong, but do not install this file meanwhile." };
+    return { tone: "bad", title: "Downloads held: a file was flagged", detail: "The malware scan flagged a file in this project. Repo Xịn has withheld the downloads until somebody reviews it. A scanner can be wrong, but do not install this file meanwhile." };
   if (s.state === "scanned") {
     const cleared = s.files.some((f) => f.result === "cleared");
     return {
       tone: affected || cleared ? "warn" : "ok",
       title: cleared ? "Flagged, then reviewed" : "No known malware found",
-      detail: (cleared ? "The scanner flagged a file and GetFoss judged it a false positive." : "The main downloads were scanned with ClamAV. This is not a guarantee: new or hidden malware can pass.") + also,
+      detail: (cleared ? "The scanner flagged a file and Repo Xịn judged it a false positive." : "The main downloads were scanned with ClamAV. This is not a guarantee: new or hidden malware can pass.") + also,
     };
   }
   const waiting = s.queued ? " A scan is queued; check back later." : "";
   if (s.state === "partial") return { tone: "warn", title: "Only partly scanned", detail: `Some of the main downloads have not been scanned.${waiting}${also}` };
   if (s.state === "none") return { tone: "unknown", title: "Not scanned for malware", detail: `There is no release file to scan.${also}` };
-  return { tone: affected ? "warn" : "unknown", title: "Not scanned for malware", detail: `GetFoss has not scanned these files.${waiting}${also}` };
+  return { tone: affected ? "warn" : "unknown", title: "Not scanned for malware", detail: `Repo Xịn has not scanned these files.${waiting}${also}` };
 }
 
 export const FILE_RESULT: Record<FileResult, string> = {

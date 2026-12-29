@@ -7,6 +7,8 @@ import { breadcrumbSchema, itemListSchema } from "@/lib/seo";
 import { Grid } from "@/components/AppTile";
 import { MoreGrid } from "@/components/MoreGrid";
 import { catalogPlatform } from "@/lib/catalog";
+import { AppFilters } from "@/components/AppFilters";
+import { applyFilter, hasFilter, parseFilter } from "@/lib/filters";
 import { PLATFORMS, PLATFORM_ORDER, isPlatform } from "@/lib/platforms";
 
 export const revalidate = 3600; // admin changes show up at once: the admin actions revalidate
@@ -43,20 +45,23 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   };
 }
 
-export default async function PlatformPage({ params }: { params: Promise<{ slug: string }> }) {
+export default async function PlatformPage({ params, searchParams }: { params: Promise<{ slug: string }>; searchParams: Promise<{ cat?: string; lic?: string; stars?: string; install?: string; fresh?: string; sort?: string }> }) {
   const { slug } = await params;
   if (!isPlatform(slug)) notFound();
+  const filter = parseFilter(await searchParams);
   await ensureRuntime();
-  const apps = catalogPlatform(slug, 2000);
+  const all = catalogPlatform(slug, 2000);
+  const apps = applyFilter(all, filter);
   return (
     <>
       <JsonLd data={[itemListSchema(`Open-source ${PLATFORMS[slug].label} apps`, apps, `/platform/${slug}`), breadcrumbSchema([{ name: "Home", path: "/" }, { name: PLATFORMS[slug].label, path: `/platform/${slug}` }])]} />
       <AdSense />
       <nav className="crumbs"><a href="/">Home</a><span>/</span><span className="cur">{PLATFORMS[slug].label}</span></nav>
       <section className="sec" style={{ marginTop: 24 }}>
-        <div className="sec-h"><h1>{PLATFORMS[slug].label} apps</h1><span style={{ fontSize: 14 }}>{apps.length} apps</span></div>
+        <div className="sec-h"><h1>{PLATFORMS[slug].label} apps</h1><span style={{ fontSize: 14 }}>{apps.length} app{hasFilter(filter) ? ` sau lọc (tổng ${all.length})` : ""}</span></div>
         <p className="cat-sub">{BLURB[slug]}</p>
-        {apps.length ? <MoreGrid apps={apps} platform={slug} /> : <Grid apps={apps} platform={slug} />}
+        <AppFilters path={`/platform/${slug}`} base={{}} filter={filter} count={apps.length} />
+        {apps.length ? <MoreGrid key={JSON.stringify(filter)} apps={apps} platform={slug} /> : <Grid apps={apps} platform={slug} empty="Chưa có app nào khớp bộ lọc." />}
       </section>
       <section className="prose guide">
         <h2>Installing apps on {slug === "web" ? "your own server" : PLATFORMS[slug].label}</h2>

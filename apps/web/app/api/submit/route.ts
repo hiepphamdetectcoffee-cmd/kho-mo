@@ -19,7 +19,7 @@ export async function POST(req: Request) {
 
   await ensureRuntime();
   if (isBlocked(repo)) return NextResponse.json({ ok: false, error: "This repository can't be listed." }, { status: 403 });
-  if (catalogHas(repo)) return NextResponse.json({ ok: true, message: "Already listed on GetFoss." });
+  if (catalogHas(repo)) return NextResponse.json({ ok: true, message: "Already listed on Repo Xịn." });
 
   let view;
   try {

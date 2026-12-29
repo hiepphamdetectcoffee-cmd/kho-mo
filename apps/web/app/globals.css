@@ -969,3 +969,7 @@ body{background:
   .coffee-modal{padding:26px 20px 22px;border-radius:24px}
   .coffee-modal h2{font-size:27px}
 }
+.app-filters{margin-top:4px}
+.filter-label{display:inline-flex;align-items:center;height:34px;font-size:13px;font-weight:700;color:var(--text-2);white-space:nowrap;min-width:76px}
+.filter-count{display:inline-flex;align-items:center;height:34px;font-size:14px;font-weight:600;color:var(--text)}
+.filter-clear{color:#fff;background:var(--accent)}
