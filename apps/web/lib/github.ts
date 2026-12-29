@@ -7,10 +7,12 @@ import { cacheGet, cacheSet } from "./diskcache";
 import { PLATFORMS, type PlatformId, platformsFromAssets } from "./platforms";
 
 const API = "https://api.github.com";
-const ISR = !!process.env.VERCEL;
+/** Production (Vercel, Cloudflare, AI Studio/Cloud Run, self-host) serves ISR pages, where no-store fetches throw at runtime. */
+const ISR = !!process.env.VERCEL || process.env.NODE_ENV === "production";
 /**
- * Fetch options for data that may be an hour old. "no-store" forces every page that asks to render on each visit; on Vercel
- * Next's fetch cache is used instead, which lets those pages be cached. Elsewhere nothing is cached, as before.
+ * Fetch options for data that may be an hour old. "no-store" forces every page that asks to render on each visit, and
+ * inside an ISR page (app/[owner]/[repo], revalidate = 3600) Next refuses it outright at runtime ("Page changed from
+ * static to dynamic"), so production always uses Next's fetch cache; only dev stays uncached.
  */
 export const FRESH: { cache?: "no-store"; next?: { revalidate: number } } = ISR ? { next: { revalidate: 3600 } } : { cache: "no-store" };
 
