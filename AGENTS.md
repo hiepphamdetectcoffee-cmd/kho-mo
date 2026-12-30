@@ -10,7 +10,7 @@ npm run dev        # website, http://localhost:3000 (only one dev server per che
 npm run mobile     # Expo dev server for the app
 npm run typecheck  # type check every workspace
 npm run build      # website production build
-npm run ingest     # rebuild apps/web/data/catalog.json from GitHub (needs GITHUB_TOKEN)
+npm run ingest     # add new apps to apps/web/data/catalog.json and refresh the rest; never drops imported ones (needs GITHUB_TOKEN)
 ```
 
 Run these from the repository root. There is no test suite or linter. Before calling a change done, run the type check and the build (CI runs both, plus `npm audit`), and look at UI changes in light and dark theme, at desktop width and at 760px or less.
