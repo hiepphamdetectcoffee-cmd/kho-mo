@@ -35,6 +35,15 @@ export async function loadReleases(owner: string, repo: string, n = 100): Promis
   // and the index can lag behind or not have the project at all
   const own = SITE.repo.toLowerCase().endsWith(`/${owner}/${repo}`.toLowerCase());
   const newest = own ? await getLatestRelease(owner, repo, 600, true) : null;
+  // the index can also know the version but miss some of its files: add the ones the catalog saw
+  if (current) {
+    list = list.map((r) => {
+      if (r.tag !== current.tag) return r;
+      const have = new Set(r.assets.map((a) => a.name));
+      const missed = current.assets.filter((a) => !have.has(a.name));
+      return missed.length ? { ...r, assets: [...r.assets, ...missed] } : r;
+    });
+  }
   return [current, newest].reduce<Release[]>((all, r) => (r && !all.some((x) => x.tag === r.tag) ? [r, ...all] : all), list);
 }
 

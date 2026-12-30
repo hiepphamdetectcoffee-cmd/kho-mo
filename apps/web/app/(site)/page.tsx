@@ -50,7 +50,7 @@ export default async function Home() {
       )}
       {picks.length > 0 && (
         <section className="sec" id="picks">
-          <div className="sec-h"><h2>Repo Xịn chọn lọc</h2></div>
+          <div className="sec-h"><h2><span translate="no">Repo Xịn</span> chọn lọc</h2></div>
           <Grid apps={picks} />
         </section>
       )}
@@ -72,7 +72,7 @@ export default async function Home() {
           </div>
           <Grid apps={lists[k]} platform={id} />
         </section>
-        {k === 1 && <AdSlot label="Vị trí quảng cáo trong danh sách" />}
+        {k === 1 && <AdSlot />}
         </div>
       ))}
     </>

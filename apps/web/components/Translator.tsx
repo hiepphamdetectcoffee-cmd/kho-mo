@@ -1,17 +1,19 @@
 "use client";
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
-import { findLocale, LANG_KEY, localeIn, withLocale } from "@/lib/i18n";
+import { findLocale, HOME_LOCALE, isVietnamese, LANG_KEY, localeIn, withLocale } from "@/lib/i18n";
 
 const ATTRS = ["placeholder", "aria-label", "title", "alt"];
 /** text that must stay as written: code, names (translate="no"), ads */
 const SKIP = "script,style,noscript,code,pre,kbd,textarea,svg,.adsbygoogle,[translate=no]";
+/** platform names, which Google would turn into the everyday word ("cửa sổ") */
+const NAMES = new Set(["Android", "iOS", "Windows", "macOS", "Linux"]);
 const MAX_LENGTH = 1500;
 const STORED = 3000;
 
 /** Translates whatever the page shows, including what appears later (search results, pop-ups, "load more"). */
 function translatePage(lang: string, rtl: boolean) {
-  const store = `tr:${lang}`;
+  const store = `tr3:${lang}`; // "tr:" held texts translated from the wrong language
   let known = new Map<string, string>();
   try { known = new Map(JSON.parse(localStorage.getItem(store) ?? "[]")); } catch { /* start empty */ }
 
@@ -23,7 +25,7 @@ function translatePage(lang: string, rtl: boolean) {
 
   const queue = (node: Node, slot: string, value: string | null, write: (v: string) => void) => {
     const text = value?.replace(/\s+/g, " ").trim();
-    if (!value || !text || text.length > MAX_LENGTH || !/\p{L}{2}/u.test(text) || done.get(node)?.get(slot) === value) return;
+    if (!value || !text || text.length > MAX_LENGTH || NAMES.has(text) || !/\p{L}{2}/u.test(text) || (lang === "vi" && isVietnamese(text)) || (lang === "en" && !isVietnamese(text)) || done.get(node)?.get(slot) === value) return;
     const apply = (translated: string) => {
       // keep the spaces around the text: React splits one sentence into several nodes
       const out = (value.match(/^\s*/)?.[0] ?? "") + translated + (value.match(/\s*$/)?.[0] ?? "");
@@ -70,10 +72,10 @@ function translatePage(lang: string, rtl: boolean) {
     try {
       const res = await fetch("/api/translate", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lang, texts }) });
       const { translations } = (await res.json()) as { translations?: string[] };
-      if (stopped || !translations) return; // left in English
+      if (stopped || !translations) return; // left as written
       texts.forEach((t, i) => { known.set(t, translations[i]); callbacks[i].forEach((f) => f(translations[i])); });
       try { localStorage.setItem(store, JSON.stringify([...known].slice(-STORED))); } catch { /* storage full or blocked */ }
-    } catch { /* offline: left in English */ }
+    } catch { /* offline: left as written */ }
   }
 
   const observer = new MutationObserver((changes) => {
@@ -95,8 +97,8 @@ export function Translator() {
   useEffect(() => {
     if (localeIn(location.pathname)) return;
     let saved: string | null = null;
-    try { saved = localStorage.getItem(LANG_KEY); } catch { /* English */ }
-    const code = findLocale(saved)?.code ?? "en";
+    try { saved = localStorage.getItem(LANG_KEY); } catch { /* default */ }
+    const code = findLocale(saved)?.code ?? HOME_LOCALE;
     history.replaceState(history.state, "", withLocale(location.pathname + location.search + location.hash, code));
   }, [path]);
 
@@ -104,7 +106,8 @@ export function Translator() {
     const locale = findLocale(localeIn(location.pathname));
     if (!locale) return;
     document.documentElement.lang = locale.g ?? locale.code;
-    if (locale.code !== "en") return translatePage(locale.code, !!locale.rtl);
+    document.documentElement.dir = locale.rtl ? "rtl" : "ltr";
+    return translatePage(locale.code, !!locale.rtl);
   }, [path]);
 
   return null;

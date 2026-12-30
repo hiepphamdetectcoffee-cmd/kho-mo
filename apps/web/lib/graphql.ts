@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 import { githubToken } from "./auth";
 import { cacheGet, cacheSet } from "./diskcache";
-import { FRESH, GhError, pickAsset, sha256Of, type App, type Download, type Release } from "./github";
+import { FRESH, getLatestRelease, GhError, pickAsset, sha256Of, type App, type Download, type Release } from "./github";
 import { PLATFORM_ORDER, type PlatformId } from "./platforms";
 
 /**
@@ -17,7 +17,7 @@ fragment R on Repository {
   repositoryTopics(first: 12) { nodes { topic { name } } }
   latestRelease {
     tagName name description publishedAt isPrerelease
-    releaseAssets(first: 60) { nodes { name size downloadUrl downloadCount digest } }
+    releaseAssets(first: 100) { totalCount nodes { name size downloadUrl downloadCount digest } }
   }
 }`;
 
@@ -25,6 +25,15 @@ fragment R on Repository {
 type Node = any;
 
 export interface RepoData { app: App; release: Release | null }
+
+function downloadsOf(release: Release | null): App["downloads"] {
+  const downloads: Partial<Record<PlatformId, Download>> = {};
+  for (const id of PLATFORM_ORDER) {
+    const a = release && id !== "web" ? pickAsset(release.assets, id) : undefined;
+    if (a) downloads[id] = { url: a.url, name: a.name, size: a.size, file: true };
+  }
+  return Object.keys(downloads).length ? downloads : undefined;
+}
 
 function toRepo(n: Node): RepoData {
   const lic = n.licenseInfo?.spdxId;
@@ -45,14 +54,6 @@ function toRepo(n: Node): RepoData {
         })),
       }
     : null;
-  const downloads: Partial<Record<PlatformId, Download>> = {};
-  if (release) {
-    for (const id of PLATFORM_ORDER) {
-      if (id === "web") continue;
-      const a = pickAsset(release.assets, id);
-      if (a) downloads[id] = { url: a.url, name: a.name, size: a.size, file: true };
-    }
-  }
   const app: App = {
     owner: n.owner.login,
     name: n.name,
@@ -68,7 +69,7 @@ function toRepo(n: Node): RepoData {
     url: n.url,
     pushedAt: n.pushedAt,
     version: release?.tag,
-    downloads: Object.keys(downloads).length ? downloads : undefined,
+    downloads: downloadsOf(release),
   };
   return { app, release };
 }
@@ -110,16 +111,24 @@ const BATCH = 25; // 40 repos with their release files is over GitHub's resource
 async function fetchInto(chunk: string[], out: Map<string, RepoData>): Promise<void> {
   const body = chunk.map((f, k) => { const [o, n] = f.split("/"); return `r${k}: repository(owner: "${o}", name: "${n}") { ...R }`; }).join("\n");
   try {
+    const long: string[] = []; // releases with more files than one answer holds
     const data = await gql<Record<string, Node | null>>(`query { ${body} }\n${REPO}`);
     chunk.forEach((f, k) => {
       const n = data[`r${k}`];
       if (!n) return;
       try {
         out.set(f.toLowerCase(), toRepo(n));
+        if (n.latestRelease?.releaseAssets?.totalCount > 100) long.push(f);
       } catch (e) {
         console.error("graphql sent incomplete data for", f, e instanceof Error ? e.message : e); // one repo, not the batch
       }
     });
+    for (const f of long) {
+      const [o, name] = f.split("/");
+      const release = await getLatestRelease(o, name); // REST lists every file
+      const repo = out.get(f.toLowerCase())!;
+      if (release) out.set(f.toLowerCase(), { app: { ...repo.app, version: release.tag, downloads: downloadsOf(release) }, release });
+    }
   } catch (e) {
     if (e instanceof TooBig && chunk.length > 1) {
       const half = Math.ceil(chunk.length / 2);

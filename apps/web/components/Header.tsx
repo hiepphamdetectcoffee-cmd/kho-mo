@@ -134,7 +134,7 @@ export function Header({ repo }: { repo?: string }) {
             ))}
             <li>
               <button type="submit" className="all">
-                <Icon n="search" size={18} /> Tìm tất cả với “{q.trim()}”
+                <Icon n="search" size={18} /> <span>Tìm tất cả với “<span translate="no">{q.trim()}</span>”</span>
               </button>
             </li>
           </ul>

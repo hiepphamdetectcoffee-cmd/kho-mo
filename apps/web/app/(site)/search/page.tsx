@@ -55,15 +55,15 @@ export default async function Search({ searchParams }: { searchParams: Promise<S
   // No barriers: any repo with installable release files counts as an app, even without a license / many stars.
   const liveApps = applyFilter(liveAll.filter((a) => a.downloads && (!platform || a.downloads[platform])), filter);
   const appHits = wantApps ? [...catHits, ...liveApps].slice(0, type === "apps" ? 60 : 12) : [];
-  const repos = type === "repos" || type === "all" ? applyFilter(liveAll, filter) : [];
+  const repos = type === "repos" || type === "all" ? applyFilter(liveAll.filter((a) => !platform || a.downloads?.[platform]), filter) : [];
 
   const total = appHits.length + repos.length + devs.length + inCollection.length;
-  const noneText = (what: string) => <>Không tìm thấy {what} cho “{q}”. Kiểm tra lại chính tả hoặc thử bộ lọc khác.</>;
+  const noneText = (what: string) => <>Không tìm thấy {what} cho “<span translate="no">{q}</span>”. Kiểm tra lại chính tả hoặc thử bộ lọc khác.</>;
 
   return (
     <section className="sec" style={{ marginTop: 24 }}>
       <div className="sec-h">
-        <h2>Kết quả cho “{q}”</h2>
+        <h2>Kết quả cho “<span translate="no">{q}</span>”</h2>
         <span style={{ fontSize: 14 }}>{total} kết quả{hasFilter(filter) ? " sau lọc" : ""}</span>
       </div>
       <SearchFilters q={q} type={type} platform={platform} filter={filter} />

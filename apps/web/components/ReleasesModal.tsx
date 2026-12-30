@@ -61,7 +61,7 @@ export function ReleasesModal({ repo, repoUrl }: { repo: string; repoUrl: string
               {rels?.map((r, i) => (
                 <section className="rel-item" key={r.tag}>
                   <div className="rel-top">
-                    <b>{r.name !== r.tag && r.name ? `${r.tag} · ${r.name}` : r.tag}</b>
+                    <b translate="no">{r.name !== r.tag && r.name ? `${r.tag} · ${r.name}` : r.tag}</b>
                     {i === firstStable && <span className="pill ok">Latest</span>}
                     {r.prerelease && <span className="pill">Pre-release</span>}
                     {r.date && <span className="rel-date">{ago(r.date)}</span>}
@@ -70,7 +70,7 @@ export function ReleasesModal({ repo, repoUrl }: { repo: string; repoUrl: string
                   {r.notes.trim() && <Expandable max={140}><Markdown>{r.notes}</Markdown></Expandable>}
 
                   {r.downloads.map((d) => (
-                    <a key={d.platform} className="dl-row" href={d.url} aria-label={`Download ${r.tag} for ${d.label}`}>
+                    <a key={d.platform} className="dl-row" translate="no" href={d.url} aria-label={`Download ${r.tag} for ${d.label}`}>
                       <Icon n={d.platform} size={22} />
                       <span className="tx"><b>{d.label}</b><span>{d.name}</span></span>
                       <span className="sz">{bytes(d.size)}</span>

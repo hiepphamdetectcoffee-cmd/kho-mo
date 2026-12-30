@@ -1,9 +1,9 @@
 /**
- * Languages the site can be read in. Pages are written in English and translated live in the browser
+ * Languages the site can be read in. Pages are written in Vietnamese and English and translated live in the browser
  * (components/Translator.tsx); the language is the first part of the URL: /ta/about, /en/about.
  */
-import { LOCALES, findLocale } from "@getfoss/shared/locales";
-export { LOCALES, findLocale };
+import { HOME_LOCALE, LOCALES, findLocale, isVietnamese } from "@getfoss/shared/locales";
+export { HOME_LOCALE, LOCALES, findLocale, isVietnamese };
 
 /** "/ta/about" → "ta"; null when the path has no language part. */
 export const localeIn = (path: string) => findLocale(path.split("/")[1])?.code ?? null;

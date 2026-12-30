@@ -33,6 +33,7 @@ export function CoffeeButton() {
         ref={btnRef}
         type="button"
         className="coffee-fab"
+        aria-label="Mời cà phê"
         aria-haspopup="dialog"
         aria-expanded={open}
         onClick={() => setOpen(true)}

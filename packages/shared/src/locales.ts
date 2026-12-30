@@ -25,5 +25,12 @@ export const LOCALES: { code: string; label: string; g?: string; rtl?: true }[] 
   { code: "ko", label: "한국어" },
 ];
 
+/** The language the website is written in; what visitors get until they choose another. */
+export const HOME_LOCALE = "vi";
+
+/** Page text is a mix: Vietnamese written for this site, English from the original project and from GitHub. */
+export const isVietnamese = (text: string) =>
+  /[ăđơưĂĐƠƯ\u1EA0-\u1EF9]/.test(text) || /(^|[^\p{L}])(khám phá|khác|xem|tìm|tài trợ|và|là|mã|nhà)(?!\p{L})/iu.test(text);
+
 export const findLocale = (code: string | null | undefined) => LOCALES.find((l) => l.code === code);
 

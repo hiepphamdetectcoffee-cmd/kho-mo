@@ -4,7 +4,9 @@ import { CONFIG_FILES, configPackage, playPackage, playUrl } from "./playstore";
 import type { CategoryId } from "./categories";
 import { githubToken } from "./auth";
 import { cacheGet, cacheSet } from "./diskcache";
-import { PLATFORMS, type PlatformId, platformsFromAssets } from "./platforms";
+import { PLATFORMS, pickAsset, type PlatformId, platformsFromAssets } from "./platforms";
+
+export { pickAsset };
 
 const API = "https://api.github.com";
 /** Production (Vercel, Cloudflare, AI Studio/Cloud Run, self-host) serves ISR pages, where no-store fetches throw at runtime. */
@@ -131,14 +133,6 @@ async function search(q: string, perPage: number, page = 1, licensedOnly = true)
   );
   const apps = data.items.map(toApp);
   return licensedOnly ? apps.filter(isOpen) : apps;
-}
-
-const JUNK = /(source|src|debug|sha\d*|checksum|\.sig|\.asc|\.sbom|\.blockmap|\.yml|\.txt|\.json)/i;
-
-/** Best release file for a platform (skips checksums, sources, debug builds). */
-export function pickAsset(assets: Asset[], id: PlatformId): Asset | undefined {
-  const re = PLATFORMS[id].asset;
-  return assets.find((a) => re.test(a.name) && !JUNK.test(a.name));
 }
 
 /** Candidate repos for a platform: `pages` x 100 results per topic. Used by the ingest job. */

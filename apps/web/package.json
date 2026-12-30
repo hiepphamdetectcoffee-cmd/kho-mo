@@ -7,14 +7,15 @@
     "build": "next build",
     "start": "next start",
     "ingest": "tsx --env-file-if-exists=.env.local scripts/ingest.ts",
+    "refresh:downloads": "tsx --env-file-if-exists=.env.local scripts/refresh-downloads.ts",
     "scan": "tsx --env-file-if-exists=.env.local scripts/scan.ts",
     "icons": "tsx --env-file-if-exists=.env.local scripts/fill-icons.ts",
     "typecheck": "tsc --noEmit",
     "cf:build": "opennextjs-cloudflare build",
     "cf:preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "cf:deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
-    "import:hiwiki": "node scripts/import-hiwiki.mjs",
-    "import:6769skills": "node scripts/import-6769skills.mjs"
+    "import:hiwiki": "tsx scripts/import-hiwiki.mjs",
+    "import:6769skills": "tsx scripts/import-6769skills.mjs"
   },
   "dependencies": {
     "@getfoss/shared": "*",

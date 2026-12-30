@@ -795,7 +795,7 @@ details.more summary::-webkit-details-marker{display:none}
   --accent:#2451e6;--success:#0e8a5f;--lime:#b7e04a;--coral:#ff5c39;
   --house:#e04a26;--house-bg:#ffe9e2;--pink:#e04a26;
   --r-card:20px;--r-btn:14px;
-  --font:"Be Vietnam Pro",-apple-system,"SF Pro Display",system-ui,sans-serif;
+  --font:var(--font-bvp),"Be Vietnam Pro",-apple-system,"SF Pro Display",system-ui,sans-serif;
   --ease-out:cubic-bezier(.23,1,.32,1);--ease-io:cubic-bezier(.77,0,.175,1);
   --shadow:0 1px 2px rgba(10,15,28,.05),0 10px 30px -18px rgba(10,15,28,.28);
   --shadow-lg:0 2px 4px rgba(10,15,28,.06),0 24px 48px -20px rgba(10,15,28,.38);
@@ -836,6 +836,7 @@ body{background:
 .gh-star:hover{transform:translateY(-2px)}
 .gh-star b{background:color-mix(in srgb,var(--bg) 18%,transparent);color:inherit}
 .suggest{border:1px solid var(--line);box-shadow:var(--shadow-lg)}
+header.top{position:relative;z-index:30} /* keeps the suggestions above the hero, which is animated and so painted later */
 
 /* hero */
 .hero{border-radius:28px;box-shadow:var(--shadow-lg);animation:rx-hero-in .7s var(--ease-out) both}
@@ -990,3 +991,31 @@ body{background:
 .skill-repo{font-size:13px;color:var(--accent);overflow-wrap:anywhere}
 .skill-card .skill-copy{align-self:flex-start}
 .skill-pager{margin-top:18px;align-items:center}
+
+/* narrow screens: just the cup, so the button does not cover the cards under it */
+@media (max-width:1100px){
+  .coffee-fab{padding:8px;gap:0}
+  .coffee-fab-t{display:none}
+}
+
+/* ───────── right-to-left languages ───────── */
+[dir=rtl] .side{left:auto;right:var(--side-left)}
+[dir=rtl] .wrap{margin-left:0;margin-right:var(--wrap-l);padding-left:var(--pad-r);padding-right:0}
+[dir=rtl] .nav-i{text-align:right}
+[dir=rtl] .nav-i .ch{margin-left:0;margin-right:auto}
+[dir=rtl] .sub{margin:0 50px 4px 0}
+[dir=rtl] :is(.track,.rx-marquee,.arrows){direction:ltr} /* moved with translateX and left/right arrows */
+[dir=rtl] .slide-c{direction:rtl;margin-left:auto}
+[dir=rtl] .arrows{right:auto;left:20px}
+[dir=rtl] .suggest button{text-align:right}
+@media (max-width:760px){
+  [dir=rtl] .wrap{padding-right:var(--pad-r)}
+  [dir=rtl] .arrows{left:12px}
+}
+
+/* the hero grows when a translated title needs another line, instead of cutting its button off */
+@media (min-width:761px){
+  .hero{height:auto}
+  .track,.slide{height:auto}
+  .slide{min-height:clamp(260px,30vw,400px)}
+}

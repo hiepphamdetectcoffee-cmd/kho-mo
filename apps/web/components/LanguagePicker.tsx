@@ -1,10 +1,10 @@
 "use client";
-import { LANG_KEY, LOCALES, stripLocale, withLocale } from "@/lib/i18n";
+import { HOME_LOCALE, LANG_KEY, LOCALES, stripLocale, withLocale } from "@/lib/i18n";
 import { useLocale } from "@/lib/useLocale";
 
-/** Opens the same page in another language. A full load, so every text is translated from English again. */
+/** Opens the same page in another language. A full load, so every text is translated from the original again. */
 export function LanguagePicker() {
-  const locale = useLocale() ?? "en";
+  const locale = useLocale() ?? HOME_LOCALE;
   const change = (code: string) => {
     try { localStorage.setItem(LANG_KEY, code); } catch { /* the address still says which language */ }
     location.assign(withLocale(stripLocale(location.pathname) + location.search, code));

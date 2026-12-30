@@ -17,7 +17,7 @@
  *    catalog từ đầu thì chạy lại script này để gắn hiwiki trở lại).
  *
  * Chạy:  npm run import:hiwiki            (trong apps/web; cần `gh` đã đăng nhập)
- *        node scripts/import-hiwiki.mjs --dry-run --limit 50   (thử, không ghi)
+ *        npx tsx scripts/import-hiwiki.mjs --dry-run --limit 50   (thử, không ghi)
  *
  * Không sửa tay catalog.json: script này là đường ghi duy nhất cho phần hiwiki.
  * Kết quả fetch được cache 24h ở thư mục tạm của hệ điều hành, nên nếu chạm
@@ -28,6 +28,7 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { PLATFORM_ORDER, pickAsset } from "@getfoss/shared/platforms";
 
 const WEB_DIR = join(dirname(fileURLToPath(import.meta.url)), "..");
 const CATALOG_PATH = join(WEB_DIR, "data", "catalog.json");
@@ -49,18 +50,6 @@ const LIMIT = (() => {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-// --- pickAsset tương đương lib/github.ts + regex nền tảng của
-// --- packages/shared/src/platforms.ts (giữ đồng bộ khi sửa bên kia).
-const PLATFORM_ASSET = {
-  android: /\.apk$/i,
-  ios: /\.ipa$/i,
-  windows: /(\.exe|\.msi|\.msix|win(dows)?[-_.]?.*\.zip)$/i,
-  macos: /(\.dmg|\.pkg|(mac|darwin|osx).*\.zip)$/i,
-  linux: /(\.appimage|\.deb|\.rpm|\.flatpak|\.snap|linux.*\.tar\.(gz|xz))$/i,
-};
-const JUNK = /(source|src|debug|sha\d*|checksum|\.sig|\.asc|\.sbom|\.blockmap|\.yml|\.txt|\.json)/i;
-const pickAsset = (assets, id) => assets.find((a) => PLATFORM_ASSET[id].test(a.name) && !JUNK.test(a.name));
-
 const FRAGMENT = `
 fragment R on Repository {
   name nameWithOwner description stargazerCount forkCount url homepageUrl pushedAt isFork isArchived
@@ -70,7 +59,7 @@ fragment R on Repository {
   repositoryTopics(first: 12) { nodes { topic { name } } }
   latestRelease {
     tagName
-    releaseAssets(first: 60) { nodes { name size downloadUrl } }
+    releaseAssets(first: 100) { nodes { name size downloadUrl } }
   }
 }`;
 
@@ -126,7 +115,7 @@ function toApp(n) {
     url: a.downloadUrl,
   }));
   const downloads = {};
-  for (const id of Object.keys(PLATFORM_ASSET)) {
+  for (const id of PLATFORM_ORDER.filter((p) => p !== "web")) {
     const a = pickAsset(assets, id);
     if (a) downloads[id] = { url: a.url, name: a.name, size: a.size, file: true };
   }

@@ -42,7 +42,7 @@ export function Sidebar() {
         <button className={"nav-i desk" + (mob ? " open" : "")} onClick={() => setMob(!mob)} aria-expanded={mob}>
           <Icon n="mobile" /><span className="lbl">Di động</span><span className="ch"><Icon n="chevron" size={20} /></span>
         </button>
-        <div className={"sub desk" + (mob ? " open" : "")}>
+        <div translate="no" className={"sub desk" + (mob ? " open" : "")}>
           <Link href="/platform/android" className={on("/platform/android") ? "active" : ""}>Android</Link>
           <Link href="/platform/ios" className={on("/platform/ios") ? "active" : ""}>iOS</Link>
         </div>
@@ -54,7 +54,7 @@ export function Sidebar() {
             href={it.href}
             className={"nav-i" + (it.rail ? " flat" : "") + (on(it.href) ? " active" : "")}
           >
-            <Icon n={it.icon} /><span className="lbl">{it.label}</span>
+            <Icon n={it.icon} /><span className="lbl" translate={/^\/platform\/(?!web)/.test(it.href) ? "no" : undefined}>{it.label}</span>
           </Link>
         ))}
         <Link href="/categories" className={"nav-i" + (on("/categories") ? " active" : "")}><Icon n="fa-list" /><span className="lbl">Danh mục</span></Link>

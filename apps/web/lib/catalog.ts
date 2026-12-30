@@ -1,13 +1,21 @@
 import raw from "@/data/catalog.json";
 import type { App } from "./github";
-import type { PlatformId } from "./platforms";
+import { pickAsset, type PlatformId } from "./platforms";
 import { autoCategories, isCategory, type CategoryId } from "./categories";
 import { runtime } from "./admin/runtime";
 import { isSensitive, VN_DESCRIPTIONS, VN_FEATURED } from "./vn";
 import { matchesFilter, sortApps, type AppFilter } from "./filters";
 
 interface Catalog { generatedAt: string; apps: App[] }
-const catalog = raw as unknown as Catalog;
+const stored = raw as unknown as Catalog;
+
+/** Drops recorded files that are not for their platform (older catalogs list macOS "darwin" zips under Windows). */
+function withRightFiles(a: App): App {
+  const all = Object.entries(a.downloads ?? {}) as [PlatformId, NonNullable<App["download"]>][];
+  const good = all.filter(([id, d]) => !d.file || pickAsset([d], id));
+  return good.length === all.length ? a : { ...a, downloads: Object.fromEntries(good) };
+}
+const catalog: Catalog = { ...stored, apps: stored.apps.map(withRightFiles) };
 
 export const catalogReady = catalog.apps.length > 0;
 export const catalogDate = catalog.generatedAt;

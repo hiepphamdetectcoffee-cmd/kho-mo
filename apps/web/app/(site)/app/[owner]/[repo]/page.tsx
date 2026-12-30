@@ -125,7 +125,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
     const row = (
       <>
         <Icon n={p} size={22} />
-        <span className="tx"><b>{PLATFORMS[p].label}</b><span translate="no">{a.name}</span></span>
+        <span className="tx"><b translate="no">{PLATFORMS[p].label}</b><span translate="no">{a.name}</span></span>
         <span className="sz">{bytes(a.size)}</span>
         <span className="go"><Icon n="download" size={18} /></span>
       </>
@@ -145,7 +145,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
       />
       {app.license && adsAllowed(app) && <AdSense />}
       <nav className="crumbs" aria-label="Breadcrumb">
-        <Link href="/">Home</Link><span>/</span><Link href={`/developer/${app.owner}`}>{app.owner}</Link><span>/</span><span className="cur" translate="no">{app.name}</span>
+        <Link href="/">Home</Link><span>/</span><Link href={`/developer/${app.owner}`} translate="no">{app.owner}</Link><span>/</span><span className="cur" translate="no">{app.name}</span>
       </nav>
       <div className="detail">
         <div className="col">
@@ -166,7 +166,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
             </div>
             <h1><span translate="no">{app.name}</span> <LicenseShield license={app.license} size={24} /></h1>
             <p className="desc">{app.description || "No description provided."}</p>
-            <div className="tags">{app.topics.slice(0, 10).map((t) => <Link key={t} href={`/search?q=${t}`} rel="nofollow" prefetch={false}>{t}</Link>)}</div>
+            <div className="tags" translate="no">{app.topics.slice(0, 10).map((t) => <Link key={t} href={`/search?q=${t}`} rel="nofollow" prefetch={false}>{t}</Link>)}</div>
           </article>
 
           {shots.length > 0 && (
@@ -197,10 +197,10 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
               <dt>Version</dt><dd>{release?.tag ?? "—"}</dd>
               <dt>{cats.length > 1 ? "Categories" : "Category"}</dt>
               <dd>{cats.map((c, i) => <span key={c}>{i > 0 && ", "}<Link className="link" href={`/category/${c}`}>{CATEGORIES[c].label}</Link></span>)}</dd>
-              <dt>Developer</dt><dd><Link className="link" href={`/developer/${app.owner}`}>{app.owner}</Link></dd>
+              <dt>Developer</dt><dd><Link className="link" href={`/developer/${app.owner}`} translate="no">{app.owner}</Link></dd>
               <dt>License</dt><dd>{app.license ? `Free · Open source (${app.license})` : "No license specified"}</dd>
-              <dt>Platforms</dt><dd>{platformNames.length ? platformNames.join(", ") : installs.length ? "Command line" : "Source code"}</dd>
-              {playId && (<><dt>Package</dt><dd>{playId}</dd></>)}
+              <dt>Platforms</dt><dd translate={platformNames.length ? "no" : undefined}>{platformNames.length ? platformNames.join(", ") : installs.length ? "Command line" : "Source code"}</dd>
+              {playId && (<><dt>Package</dt><dd translate="no">{playId}</dd></>)}
               {app.language && (<><dt>Language</dt><dd translate="no">{app.language}</dd></>)}
               {release?.publishedAt && (<><dt>Released</dt><dd>{ago(release.publishedAt)}</dd></>)}
             </dl>
@@ -274,7 +274,7 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
                   <summary>{others.length} more files</summary>
                   {others.slice(0, 30).map((a) => (
                     <a key={a.name} className="dl-row" href={a.url}>
-                      <span className="tx"><span style={{ color: "var(--text)" }}>{a.name}</span></span>
+                      <span className="tx"><span style={{ color: "var(--text)" }} translate="no">{a.name}</span></span>
                       <span className="sz">{bytes(a.size)}</span>
                     </a>
                   ))}
