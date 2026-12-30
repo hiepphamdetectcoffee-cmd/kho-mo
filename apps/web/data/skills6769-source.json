@@ -1,0 +1,6553 @@
+{
+  "source": "https://www.6769skills.com/vi/library/",
+  "skillsJson": "https://www.6769skills.com/skills.json",
+  "generated": "2026-12-28",
+  "note": "skills.json là catalog công khai cho AI agent (robots.txt: Allow /, Content-Signal search=yes, ai-train=no, use=reference). Gom skill theo repo GitHub; metadata lấy từ GitHub GraphQL. Cài skill: npx skills add {repo}. Chạy lại: npm run import:6769skills (apps/web).",
+  "fetchedAt": "2026-12-30T05:24:27.107Z",
+  "skillCount": 16837,
+  "repoCount": 791,
+  "duplicateCount": 11,
+  "addedCount": 779,
+  "addedSkillCount": 16736,
+  "notFoundCount": 0,
+  "categories": [
+    {
+      "id": "method",
+      "name": "Engineering method",
+      "about": "Plan before code, test first, verify before \"done\""
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "about": "Audits, pentesting, secrets, OWASP, reverse engineering"
+    },
+    {
+      "id": "design",
+      "name": "Design & frontend",
+      "about": "UI that does not look generated: taste, type, motion, systems"
+    },
+    {
+      "id": "motion",
+      "name": "Video, motion & 3D",
+      "about": "Launch films, Remotion, Lottie, Blender, Three.js, sound"
+    },
+    {
+      "id": "memory",
+      "name": "Memory & knowledge",
+      "about": "Second brain, Obsidian, context that survives the session"
+    },
+    {
+      "id": "research",
+      "name": "Research & web",
+      "about": "Deep research, scraping, browsing, science and papers"
+    },
+    {
+      "id": "docs",
+      "name": "Docs, slides & diagrams",
+      "about": "Word, PDF, decks, spreadsheets, architecture diagrams"
+    },
+    {
+      "id": "start",
+      "name": "Make & find skills",
+      "about": "Write your first SKILL.md, test it, scan it, and find what already exists"
+    },
+    {
+      "id": "review",
+      "name": "Review, test & debug",
+      "about": "Second opinions on code, browser tests, root-cause hunts"
+    },
+    {
+      "id": "business",
+      "name": "Product, money & legal",
+      "about": "PM work, finance, trading, contracts, job search"
+    },
+    {
+      "id": "growth",
+      "name": "Marketing, SEO & writing",
+      "about": "Copy, SEO, ads, social, and text that reads human"
+    },
+    {
+      "id": "niche",
+      "name": "Games, languages & niche",
+      "about": "Unity, Godot, Swift, Rust, Rails, teaching, home lab"
+    },
+    {
+      "id": "cloud",
+      "name": "Platforms & vendors",
+      "about": "Skills shipped by the companies behind your stack"
+    },
+    {
+      "id": "dirs",
+      "name": "Directories & guides",
+      "about": "Awesome lists, registries, marketplaces, playbooks"
+    }
+  ],
+  "repos": [
+    {
+      "repo": "morluto/rea",
+      "skillCount": 1,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add morluto/rea"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "skillCount": 32,
+      "categories": [
+        "start",
+        "method",
+        "review"
+      ],
+      "install": "npx skills add mattpocock/skills"
+    },
+    {
+      "repo": "obra/superpowers",
+      "skillCount": 16,
+      "categories": [
+        "start",
+        "method",
+        "review"
+      ],
+      "install": "npx skills add obra/superpowers"
+    },
+    {
+      "repo": "affaan-m/ECC",
+      "skillCount": 151,
+      "categories": [
+        "method",
+        "memory",
+        "growth",
+        "motion",
+        "security",
+        "business",
+        "research",
+        "review",
+        "design",
+        "niche",
+        "docs"
+      ],
+      "install": "npx skills add affaan-m/ECC"
+    },
+    {
+      "repo": "multica-ai/andrej-karpathy-skills",
+      "skillCount": 1,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add multica-ai/andrej-karpathy-skills"
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "skillCount": 7,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add DietrichGebert/ponytail"
+    },
+    {
+      "repo": "anthropics/skills",
+      "skillCount": 20,
+      "categories": [
+        "start",
+        "review",
+        "design",
+        "motion",
+        "docs"
+      ],
+      "install": "npx skills add anthropics/skills"
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "skillCount": 8,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "repo": "Graphify-Labs/graphify",
+      "skillCount": 1,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add Graphify-Labs/graphify"
+    },
+    {
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "skillCount": 1,
+      "categories": [
+        "dirs"
+      ],
+      "install": "npx skills add Shubhamsaboo/awesome-llm-apps"
+    },
+    {
+      "repo": "garrytan/gstack",
+      "skillCount": 67,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add garrytan/gstack"
+    },
+    {
+      "repo": "Leonxlnx/taste-skill",
+      "skillCount": 2,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add Leonxlnx/taste-skill"
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "skillCount": 2,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add pbakaus/impeccable"
+    },
+    {
+      "repo": "JuliusBrussee/caveman",
+      "skillCount": 22,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add JuliusBrussee/caveman"
+    },
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "skillCount": 1,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add Panniantong/Agent-Reach"
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "skillCount": 26,
+      "categories": [
+        "method",
+        "review"
+      ],
+      "install": "npx skills add addyosmani/agent-skills"
+    },
+    {
+      "repo": "thedotmack/claude-mem",
+      "skillCount": 34,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add thedotmack/claude-mem"
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "skillCount": 21,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add heygen-com/hyperframes"
+    },
+    {
+      "repo": "tt-a1i/archify",
+      "skillCount": 5,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add tt-a1i/archify"
+    },
+    {
+      "repo": "nexu-io/open-design",
+      "skillCount": 125,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add nexu-io/open-design"
+    },
+    {
+      "repo": "D4Vinci/Scrapling",
+      "skillCount": 1,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add D4Vinci/Scrapling"
+    },
+    {
+      "repo": "KnowifyLab/Understand-Anything",
+      "skillCount": 11,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add KnowifyLab/Understand-Anything"
+    },
+    {
+      "repo": "OpenMontageInc/OpenMontage",
+      "skillCount": 77,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add OpenMontageInc/OpenMontage"
+    },
+    {
+      "repo": "career-ops-hq/career-ops",
+      "skillCount": 1,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add career-ops-hq/career-ops"
+    },
+    {
+      "repo": "cloudflare/security-audit-skill",
+      "skillCount": 1,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add cloudflare/security-audit-skill"
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "skillCount": 1,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add mvanhorn/last30days-skill"
+    },
+    {
+      "repo": "blader/humanizer",
+      "skillCount": 1,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add blader/humanizer"
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "skillCount": 2,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add cathrynlavery/diagram-design"
+    },
+    {
+      "repo": "ComposioHQ/awesome-claude-skills",
+      "skillCount": 1,
+      "categories": [
+        "dirs"
+      ],
+      "install": "npx skills add ComposioHQ/awesome-claude-skills"
+    },
+    {
+      "repo": "shareAI-lab/learn-claude-code",
+      "skillCount": 1,
+      "categories": [
+        "dirs"
+      ],
+      "install": "npx skills add shareAI-lab/learn-claude-code"
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "skillCount": 1,
+      "categories": [
+        "dirs"
+      ],
+      "install": "npx skills add shanraisshan/claude-code-best-practice"
+    },
+    {
+      "repo": "Nutlope/hallmark",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add Nutlope/hallmark"
+    },
+    {
+      "repo": "coreyhaines31/marketingskills",
+      "skillCount": 52,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add coreyhaines31/marketingskills"
+    },
+    {
+      "repo": "emilkowalski/skills",
+      "skillCount": 19,
+      "categories": [
+        "start",
+        "design"
+      ],
+      "install": "npx skills add emilkowalski/skills"
+    },
+    {
+      "repo": "ayghri/i-have-adhd",
+      "skillCount": 1,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add ayghri/i-have-adhd"
+    },
+    {
+      "repo": "alibaba/open-code-review",
+      "skillCount": 3,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add alibaba/open-code-review"
+    },
+    {
+      "repo": "Imbad0202/academic-research-skills",
+      "skillCount": 2,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add Imbad0202/academic-research-skills"
+    },
+    {
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "skillCount": 151,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add K-Dense-AI/scientific-agent-skills"
+    },
+    {
+      "repo": "obsidianmd/obsidian-skills",
+      "skillCount": 8,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add obsidianmd/obsidian-skills"
+    },
+    {
+      "repo": "vercel-labs/agent-browser",
+      "skillCount": 1,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add vercel-labs/agent-browser"
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "skillCount": 1,
+      "categories": [
+        "dirs"
+      ],
+      "install": "npx skills add sickn33/agentic-awesome-skills"
+    },
+    {
+      "repo": "anthropics/claude-plugins-official",
+      "skillCount": 58,
+      "categories": [
+        "dirs",
+        "memory",
+        "method",
+        "review",
+        "docs",
+        "security",
+        "growth",
+        "motion",
+        "design",
+        "business",
+        "niche"
+      ],
+      "install": "npx skills add anthropics/claude-plugins-official"
+    },
+    {
+      "repo": "vercel-labs/skills",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add vercel-labs/skills"
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "skillCount": 5,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add mksglu/context-mode"
+    },
+    {
+      "repo": "Donchitos/Claude-Code-Game-Studios",
+      "skillCount": 79,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add Donchitos/Claude-Code-Game-Studios"
+    },
+    {
+      "repo": "wshobson/agents",
+      "skillCount": 150,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add wshobson/agents"
+    },
+    {
+      "repo": "github/awesome-copilot",
+      "skillCount": 151,
+      "categories": [
+        "dirs",
+        "method",
+        "docs",
+        "memory",
+        "design",
+        "review",
+        "motion",
+        "growth",
+        "research",
+        "niche",
+        "security"
+      ],
+      "install": "npx skills add github/awesome-copilot"
+    },
+    {
+      "repo": "anthropics/financial-services",
+      "skillCount": 60,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add anthropics/financial-services"
+    },
+    {
+      "repo": "JCodesMore/ai-website-cloner-template",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add JCodesMore/ai-website-cloner-template"
+    },
+    {
+      "repo": "alchaincyf/nuwa-skill",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add alchaincyf/nuwa-skill"
+    },
+    {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "skillCount": 83,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add elementalsouls/Claude-BugHunter"
+    },
+    {
+      "repo": "virgiliojr94/book-to-skill",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add virgiliojr94/book-to-skill"
+    },
+    {
+      "repo": "anthropics/knowledge-work-plugins",
+      "skillCount": 148,
+      "categories": [
+        "docs",
+        "business"
+      ],
+      "install": "npx skills add anthropics/knowledge-work-plugins"
+    },
+    {
+      "repo": "mukul975/Anthropic-Cybersecurity-Skills",
+      "skillCount": 151,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add mukul975/Anthropic-Cybersecurity-Skills"
+    },
+    {
+      "repo": "AgriciDaniel/claude-seo",
+      "skillCount": 36,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add AgriciDaniel/claude-seo"
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "skillCount": 10,
+      "categories": [
+        "design",
+        "cloud"
+      ],
+      "install": "npx skills add vercel-labs/agent-skills"
+    },
+    {
+      "repo": "davila7/claude-code-templates",
+      "skillCount": 138,
+      "categories": [
+        "dirs"
+      ],
+      "install": "npx skills add davila7/claude-code-templates"
+    },
+    {
+      "repo": "zarazhangrui/frontend-slides",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add zarazhangrui/frontend-slides"
+    },
+    {
+      "repo": "garrytan/gbrain",
+      "skillCount": 1,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add garrytan/gbrain"
+    },
+    {
+      "repo": "heydamir/unslop",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add heydamir/unslop"
+    },
+    {
+      "repo": "iOfficeAI/OfficeCLI",
+      "skillCount": 12,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add iOfficeAI/OfficeCLI"
+    },
+    {
+      "repo": "lemomo-ai/lemo-opuscar",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add lemomo-ai/lemo-opuscar"
+    },
+    {
+      "repo": "tirth8205/code-review-graph",
+      "skillCount": 9,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add tirth8205/code-review-graph"
+    },
+    {
+      "repo": "wheresryan22/anatomy",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add wheresryan22/anatomy"
+    },
+    {
+      "repo": "googleworkspace/cli",
+      "skillCount": 96,
+      "categories": [
+        "docs",
+        "business"
+      ],
+      "install": "npx skills add googleworkspace/cli"
+    },
+    {
+      "repo": "alchaincyf/huashu-design",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add alchaincyf/huashu-design"
+    },
+    {
+      "repo": "browser-use/video-use",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add browser-use/video-use"
+    },
+    {
+      "repo": "op7418/guizang-ppt-skill",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add op7418/guizang-ppt-skill"
+    },
+    {
+      "repo": "alirezarezvani/claude-skills",
+      "skillCount": 145,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add alirezarezvani/claude-skills"
+    },
+    {
+      "repo": "every-app/open-seo",
+      "skillCount": 1,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add every-app/open-seo"
+    },
+    {
+      "repo": "NVIDIA/SkillSpector",
+      "skillCount": 2,
+      "categories": [
+        "start",
+        "security"
+      ],
+      "install": "npx skills add NVIDIA/SkillSpector"
+    },
+    {
+      "repo": "openai/skills",
+      "skillCount": 43,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add openai/skills"
+    },
+    {
+      "repo": "google-labs-code/design.md",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add google-labs-code/design.md"
+    },
+    {
+      "repo": "Vincentwei1021/video-shotcraft",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add Vincentwei1021/video-shotcraft"
+    },
+    {
+      "repo": "phuryn/pm-skills",
+      "skillCount": 70,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add phuryn/pm-skills"
+    },
+    {
+      "repo": "OthmanAdi/planning-with-files",
+      "skillCount": 5,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add OthmanAdi/planning-with-files"
+    },
+    {
+      "repo": "google/skills",
+      "skillCount": 151,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add google/skills"
+    },
+    {
+      "repo": "titanwings/distilly",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add titanwings/distilly"
+    },
+    {
+      "repo": "EveryInc/compound-engineering-plugin",
+      "skillCount": 39,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add EveryInc/compound-engineering-plugin"
+    },
+    {
+      "repo": "op7418/Humanizer-zh",
+      "skillCount": 1,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add op7418/Humanizer-zh"
+    },
+    {
+      "repo": "latent-spaces/brag",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add latent-spaces/brag"
+    },
+    {
+      "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
+      "skillCount": 34,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add wanshuiyin/Auto-claude-code-research-in-sleep"
+    },
+    {
+      "repo": "teng-lin/notebooklm-py",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add teng-lin/notebooklm-py"
+    },
+    {
+      "repo": "greensock/gsap-skills",
+      "skillCount": 9,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add greensock/gsap-skills"
+    },
+    {
+      "repo": "microsoft/SkillOpt",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add microsoft/SkillOpt"
+    },
+    {
+      "repo": "browser-use/browser-harness",
+      "skillCount": 1,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add browser-use/browser-harness"
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "skillCount": 17,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add google-labs-code/stitch-skills"
+    },
+    {
+      "repo": "kajisho5/ffmpeg-skill",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add kajisho5/ffmpeg-skill"
+    },
+    {
+      "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "skillCount": 79,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills"
+    },
+    {
+      "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "skillCount": 21,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add muratcankoylan/Agent-Skills-for-Context-Engineering"
+    },
+    {
+      "repo": "composio-community/awesome-codex-skills",
+      "skillCount": 1,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add composio-community/awesome-codex-skills --skill connect-apps"
+    },
+    {
+      "repo": "nidhinjs/prompt-master",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add nidhinjs/prompt-master"
+    },
+    {
+      "repo": "AgriciDaniel/claude-obsidian",
+      "skillCount": 16,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add AgriciDaniel/claude-obsidian"
+    },
+    {
+      "repo": "yusufkaraaslan/Skill_Seekers",
+      "skillCount": 2,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add yusufkaraaslan/Skill_Seekers"
+    },
+    {
+      "repo": "Orchestra-Research/AI-Research-SKILLs",
+      "skillCount": 99,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add Orchestra-Research/AI-Research-SKILLs"
+    },
+    {
+      "repo": "doorlessai/stickman-video-director",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add doorlessai/stickman-video-director --skill directing-stickman-videos"
+    },
+    {
+      "repo": "jakubkrehel/skills",
+      "skillCount": 17,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add jakubkrehel/skills"
+    },
+    {
+      "repo": "Jakeschincariol/instagram-agent-skill",
+      "skillCount": 14,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add Jakeschincariol/instagram-agent-skill"
+    },
+    {
+      "repo": "MengTo/Skills",
+      "skillCount": 147,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add MengTo/Skills"
+    },
+    {
+      "repo": "patch-gg/pixelfx",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add patch-gg/pixelfx"
+    },
+    {
+      "repo": "MiniMax-AI/skills",
+      "skillCount": 22,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add MiniMax-AI/skills"
+    },
+    {
+      "repo": "kangarooking/cangjie-skill",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add kangarooking/cangjie-skill"
+    },
+    {
+      "repo": "SnailSploit/Claude-Red",
+      "skillCount": 79,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add SnailSploit/Claude-Red"
+    },
+    {
+      "repo": "ChenLiu-1996/figures4papers",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add ChenLiu-1996/figures4papers"
+    },
+    {
+      "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "skillCount": 9,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add Ryze-AI-Adgent/open-seo-mcp-claude-skills"
+    },
+    {
+      "repo": "Jeffallan/claude-skills",
+      "skillCount": 72,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add Jeffallan/claude-skills"
+    },
+    {
+      "repo": "AgriciDaniel/claude-ads",
+      "skillCount": 35,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add AgriciDaniel/claude-ads"
+    },
+    {
+      "repo": "chuspeeism/dashi-ppt-skill",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add chuspeeism/dashi-ppt-skill"
+    },
+    {
+      "repo": "Jakeschincariol/youtube-agent-skill",
+      "skillCount": 12,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add Jakeschincariol/youtube-agent-skill"
+    },
+    {
+      "repo": "nicobailon/visual-explainer",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add nicobailon/visual-explainer"
+    },
+    {
+      "repo": "huggingface/skills",
+      "skillCount": 21,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add huggingface/skills"
+    },
+    {
+      "repo": "Agents365-ai/drawio-skill",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add Agents365-ai/drawio-skill"
+    },
+    {
+      "repo": "tradermonty/claude-trading-skills",
+      "skillCount": 69,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add tradermonty/claude-trading-skills"
+    },
+    {
+      "repo": "remotion-dev/skills",
+      "skillCount": 15,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add remotion-dev/skills"
+    },
+    {
+      "repo": "rehan-remade/universal-modder",
+      "skillCount": 1,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add rehan-remade/universal-modder"
+    },
+    {
+      "repo": "ScrapeCreators/social-media-research-skills",
+      "skillCount": 14,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add ScrapeCreators/social-media-research-skills"
+    },
+    {
+      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "skillCount": 50,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add Ryze-AI-Adgent/marketing-engineering-skills"
+    },
+    {
+      "repo": "kaankiziltug/logo-design-skill",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add kaankiziltug/logo-design-skill"
+    },
+    {
+      "repo": "arjun988/blender-skills",
+      "skillCount": 95,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add arjun988/blender-skills"
+    },
+    {
+      "repo": "xberg-io/xberg",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add xberg-io/xberg"
+    },
+    {
+      "repo": "Master-cai/Research-Paper-Writing-Skills",
+      "skillCount": 1,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add Master-cai/Research-Paper-Writing-Skills"
+    },
+    {
+      "repo": "trailofbits/skills",
+      "skillCount": 96,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add trailofbits/skills"
+    },
+    {
+      "repo": "SimoneAvogadro/android-reverse-engineering-skill",
+      "skillCount": 1,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add SimoneAvogadro/android-reverse-engineering-skill"
+    },
+    {
+      "repo": "deanpeters/Product-Manager-Skills",
+      "skillCount": 93,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add deanpeters/Product-Manager-Skills"
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "skillCount": 5,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add google-gemini/gemini-skills"
+    },
+    {
+      "repo": "Jakubantalik/transitions.dev",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add Jakubantalik/transitions.dev"
+    },
+    {
+      "repo": "sergebulaev/linkedin-skills",
+      "skillCount": 14,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add sergebulaev/linkedin-skills"
+    },
+    {
+      "repo": "Leonxlnx/earshot",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add Leonxlnx/earshot"
+    },
+    {
+      "repo": "htdt/godogen",
+      "skillCount": 1,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add htdt/godogen"
+    },
+    {
+      "repo": "EL4CTEO/blender-skills",
+      "skillCount": 27,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add EL4CTEO/blender-skills"
+    },
+    {
+      "repo": "PleasePrompto/notebooklm-skill",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add PleasePrompto/notebooklm-skill"
+    },
+    {
+      "repo": "Cocoon-AI/architecture-diagram-generator",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add Cocoon-AI/architecture-diagram-generator"
+    },
+    {
+      "repo": "FlorianBruniaux/claude-code-ultimate-guide",
+      "skillCount": 1,
+      "categories": [
+        "dirs"
+      ],
+      "install": "npx skills add FlorianBruniaux/claude-code-ultimate-guide"
+    },
+    {
+      "repo": "alchaincyf/darwin-skill",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add alchaincyf/darwin-skill"
+    },
+    {
+      "repo": "larashero3-dotcom/lieflat-charts",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add larashero3-dotcom/lieflat-charts"
+    },
+    {
+      "repo": "Jakeschincariol/founder-skill",
+      "skillCount": 12,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add Jakeschincariol/founder-skill"
+    },
+    {
+      "repo": "QingYunA/answer-me-with-html",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add QingYunA/answer-me-with-html --skill answer-me-with-html"
+    },
+    {
+      "repo": "czlonkowski/n8n-skills",
+      "skillCount": 16,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add czlonkowski/n8n-skills"
+    },
+    {
+      "repo": "twostraws/SwiftUI-Agent-Skill",
+      "skillCount": 1,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add twostraws/SwiftUI-Agent-Skill"
+    },
+    {
+      "repo": "SawyerHood/dev-browser",
+      "skillCount": 1,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add SawyerHood/dev-browser"
+    },
+    {
+      "repo": "humanlayer/skills",
+      "skillCount": 7,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add humanlayer/skills"
+    },
+    {
+      "repo": "diffusionstudio/lottie",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add diffusionstudio/lottie"
+    },
+    {
+      "repo": "zarazhangrui/codebase-to-course",
+      "skillCount": 1,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add zarazhangrui/codebase-to-course"
+    },
+    {
+      "repo": "eugeniughelbur/obsidian-second-brain",
+      "skillCount": 1,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add eugeniughelbur/obsidian-second-brain"
+    },
+    {
+      "repo": "CloudAI-X/threejs-skills",
+      "skillCount": 14,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add CloudAI-X/threejs-skills"
+    },
+    {
+      "repo": "feitangyuan/onetake",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add feitangyuan/onetake"
+    },
+    {
+      "repo": "xikhar/papercraft",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add xikhar/papercraft"
+    },
+    {
+      "repo": "LottieFiles/motion-design-skill",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add LottieFiles/motion-design-skill"
+    },
+    {
+      "repo": "oil-oil/oil-ui",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add oil-oil/oil-ui"
+    },
+    {
+      "repo": "benjitaylor/skills",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add benjitaylor/skills --skill stageshow"
+    },
+    {
+      "repo": "jakubkrehel/make-interfaces-feel-better",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add jakubkrehel/make-interfaces-feel-better"
+    },
+    {
+      "repo": "Asymptote-Labs/agent-beacon",
+      "skillCount": 1,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add Asymptote-Labs/agent-beacon"
+    },
+    {
+      "repo": "expo/skills",
+      "skillCount": 26,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add expo/skills"
+    },
+    {
+      "repo": "Vincentwei1021/anything2explainer",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add Vincentwei1021/anything2explainer"
+    },
+    {
+      "repo": "wondelai/skills",
+      "skillCount": 64,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add wondelai/skills"
+    },
+    {
+      "repo": "rebelytics/one-skill-to-rule-them-all",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add rebelytics/one-skill-to-rule-them-all"
+    },
+    {
+      "repo": "Motionsites-AI/claude-skill",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add Motionsites-AI/claude-skill"
+    },
+    {
+      "repo": "bergside/awesome-design-skills",
+      "skillCount": 1,
+      "categories": [
+        "dirs"
+      ],
+      "install": "npx skills add bergside/awesome-design-skills"
+    },
+    {
+      "repo": "gadievron/raptor",
+      "skillCount": 14,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add gadievron/raptor"
+    },
+    {
+      "repo": "majidmanzarpour/threejs-game-skills",
+      "skillCount": 11,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add majidmanzarpour/threejs-game-skills"
+    },
+    {
+      "repo": "chaseai-yt/council",
+      "skillCount": 1,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add chaseai-yt/council"
+    },
+    {
+      "repo": "parcadei/Continuous-Claude-v3",
+      "skillCount": 149,
+      "categories": [
+        "memory",
+        "method"
+      ],
+      "install": "npx skills add parcadei/Continuous-Claude-v3"
+    },
+    {
+      "repo": "ljagiello/ctf-skills",
+      "skillCount": 13,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add ljagiello/ctf-skills"
+    },
+    {
+      "repo": "alchaincyf/huashu-motion",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add alchaincyf/huashu-motion"
+    },
+    {
+      "repo": "nateherkai/herk-edit-kit",
+      "skillCount": 16,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add nateherkai/herk-edit-kit"
+    },
+    {
+      "repo": "Owl-Listener/designer-skills",
+      "skillCount": 109,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add Owl-Listener/designer-skills"
+    },
+    {
+      "repo": "cloudflare/skills",
+      "skillCount": 25,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add cloudflare/skills"
+    },
+    {
+      "repo": "aiwithremy/claude-skills-llm-council",
+      "skillCount": 1,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add aiwithremy/claude-skills-llm-council"
+    },
+    {
+      "repo": "browserbase/skills",
+      "skillCount": 20,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add browserbase/skills"
+    },
+    {
+      "repo": "vuejs-ai/skills",
+      "skillCount": 9,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add vuejs-ai/skills"
+    },
+    {
+      "repo": "oil-oil/oil-motion",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add oil-oil/oil-motion"
+    },
+    {
+      "repo": "microsoft/skills",
+      "skillCount": 104,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add microsoft/skills"
+    },
+    {
+      "repo": "Forward-Future/loopy",
+      "skillCount": 1,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add Forward-Future/loopy"
+    },
+    {
+      "repo": "supabase/agent-skills",
+      "skillCount": 3,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add supabase/agent-skills"
+    },
+    {
+      "repo": "digitalsamba/agent-video-toolkit",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add digitalsamba/agent-video-toolkit"
+    },
+    {
+      "repo": "dominikmartn/nothing-design-skill",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add dominikmartn/nothing-design-skill"
+    },
+    {
+      "repo": "typesafe-ai/skills",
+      "skillCount": 1,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add typesafe-ai/skills"
+    },
+    {
+      "repo": "rohitg00/awesome-claude-code-toolkit",
+      "skillCount": 1,
+      "categories": [
+        "dirs"
+      ],
+      "install": "npx skills add rohitg00/awesome-claude-code-toolkit"
+    },
+    {
+      "repo": "nolangz/pixel2motion",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add nolangz/pixel2motion"
+    },
+    {
+      "repo": "Illyism/seo-skills",
+      "skillCount": 30,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add Illyism/seo-skills"
+    },
+    {
+      "repo": "figma/mcp-server-guide",
+      "skillCount": 18,
+      "categories": [
+        "cloud",
+        "design"
+      ],
+      "install": "npx skills add figma/mcp-server-guide"
+    },
+    {
+      "repo": "software-mansion-labs/goldie",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add software-mansion-labs/goldie"
+    },
+    {
+      "repo": "heyitsnoah/claudesidian",
+      "skillCount": 18,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add heyitsnoah/claudesidian"
+    },
+    {
+      "repo": "apify/agent-skills",
+      "skillCount": 8,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add apify/agent-skills"
+    },
+    {
+      "repo": "mankidev/antialgorithm",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add mankidev/antialgorithm"
+    },
+    {
+      "repo": "WordPress/agent-skills",
+      "skillCount": 21,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add WordPress/agent-skills"
+    },
+    {
+      "repo": "awesome-skills/code-review-skill",
+      "skillCount": 1,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add awesome-skills/code-review-skill"
+    },
+    {
+      "repo": "appeeky/aso-skills",
+      "skillCount": 1,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add appeeky/aso-skills"
+    },
+    {
+      "repo": "kubai087/kubai-icons",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add kubai087/kubai-icons"
+    },
+    {
+      "repo": "zanwei/design-dna",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add zanwei/design-dna"
+    },
+    {
+      "repo": "EpicGames/unreal-engine-skills-for-claude-code-plugin",
+      "skillCount": 4,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add EpicGames/unreal-engine-skills-for-claude-code-plugin"
+    },
+    {
+      "repo": "higgsfield-ai/skills",
+      "skillCount": 9,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add higgsfield-ai/skills"
+    },
+    {
+      "repo": "stripe/ai",
+      "skillCount": 12,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add stripe/ai"
+    },
+    {
+      "repo": "Besty0728/Unity-Skills",
+      "skillCount": 1,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add Besty0728/Unity-Skills"
+    },
+    {
+      "repo": "Gabberflast/academic-pptx-skill",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add Gabberflast/academic-pptx-skill"
+    },
+    {
+      "repo": "zubair-trabzada/ai-legal-claude",
+      "skillCount": 8,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add zubair-trabzada/ai-legal-claude"
+    },
+    {
+      "repo": "ballred/obsidian-claude-pkm",
+      "skillCount": 14,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add ballred/obsidian-claude-pkm"
+    },
+    {
+      "repo": "NeoLabHQ/context-engineering-kit",
+      "skillCount": 67,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add NeoLabHQ/context-engineering-kit"
+    },
+    {
+      "repo": "actionbook/rust-skills",
+      "skillCount": 5,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add actionbook/rust-skills"
+    },
+    {
+      "repo": "anthropics/launch-your-agent",
+      "skillCount": 1,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add anthropics/launch-your-agent"
+    },
+    {
+      "repo": "callstackincubator/agent-skills",
+      "skillCount": 14,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add callstackincubator/agent-skills"
+    },
+    {
+      "repo": "hamelsmu/evals-skills",
+      "skillCount": 8,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add hamelsmu/evals-skills"
+    },
+    {
+      "repo": "imxv/Pretty-mermaid-skills",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add imxv/Pretty-mermaid-skills"
+    },
+    {
+      "repo": "bevibing/tutor-skills",
+      "skillCount": 1,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add bevibing/tutor-skills"
+    },
+    {
+      "repo": "BehiSecc/VibeSec-Skill",
+      "skillCount": 1,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add BehiSecc/VibeSec-Skill"
+    },
+    {
+      "repo": "xdevplatform/xurl",
+      "skillCount": 1,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add xdevplatform/xurl"
+    },
+    {
+      "repo": "langchain-ai/langchain-skills",
+      "skillCount": 8,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add langchain-ai/langchain-skills"
+    },
+    {
+      "repo": "felipebasurto/unslop-ui",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add felipebasurto/unslop-ui"
+    },
+    {
+      "repo": "ZeroPointRepo/youtube-skills",
+      "skillCount": 1,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add ZeroPointRepo/youtube-skills"
+    },
+    {
+      "repo": "Leonxlnx/cook",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add Leonxlnx/cook"
+    },
+    {
+      "repo": "199-biotechnologies/claude-deep-research-skill",
+      "skillCount": 1,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add 199-biotechnologies/claude-deep-research-skill"
+    },
+    {
+      "repo": "Sushegaad/Claude-Skills-Governance-Risk-and-Compliance",
+      "skillCount": 37,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add Sushegaad/Claude-Skills-Governance-Risk-and-Compliance"
+    },
+    {
+      "repo": "Moh4696/inkworks-skill",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add Moh4696/inkworks-skill"
+    },
+    {
+      "repo": "AgriciDaniel/claude-youtube",
+      "skillCount": 1,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add AgriciDaniel/claude-youtube"
+    },
+    {
+      "repo": "heliocosta-dev/revenue-centric-design",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add heliocosta-dev/revenue-centric-design"
+    },
+    {
+      "repo": "GarethManning/education-agent-skills",
+      "skillCount": 1,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add GarethManning/education-agent-skills"
+    },
+    {
+      "repo": "boringmarketer/boring-marketing-skills",
+      "skillCount": 33,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add boringmarketer/boring-marketing-skills"
+    },
+    {
+      "repo": "charlie947/motion-graphics-skills",
+      "skillCount": 16,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add charlie947/motion-graphics-skills"
+    },
+    {
+      "repo": "prompt-security/clawsec",
+      "skillCount": 1,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add prompt-security/clawsec"
+    },
+    {
+      "repo": "borski/travel-hacking-toolkit",
+      "skillCount": 1,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add borski/travel-hacking-toolkit"
+    },
+    {
+      "repo": "jame581/GodotPrompter",
+      "skillCount": 61,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add jame581/GodotPrompter"
+    },
+    {
+      "repo": "lawve-ai/awesome-legal-skills",
+      "skillCount": 1,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add lawve-ai/awesome-legal-skills"
+    },
+    {
+      "repo": "dominikmartn/hue",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add dominikmartn/hue"
+    },
+    {
+      "repo": "awslabs/agent-plugins",
+      "skillCount": 35,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add awslabs/agent-plugins"
+    },
+    {
+      "repo": "hashicorp/agent-skills",
+      "skillCount": 21,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add hashicorp/agent-skills"
+    },
+    {
+      "repo": "alirezarezvani/claude-code-skill-factory",
+      "skillCount": 12,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add alirezarezvani/claude-code-skill-factory"
+    },
+    {
+      "repo": "ythx-101/live-panel-skill",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add ythx-101/live-panel-skill"
+    },
+    {
+      "repo": "justinwetch/HIGAgentSkills",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add justinwetch/HIGAgentSkills"
+    },
+    {
+      "repo": "sloemo01/diorama",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add sloemo01/diorama"
+    },
+    {
+      "repo": "xiaopu-ai/web-design",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add xiaopu-ai/web-design"
+    },
+    {
+      "repo": "MicrosoftDocs/Agent-Skills",
+      "skillCount": 151,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add MicrosoftDocs/Agent-Skills"
+    },
+    {
+      "repo": "hanlulong/econ-writing-skill",
+      "skillCount": 1,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add hanlulong/econ-writing-skill"
+    },
+    {
+      "repo": "realkimbarrett/advertising-skills",
+      "skillCount": 1,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add realkimbarrett/advertising-skills"
+    },
+    {
+      "repo": "cloveric/claude-drawing-skill",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add cloveric/claude-drawing-skill"
+    },
+    {
+      "repo": "majiayu000/claude-skill-registry",
+      "skillCount": 1,
+      "categories": [
+        "dirs"
+      ],
+      "install": "npx skills add majiayu000/claude-skill-registry"
+    },
+    {
+      "repo": "ognjengt/founder-skills",
+      "skillCount": 1,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add ognjengt/founder-skills"
+    },
+    {
+      "repo": "joeseesun/qiaomu-design",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add joeseesun/qiaomu-design"
+    },
+    {
+      "repo": "bybit-exchange/svg-diagram",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add bybit-exchange/svg-diagram"
+    },
+    {
+      "repo": "elevenlabs/skills",
+      "skillCount": 13,
+      "categories": [
+        "cloud",
+        "motion"
+      ],
+      "install": "npx skills add elevenlabs/skills"
+    },
+    {
+      "repo": "duckdb/duckdb-skills",
+      "skillCount": 1,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add duckdb/duckdb-skills"
+    },
+    {
+      "repo": "claude-office-skills/skills",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add claude-office-skills/skills"
+    },
+    {
+      "repo": "edisonmbli/refactoring-ui-skill",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add edisonmbli/refactoring-ui-skill --skill refactoring-ui"
+    },
+    {
+      "repo": "ClickHouse/agent-skills",
+      "skillCount": 12,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add ClickHouse/agent-skills"
+    },
+    {
+      "repo": "oil-oil/draw-ui",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add oil-oil/draw-ui"
+    },
+    {
+      "repo": "axtonliu/smart-illustrator",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add axtonliu/smart-illustrator"
+    },
+    {
+      "repo": "openaccountants/openaccountants",
+      "skillCount": 1,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add openaccountants/openaccountants"
+    },
+    {
+      "repo": "ArtemXTech/personal-os-skills",
+      "skillCount": 9,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add ArtemXTech/personal-os-skills"
+    },
+    {
+      "repo": "agamm/claude-code-owasp",
+      "skillCount": 1,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add agamm/claude-code-owasp"
+    },
+    {
+      "repo": "skydashnet/material-design-3-ui-skill",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add skydashnet/material-design-3-ui-skill"
+    },
+    {
+      "repo": "BrianRWagner/ai-marketing-skills",
+      "skillCount": 21,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add BrianRWagner/ai-marketing-skills"
+    },
+    {
+      "repo": "ghostsecurity/skills",
+      "skillCount": 9,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add ghostsecurity/skills"
+    },
+    {
+      "repo": "geekjourneyx/claude-design-card",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add geekjourneyx/claude-design-card"
+    },
+    {
+      "repo": "orange2ai/orange-line-illustration",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add orange2ai/orange-line-illustration"
+    },
+    {
+      "repo": "xai-org/plugin-marketplace",
+      "skillCount": 6,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add xai-org/plugin-marketplace"
+    },
+    {
+      "repo": "ericzakariasson/scandinavian-design",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add ericzakariasson/scandinavian-design"
+    },
+    {
+      "repo": "kingbootoshi/nano-banana-2-skill",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add kingbootoshi/nano-banana-2-skill"
+    },
+    {
+      "repo": "ombulabs/claude-code_rails-upgrade-skill",
+      "skillCount": 1,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add ombulabs/claude-code_rails-upgrade-skill"
+    },
+    {
+      "repo": "CosmoBlk/email-marketing-bible",
+      "skillCount": 1,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add CosmoBlk/email-marketing-bible"
+    },
+    {
+      "repo": "likaku/Mck-ppt-design-skill",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add likaku/Mck-ppt-design-skill"
+    },
+    {
+      "repo": "hustcer/pptx-nova",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add hustcer/pptx-nova --skill pptx-nova"
+    },
+    {
+      "repo": "yunshenwuchuxun/smart-drawio-next",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add yunshenwuchuxun/smart-drawio-next --skill smart-drawio"
+    },
+    {
+      "repo": "Raja0sama/vibex",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add Raja0sama/vibex"
+    },
+    {
+      "repo": "alchaincyf/karpathy-skill",
+      "skillCount": 1,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add alchaincyf/karpathy-skill"
+    },
+    {
+      "repo": "EveryInc/charlie-cfo-skill",
+      "skillCount": 1,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add EveryInc/charlie-cfo-skill"
+    },
+    {
+      "repo": "xai-org/grok-build-plugin-cc",
+      "skillCount": 3,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add xai-org/grok-build-plugin-cc"
+    },
+    {
+      "repo": "fal-ai-community/skills",
+      "skillCount": 37,
+      "categories": [
+        "cloud",
+        "motion"
+      ],
+      "install": "npx skills add fal-ai-community/skills"
+    },
+    {
+      "repo": "getsentry/sentry-for-ai",
+      "skillCount": 1,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add getsentry/sentry-for-ai"
+    },
+    {
+      "repo": "firecrawl/firecrawl-claude-plugin",
+      "skillCount": 20,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add firecrawl/firecrawl-claude-plugin"
+    },
+    {
+      "repo": "adrianpunk/Punk-IP",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add adrianpunk/Punk-IP"
+    },
+    {
+      "repo": "aaron-he-zhu/seo-geo-claude-skills",
+      "skillCount": 1,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add aaron-he-zhu/seo-geo-claude-skills"
+    },
+    {
+      "repo": "madebymustafa/design-taste",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add madebymustafa/design-taste"
+    },
+    {
+      "repo": "Ilm-Alan/frontend-design",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add Ilm-Alan/frontend-design"
+    },
+    {
+      "repo": "better-auth/skills",
+      "skillCount": 7,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add better-auth/skills"
+    },
+    {
+      "repo": "resend/resend-skills",
+      "skillCount": 6,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add resend/resend-skills"
+    },
+    {
+      "repo": "mongodb/agent-skills",
+      "skillCount": 11,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add mongodb/agent-skills"
+    },
+    {
+      "repo": "sanity-io/agent-toolkit",
+      "skillCount": 12,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add sanity-io/agent-toolkit"
+    },
+    {
+      "repo": "makenotion/skills",
+      "skillCount": 3,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add makenotion/skills"
+    },
+    {
+      "repo": "neondatabase/agent-skills",
+      "skillCount": 8,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add neondatabase/agent-skills"
+    },
+    {
+      "repo": "coinbase/agentic-wallet-skills",
+      "skillCount": 1,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add coinbase/agentic-wallet-skills"
+    },
+    {
+      "repo": "songzhuozhu/obsidian-llm-wiki",
+      "skillCount": 2,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add songzhuozhu/obsidian-llm-wiki"
+    },
+    {
+      "repo": "reason-machines/trending-skills",
+      "skillCount": 1,
+      "categories": [
+        "dirs"
+      ],
+      "install": "npx skills add reason-machines/trending-skills"
+    },
+    {
+      "repo": "muthuishere/hand-drawn-diagrams",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add muthuishere/hand-drawn-diagrams"
+    },
+    {
+      "repo": "edu-ai-builders/visual-cognition-slides",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add edu-ai-builders/visual-cognition-slides"
+    },
+    {
+      "repo": "jmagar/claude-homelab",
+      "skillCount": 19,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add jmagar/claude-homelab"
+    },
+    {
+      "repo": "prisma/skills",
+      "skillCount": 12,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add prisma/skills"
+    },
+    {
+      "repo": "pulumi/agent-skills",
+      "skillCount": 20,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add pulumi/agent-skills"
+    },
+    {
+      "repo": "rnjn/cc-excalidraw-skill",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add rnjn/cc-excalidraw-skill"
+    },
+    {
+      "repo": "DominikTobureto/awesome-grok-build",
+      "skillCount": 14,
+      "categories": [
+        "dirs",
+        "start"
+      ],
+      "install": "npx skills add DominikTobureto/awesome-grok-build"
+    },
+    {
+      "repo": "arumwu/design-md-skill",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add arumwu/design-md-skill"
+    },
+    {
+      "repo": "Benboerba620/karpathy-claude-wiki",
+      "skillCount": 1,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add Benboerba620/karpathy-claude-wiki"
+    },
+    {
+      "repo": "jeremybrasher/grokbot-skills",
+      "skillCount": 1,
+      "categories": [
+        "dirs"
+      ],
+      "install": "npx skills add jeremybrasher/grokbot-skills"
+    },
+    {
+      "repo": "jaskirat1616/grok-skills",
+      "skillCount": 1,
+      "categories": [
+        "dirs"
+      ],
+      "install": "npx skills add jaskirat1616/grok-skills"
+    },
+    {
+      "repo": "promptadvisers/unlock",
+      "skillCount": 1,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add promptadvisers/unlock"
+    },
+    {
+      "repo": "andykear/Peer",
+      "skillCount": 1,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add andykear/Peer"
+    },
+    {
+      "repo": "movekit-dev/agent-skills",
+      "skillCount": 1,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add movekit-dev/agent-skills --skill movekit"
+    },
+    {
+      "repo": "mikedemarais/grok-skill",
+      "skillCount": 1,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add mikedemarais/grok-skill"
+    },
+    {
+      "repo": "hec-ovi/research-skill",
+      "skillCount": 1,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add hec-ovi/research-skill"
+    },
+    {
+      "repo": "jarrodwatts/x-api-skill",
+      "skillCount": 1,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add jarrodwatts/x-api-skill"
+    },
+    {
+      "repo": "planetscale/claude-plugin",
+      "skillCount": 20,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add planetscale/claude-plugin"
+    },
+    {
+      "repo": "KahlilR23/cypress-agent-skill",
+      "skillCount": 1,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add KahlilR23/cypress-agent-skill"
+    },
+    {
+      "repo": "byron-public/grok-build-skills",
+      "skillCount": 19,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add byron-public/grok-build-skills"
+    },
+    {
+      "repo": "hugohe3/ppt-master",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add hugohe3/ppt-master"
+    },
+    {
+      "repo": "HKUDS/CLI-Anything",
+      "skillCount": 78,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add HKUDS/CLI-Anything --skill macrocli"
+    },
+    {
+      "repo": "Yuan1z0825/nature-skills",
+      "skillCount": 3,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add Yuan1z0825/nature-skills --skill nature-shared"
+    },
+    {
+      "repo": "bmad-code-org/BMAD-METHOD",
+      "skillCount": 51,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add bmad-code-org/BMAD-METHOD --skill bmad"
+    },
+    {
+      "repo": "luongnv89/claude-howto",
+      "skillCount": 8,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add luongnv89/claude-howto --skill refactor"
+    },
+    {
+      "repo": "zhaoxuya520/reverse-skill",
+      "skillCount": 75,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add zhaoxuya520/reverse-skill --skill skills"
+    },
+    {
+      "repo": "Yeachan-Heo/oh-my-claudecode",
+      "skillCount": 83,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add Yeachan-Heo/oh-my-claudecode --skill pr"
+    },
+    {
+      "repo": "motiondivision/motion",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add motiondivision/motion"
+    },
+    {
+      "repo": "openai/codex-plugin-cc",
+      "skillCount": 3,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add openai/codex-plugin-cc --skill codex-cli-runtime"
+    },
+    {
+      "repo": "jackwener/OpenCLI",
+      "skillCount": 4,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add jackwener/OpenCLI --skill opencli-usage"
+    },
+    {
+      "repo": "GoogleChrome/modern-web-guidance",
+      "skillCount": 2,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add GoogleChrome/modern-web-guidance --skill chrome-extensions"
+    },
+    {
+      "repo": "rohitg00/agentmemory",
+      "skillCount": 17,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add rohitg00/agentmemory --skill recap"
+    },
+    {
+      "repo": "earthtojake/text-to-cad",
+      "skillCount": 8,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add earthtojake/text-to-cad --skill cad"
+    },
+    {
+      "repo": "JimLiu/baoyu-skills",
+      "skillCount": 9,
+      "categories": [
+        "method",
+        "motion",
+        "docs",
+        "growth",
+        "security"
+      ],
+      "install": "npx skills add JimLiu/baoyu-skills --skill baoyu-image-gen"
+    },
+    {
+      "repo": "google/elephant-goldfish-model",
+      "skillCount": 8,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add google/elephant-goldfish-model --skill egm-lite"
+    },
+    {
+      "repo": "bradautomates/claude-video",
+      "skillCount": 1,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add bradautomates/claude-video --skill watch"
+    },
+    {
+      "repo": "SuperClaude-Org/SuperClaude_Framework",
+      "skillCount": 6,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add SuperClaude-Org/SuperClaude_Framework --skill confidence-check"
+    },
+    {
+      "repo": "img2threejs/img2threejs",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add img2threejs/img2threejs"
+    },
+    {
+      "repo": "anthropics/claude-quickstarts",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add anthropics/claude-quickstarts"
+    },
+    {
+      "repo": "snarktank/ralph",
+      "skillCount": 2,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add snarktank/ralph --skill prd"
+    },
+    {
+      "repo": "kortix-ai/CompanyOS",
+      "skillCount": 100,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add kortix-ai/CompanyOS --skill kortix-ui"
+    },
+    {
+      "repo": "hardikpandya/stop-slop",
+      "skillCount": 1,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add hardikpandya/stop-slop"
+    },
+    {
+      "repo": "ConardLi/garden-skills",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add ConardLi/garden-skills --skill web-design-engineer"
+    },
+    {
+      "repo": "microsoft/playwright-cli",
+      "skillCount": 1,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add microsoft/playwright-cli --skill playwright-cli"
+    },
+    {
+      "repo": "millionco/react-doctor",
+      "skillCount": 4,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add millionco/react-doctor --skill performance"
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add Leonxlnx/cinetic --skill cinetic"
+    },
+    {
+      "repo": "Jakeschincariol/day-trader-skill",
+      "skillCount": 11,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add Jakeschincariol/day-trader-skill --skill trader-exit"
+    },
+    {
+      "repo": "Jakeschincariol/replica-skill",
+      "skillCount": 11,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add Jakeschincariol/replica-skill --skill replica-diff"
+    },
+    {
+      "repo": "zubair-trabzada/geo-seo-claude",
+      "skillCount": 16,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add zubair-trabzada/geo-seo-claude --skill geo"
+    },
+    {
+      "repo": "shadcn/improve",
+      "skillCount": 1,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add shadcn/improve --skill improve"
+    },
+    {
+      "repo": "yizhiyanhua-ai/fireworks-tech-graph",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add yizhiyanhua-ai/fireworks-tech-graph --skill fireworks-tech-graph"
+    },
+    {
+      "repo": "miqdadbadjuber/anti-slop",
+      "skillCount": 6,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add miqdadbadjuber/anti-slop --skill antislop"
+    },
+    {
+      "repo": "Narcooo/inkos",
+      "skillCount": 2,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add Narcooo/inkos"
+    },
+    {
+      "repo": "google-gemini/demolab",
+      "skillCount": 2,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add google-gemini/demolab --skill deep-research"
+    },
+    {
+      "repo": "slavingia/skills",
+      "skillCount": 10,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add slavingia/skills --skill mvp"
+    },
+    {
+      "repo": "android/skills",
+      "skillCount": 42,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add android/skills --skill camerax"
+    },
+    {
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "skillCount": 15,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add DeadInternetStudios/100x-engineer-skill --skill 100x"
+    },
+    {
+      "repo": "Gentleman-Programming/gentle-ai",
+      "skillCount": 18,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add Gentleman-Programming/gentle-ai --skill branch-pr"
+    },
+    {
+      "repo": "diet103/claude-code-infrastructure-showcase",
+      "skillCount": 5,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add diet103/claude-code-infrastructure-showcase --skill error-tracking"
+    },
+    {
+      "repo": "backnotprop/pstack",
+      "skillCount": 62,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add backnotprop/pstack --skill bro"
+    },
+    {
+      "repo": "lewislulu/html-ppt-skill",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add lewislulu/html-ppt-skill"
+    },
+    {
+      "repo": "kunchenguid/no-mistakes",
+      "skillCount": 1,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add kunchenguid/no-mistakes --skill no-mistakes"
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "skillCount": 5,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add 0x0funky/agent-sprite-forge --skill codeart2d"
+    },
+    {
+      "repo": "JetBrains/thinkrail",
+      "skillCount": 16,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add JetBrains/thinkrail --skill todos"
+    },
+    {
+      "repo": "ParthJadhav/app-store-screenshots",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add ParthJadhav/app-store-screenshots --skill app-store-screenshots"
+    },
+    {
+      "repo": "GetStream/Agents",
+      "skillCount": 56,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add GetStream/Agents --skill go"
+    },
+    {
+      "repo": "Tencent/AI-Infra-Guard",
+      "skillCount": 17,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add Tencent/AI-Infra-Guard --skill carriers"
+    },
+    {
+      "repo": "nexu-io/opengame",
+      "skillCount": 112,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add nexu-io/opengame --skill opengame"
+    },
+    {
+      "repo": "tw93/Waza",
+      "skillCount": 8,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add tw93/Waza --skill ui"
+    },
+    {
+      "repo": "steipete/agent-scripts",
+      "skillCount": 54,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add steipete/agent-scripts --skill npm"
+    },
+    {
+      "repo": "tech-leads-club/agent-skills",
+      "skillCount": 83,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add tech-leads-club/agent-skills --skill ai-sdr"
+    },
+    {
+      "repo": "conorbronsdon/avoid-ai-writing",
+      "skillCount": 7,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add conorbronsdon/avoid-ai-writing --skill avoid-ai-writing"
+    },
+    {
+      "repo": "anysearch-ai/anysearch-skill",
+      "skillCount": 1,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add anysearch-ai/anysearch-skill"
+    },
+    {
+      "repo": "google/agents-cli",
+      "skillCount": 7,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add google/agents-cli --skill google-agents-cli-eval"
+    },
+    {
+      "repo": "dotnet/skills",
+      "skillCount": 114,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add dotnet/skills --skill msbuild"
+    },
+    {
+      "repo": "melonjs/melonJS",
+      "skillCount": 26,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add melonjs/melonJS --skill melonjs"
+    },
+    {
+      "repo": "browser-act/skills",
+      "skillCount": 96,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add browser-act/skills --skill browser-act"
+    },
+    {
+      "repo": "Q00/ouroboros",
+      "skillCount": 26,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add Q00/ouroboros --skill pm"
+    },
+    {
+      "repo": "wuyoscar/GPT-Image2-Skill",
+      "skillCount": 2,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add wuyoscar/GPT-Image2-Skill --skill gpt-image"
+    },
+    {
+      "repo": "maziyarpanahi/openmed",
+      "skillCount": 74,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add maziyarpanahi/openmed --skill ask-openmed"
+    },
+    {
+      "repo": "epiral/bb-browser",
+      "skillCount": 1,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add epiral/bb-browser --skill bb-browser-openclaw"
+    },
+    {
+      "repo": "Dammyjay93/interface-design",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add Dammyjay93/interface-design --skill interface-design"
+    },
+    {
+      "repo": "Galaxy-Dawn/claude-scholar",
+      "skillCount": 36,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add Galaxy-Dawn/claude-scholar --skill defuddle"
+    },
+    {
+      "repo": "antfu/skills",
+      "skillCount": 6,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add antfu/skills --skill nitro"
+    },
+    {
+      "repo": "OpenSenseNova/SenseNova-Skills",
+      "skillCount": 13,
+      "categories": [
+        "docs",
+        "motion",
+        "method",
+        "research"
+      ],
+      "install": "npx skills add OpenSenseNova/SenseNova-Skills --skill sn-ppt-entry"
+    },
+    {
+      "repo": "scenario-labs/skills",
+      "skillCount": 147,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add scenario-labs/skills --skill scenario"
+    },
+    {
+      "repo": "google-gemini/gemini-api-cli",
+      "skillCount": 1,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add google-gemini/gemini-api-cli"
+    },
+    {
+      "repo": "callstack/agent-device",
+      "skillCount": 3,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add callstack/agent-device --skill agent-device"
+    },
+    {
+      "repo": "brycewang-stanford/Auto-Empirical-Research-Skills",
+      "skillCount": 72,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add brycewang-stanford/Auto-Empirical-Research-Skills --skill 52-keemanxp-slr-prisma"
+    },
+    {
+      "repo": "interplains/Zero-Breach-Toolkit",
+      "skillCount": 1,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add interplains/Zero-Breach-Toolkit"
+    },
+    {
+      "repo": "aicodeking/leanrea",
+      "skillCount": 1,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add aicodeking/leanrea"
+    },
+    {
+      "repo": "t3dotgg/tstack",
+      "skillCount": 10,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add t3dotgg/tstack --skill council"
+    },
+    {
+      "repo": "metalbear-co/mirrord",
+      "skillCount": 14,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add metalbear-co/mirrord --skill mirrord-ci"
+    },
+    {
+      "repo": "lucasmarkes/hairline",
+      "skillCount": 2,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add lucasmarkes/hairline --skill hairline-adopt"
+    },
+    {
+      "repo": "Manavarya09/design-extract",
+      "skillCount": 2,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add Manavarya09/design-extract --skill extract-design"
+    },
+    {
+      "repo": "erkamyaman/unslop-anything",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add erkamyaman/unslop-anything --skill unslop-anything"
+    },
+    {
+      "repo": "NVIDIA/SkillEvaluator",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add NVIDIA/SkillEvaluator --skill skillevaluator"
+    },
+    {
+      "repo": "basicmachines-co/basic-memory",
+      "skillCount": 21,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add basicmachines-co/basic-memory --skill memory-okf"
+    },
+    {
+      "repo": "Jakeschincariol/linkedin-agent-skill",
+      "skillCount": 10,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add Jakeschincariol/linkedin-agent-skill --skill li-dm"
+    },
+    {
+      "repo": "Martian-Engineering/lossless-claw",
+      "skillCount": 1,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add Martian-Engineering/lossless-claw --skill lossless-claw"
+    },
+    {
+      "repo": "BuilderIO/skills",
+      "skillCount": 27,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add BuilderIO/skills --skill an"
+    },
+    {
+      "repo": "NVIDIA/skills",
+      "skillCount": 149,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add NVIDIA/skills --skill cccl"
+    },
+    {
+      "repo": "nyldn/claude-octopus",
+      "skillCount": 63,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add nyldn/claude-octopus --skill flow-spec"
+    },
+    {
+      "repo": "plannotator/effective-html",
+      "skillCount": 8,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add plannotator/effective-html --skill html"
+    },
+    {
+      "repo": "nowork-studio/notfair-plugin",
+      "skillCount": 44,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add nowork-studio/notfair-plugin --skill sxo"
+    },
+    {
+      "repo": "NiazMorshed2007/reanimate",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add NiazMorshed2007/reanimate --skill reanimate"
+    },
+    {
+      "repo": "samber/cc-skills-golang",
+      "skillCount": 46,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add samber/cc-skills-golang --skill golang-cli"
+    },
+    {
+      "repo": "artemnovitckii/claude-animation-skills",
+      "skillCount": 11,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add artemnovitckii/claude-animation-skills --skill graph"
+    },
+    {
+      "repo": "Nanako0129/sepia",
+      "skillCount": 6,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add Nanako0129/sepia --skill sepia"
+    },
+    {
+      "repo": "Ar9av/obsidian-wiki",
+      "skillCount": 41,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add Ar9av/obsidian-wiki --skill llm-wiki"
+    },
+    {
+      "repo": "aipoch/open-science",
+      "skillCount": 30,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add aipoch/open-science --skill evo2"
+    },
+    {
+      "repo": "JetBrains/go-modern-guidelines",
+      "skillCount": 1,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add JetBrains/go-modern-guidelines --skill use-modern-go"
+    },
+    {
+      "repo": "sanyuan0704/sanyuan-skills",
+      "skillCount": 6,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add sanyuan0704/sanyuan-skills --skill sigma"
+    },
+    {
+      "repo": "AvdLee/SwiftUI-Agent-Skill",
+      "skillCount": 2,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add AvdLee/SwiftUI-Agent-Skill --skill swiftui-expert-skill"
+    },
+    {
+      "repo": "davepoon/buildwithclaude",
+      "skillCount": 148,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add davepoon/buildwithclaude --skill do"
+    },
+    {
+      "repo": "google-deepmind/science-skills",
+      "skillCount": 40,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add google-deepmind/science-skills --skill uv"
+    },
+    {
+      "repo": "aws/agent-toolkit-for-aws",
+      "skillCount": 149,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add aws/agent-toolkit-for-aws --skill aws-cdk"
+    },
+    {
+      "repo": "ningzimu/image-to-editable-ppt-skill",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add ningzimu/image-to-editable-ppt-skill --skill image-to-editable-ppt"
+    },
+    {
+      "repo": "Paramchoudhary/ResumeSkills",
+      "skillCount": 21,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add Paramchoudhary/ResumeSkills --skill resume-formatter"
+    },
+    {
+      "repo": "himself65/finance-skills",
+      "skillCount": 26,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add himself65/finance-skills --skill generative-ui"
+    },
+    {
+      "repo": "yb2460/harness-anything",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add yb2460/harness-anything"
+    },
+    {
+      "repo": "axtonliu/axton-obsidian-visual-skills",
+      "skillCount": 2,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add axtonliu/axton-obsidian-visual-skills --skill mermaid-visualizer"
+    },
+    {
+      "repo": "sarpstar/cinecode",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add sarpstar/cinecode"
+    },
+    {
+      "repo": "ciembor/agent-rules-books",
+      "skillCount": 14,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add ciembor/agent-rules-books --skill clean-code"
+    },
+    {
+      "repo": "millionco/expect",
+      "skillCount": 1,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add millionco/expect --skill expect"
+    },
+    {
+      "repo": "DozenTwelve/Papermorph",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add DozenTwelve/Papermorph --skill papermorph"
+    },
+    {
+      "repo": "HarleyCoops/Math-To-Manim",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add HarleyCoops/Math-To-Manim"
+    },
+    {
+      "repo": "markdown-viewer/skills",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add markdown-viewer/skills --skill documd-visuals"
+    },
+    {
+      "repo": "alexgreensh/anidoodle",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add alexgreensh/anidoodle --skill anidoodle"
+    },
+    {
+      "repo": "caru-ini/stack-diagram",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add caru-ini/stack-diagram --skill stack-diagram"
+    },
+    {
+      "repo": "addyosmani/web-quality-skills",
+      "skillCount": 4,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add addyosmani/web-quality-skills --skill performance"
+    },
+    {
+      "repo": "plugin87/ux-ui-agent-skills",
+      "skillCount": 26,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add plugin87/ux-ui-agent-skills --skill gate"
+    },
+    {
+      "repo": "elementalsouls/Claude-OSINT",
+      "skillCount": 10,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add elementalsouls/Claude-OSINT --skill offensive-osint"
+    },
+    {
+      "repo": "visa/visa-vulnerability-agentic-harness",
+      "skillCount": 18,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add visa/visa-vulnerability-agentic-harness --skill iac"
+    },
+    {
+      "repo": "KhazP/vibe-coding-prompt-template",
+      "skillCount": 11,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add KhazP/vibe-coding-prompt-template --skill vibe-prd"
+    },
+    {
+      "repo": "flutter/agent-plugins",
+      "skillCount": 25,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add flutter/agent-plugins --skill dart-use-ffigen"
+    },
+    {
+      "repo": "mitsuhiko/agent-stuff",
+      "skillCount": 18,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add mitsuhiko/agent-stuff --skill uv"
+    },
+    {
+      "repo": "Chachamaru127/claude-code-harness",
+      "skillCount": 19,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add Chachamaru127/claude-code-harness --skill ci"
+    },
+    {
+      "repo": "AgriciDaniel/claude-blog",
+      "skillCount": 33,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add AgriciDaniel/claude-blog --skill brain"
+    },
+    {
+      "repo": "danielwh2/ply2d",
+      "skillCount": 2,
+      "categories": [
+        "niche",
+        "motion"
+      ],
+      "install": "npx skills add danielwh2/ply2d --skill sprite-stacking"
+    },
+    {
+      "repo": "cth9191/animate",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add cth9191/animate"
+    },
+    {
+      "repo": "FreedomIntelligence/OpenClaw-Medical-Skills",
+      "skillCount": 75,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add FreedomIntelligence/OpenClaw-Medical-Skills --skill pdb"
+    },
+    {
+      "repo": "slavakurilyak/awesome-ai-agents",
+      "skillCount": 1,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add slavakurilyak/awesome-ai-agents"
+    },
+    {
+      "repo": "vibe-motion/skills",
+      "skillCount": 4,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add vibe-motion/skills --skill pixel2motion"
+    },
+    {
+      "repo": "rohitg00/pro-workflow",
+      "skillCount": 41,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add rohitg00/pro-workflow --skill tdd"
+    },
+    {
+      "repo": "Astro-Han/karpathy-llm-wiki",
+      "skillCount": 1,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add Astro-Han/karpathy-llm-wiki"
+    },
+    {
+      "repo": "VibiumDev/vibium",
+      "skillCount": 2,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add VibiumDev/vibium --skill check"
+    },
+    {
+      "repo": "amElnagdy/delegate-skills",
+      "skillCount": 20,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add amElnagdy/delegate-skills --skill pi-delegate"
+    },
+    {
+      "repo": "achimala/dream-loop",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add achimala/dream-loop"
+    },
+    {
+      "repo": "Weizhena/Deep-Research-skills",
+      "skillCount": 5,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add Weizhena/Deep-Research-skills --skill research"
+    },
+    {
+      "repo": "Jakeschincariol/trader-skill",
+      "skillCount": 9,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add Jakeschincariol/trader-skill --skill trader-tax"
+    },
+    {
+      "repo": "HughYau/AcademicForge",
+      "skillCount": 14,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add HughYau/AcademicForge --skill scientific-visualization"
+    },
+    {
+      "repo": "K-Dense-AI/claude-scientific-writer",
+      "skillCount": 22,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add K-Dense-AI/claude-scientific-writer --skill pdf"
+    },
+    {
+      "repo": "cbrock84/headcount",
+      "skillCount": 147,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add cbrock84/headcount --skill tax"
+    },
+    {
+      "repo": "deusyu/translate-book",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add deusyu/translate-book"
+    },
+    {
+      "repo": "enesozturk/dimensional-drawing",
+      "skillCount": 2,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add enesozturk/dimensional-drawing --skill dimensional-drawing"
+    },
+    {
+      "repo": "Tejashmakwana/motionmaxxing",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add Tejashmakwana/motionmaxxing"
+    },
+    {
+      "repo": "tourmind-com/Tourmind-Booking-Skills",
+      "skillCount": 2,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add tourmind-com/Tourmind-Booking-Skills --skill tourmind-booking"
+    },
+    {
+      "repo": "ginlix-ai/LangAlpha",
+      "skillCount": 36,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add ginlix-ai/LangAlpha --skill x-api"
+    },
+    {
+      "repo": "P4nda0s/reverse-skills",
+      "skillCount": 7,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add P4nda0s/reverse-skills --skill rev-frida"
+    },
+    {
+      "repo": "FrancyJGLisboa/agent-skills-platform",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add FrancyJGLisboa/agent-skills-platform"
+    },
+    {
+      "repo": "morganlinton/BeautifulRust",
+      "skillCount": 3,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add morganlinton/BeautifulRust --skill rust-port"
+    },
+    {
+      "repo": "DreambigOu/ELI5",
+      "skillCount": 1,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add DreambigOu/ELI5 --skill eli5"
+    },
+    {
+      "repo": "daveebbelaar/bama",
+      "skillCount": 21,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add daveebbelaar/bama --skill clone"
+    },
+    {
+      "repo": "Moh4696/cinematic-skill",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add Moh4696/cinematic-skill"
+    },
+    {
+      "repo": "codejunkie99/agentic-stack",
+      "skillCount": 1,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add codejunkie99/agentic-stack"
+    },
+    {
+      "repo": "bergside/typeui",
+      "skillCount": 2,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add bergside/typeui --skill fundamentals"
+    },
+    {
+      "repo": "aklofas/kicad-happy",
+      "skillCount": 11,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add aklofas/kicad-happy --skill bom"
+    },
+    {
+      "repo": "obsidianmd/obsidian-help",
+      "skillCount": 1,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add obsidianmd/obsidian-help"
+    },
+    {
+      "repo": "scenario-labs/blender-plugin",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add scenario-labs/blender-plugin"
+    },
+    {
+      "repo": "gulucaptain/Best-Paper-Writing-Skill",
+      "skillCount": 1,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add gulucaptain/Best-Paper-Writing-Skill"
+    },
+    {
+      "repo": "oil-oil/beautify-github-readme",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add oil-oil/beautify-github-readme --skill beautify-github-readme"
+    },
+    {
+      "repo": "juliobsz/skills",
+      "skillCount": 2,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add juliobsz/skills --skill jury"
+    },
+    {
+      "repo": "pchalasani/claude-code-tools",
+      "skillCount": 18,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add pchalasani/claude-code-tools --skill visual-brief"
+    },
+    {
+      "repo": "haidrrrry/claude-remotion-skill",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add haidrrrry/claude-remotion-skill"
+    },
+    {
+      "repo": "vshulcz/deja-vu",
+      "skillCount": 4,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add vshulcz/deja-vu --skill deja-search"
+    },
+    {
+      "repo": "mcollina/skills",
+      "skillCount": 11,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add mcollina/skills --skill init"
+    },
+    {
+      "repo": "alexgaoth/awesome-reverse-engineered",
+      "skillCount": 1,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add alexgaoth/awesome-reverse-engineered"
+    },
+    {
+      "repo": "Barty-Bart/motion-graphics",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add Barty-Bart/motion-graphics"
+    },
+    {
+      "repo": "mims-harvard/ToolUniverse",
+      "skillCount": 149,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add mims-harvard/ToolUniverse --skill tooluniverse"
+    },
+    {
+      "repo": "ReScienceLab/opc-skills",
+      "skillCount": 10,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add ReScienceLab/opc-skills --skill reddit"
+    },
+    {
+      "repo": "nexscope-ai/eCommerce-Skills",
+      "skillCount": 107,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add nexscope-ai/eCommerce-Skills --skill etsy-seo"
+    },
+    {
+      "repo": "viettranx/3dviz-pro-max",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add viettranx/3dviz-pro-max"
+    },
+    {
+      "repo": "timescale/pg-aiguide",
+      "skillCount": 11,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add timescale/pg-aiguide --skill postgres"
+    },
+    {
+      "repo": "tjboudreaux/cc-thinking-skills",
+      "skillCount": 27,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add tjboudreaux/cc-thinking-skills --skill thinking-ooda"
+    },
+    {
+      "repo": "pedrohcgs/claude-code-my-workflow",
+      "skillCount": 62,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add pedrohcgs/claude-code-my-workflow --skill learn"
+    },
+    {
+      "repo": "devcelio/resume-template",
+      "skillCount": 3,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add devcelio/resume-template --skill build-pdf"
+    },
+    {
+      "repo": "forcedotcom/sf-skills",
+      "skillCount": 148,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add forcedotcom/sf-skills --skill dx-org-manage"
+    },
+    {
+      "repo": "JDhruv14/line-art-animation",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add JDhruv14/line-art-animation --skill line-art-animation"
+    },
+    {
+      "repo": "finktheartist/sakuga-vfx",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add finktheartist/sakuga-vfx"
+    },
+    {
+      "repo": "undefined-ui/second-brain-os",
+      "skillCount": 23,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add undefined-ui/second-brain-os --skill second-brain-lint"
+    },
+    {
+      "repo": "microsoft/azure-skills",
+      "skillCount": 58,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add microsoft/azure-skills --skill azure-ai"
+    },
+    {
+      "repo": "abdiraimov-otabek/dashboard-design-skill",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add abdiraimov-otabek/dashboard-design-skill --skill dashboard-design"
+    },
+    {
+      "repo": "feiskyer/claude-code-settings",
+      "skillCount": 2,
+      "categories": [
+        "method",
+        "review"
+      ],
+      "install": "npx skills add feiskyer/claude-code-settings --skill skill-creator"
+    },
+    {
+      "repo": "alexgreensh/attention-span",
+      "skillCount": 4,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add alexgreensh/attention-span --skill tldr"
+    },
+    {
+      "repo": "Kaelio/ktx",
+      "skillCount": 17,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add Kaelio/ktx --skill ktx"
+    },
+    {
+      "repo": "michaelshimeles/rstack",
+      "skillCount": 7,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add michaelshimeles/rstack --skill unslop"
+    },
+    {
+      "repo": "RefoundAI/lenny-skills",
+      "skillCount": 72,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add RefoundAI/lenny-skills --skill ai-evals"
+    },
+    {
+      "repo": "nvk/llm-wiki",
+      "skillCount": 4,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add nvk/llm-wiki --skill query-lite"
+    },
+    {
+      "repo": "huytieu/COG-second-brain",
+      "skillCount": 47,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add huytieu/COG-second-brain --skill dream"
+    },
+    {
+      "repo": "917Dhj/DeepPaperNote",
+      "skillCount": 2,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add 917Dhj/DeepPaperNote --skill deeppapernote"
+    },
+    {
+      "repo": "rohitg00/skillkit",
+      "skillCount": 14,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add rohitg00/skillkit --skill find-skills"
+    },
+    {
+      "repo": "GBSOSS/skill-from-masters",
+      "skillCount": 3,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add GBSOSS/skill-from-masters --skill search-skill"
+    },
+    {
+      "repo": "gokayfem/shader-skills",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add gokayfem/shader-skills"
+    },
+    {
+      "repo": "first-fluke/oh-my-agent",
+      "skillCount": 40,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add first-fluke/oh-my-agent --skill oma-db"
+    },
+    {
+      "repo": "echris6/motion-video-kit",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add echris6/motion-video-kit"
+    },
+    {
+      "repo": "uphiago/recon-skills",
+      "skillCount": 73,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add uphiago/recon-skills --skill jwt-attack"
+    },
+    {
+      "repo": "LilMGenius/paperthin",
+      "skillCount": 45,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add LilMGenius/paperthin --skill nba"
+    },
+    {
+      "repo": "matlab/matlab-agentic-toolkit",
+      "skillCount": 147,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add matlab/matlab-agentic-toolkit --skill matlab-design-radar"
+    },
+    {
+      "repo": "GanyuanRan/Aegis",
+      "skillCount": 22,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add GanyuanRan/Aegis --skill using-aegis"
+    },
+    {
+      "repo": "Unity-Technologies/skills",
+      "skillCount": 35,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add Unity-Technologies/skills --skill build-gtk"
+    },
+    {
+      "repo": "borghei/Claude-Skills",
+      "skillCount": 149,
+      "categories": [
+        "method",
+        "design",
+        "research",
+        "review",
+        "growth",
+        "memory",
+        "business",
+        "security",
+        "motion",
+        "docs",
+        "niche"
+      ],
+      "install": "npx skills add borghei/Claude-Skills --skill aeo"
+    },
+    {
+      "repo": "gooseworks-ai/goose-skills",
+      "skillCount": 147,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add gooseworks-ai/goose-skills --skill skill-template"
+    },
+    {
+      "repo": "fastcrw/crw",
+      "skillCount": 14,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add fastcrw/crw --skill crw"
+    },
+    {
+      "repo": "JayPokale/Chisle",
+      "skillCount": 4,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add JayPokale/Chisle --skill chisle"
+    },
+    {
+      "repo": "dpearson2699/swift-ios-skills",
+      "skillCount": 86,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add dpearson2699/swift-ios-skills --skill avkit"
+    },
+    {
+      "repo": "ferdinandobons/startup-skill",
+      "skillCount": 3,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add ferdinandobons/startup-skill --skill startup-design"
+    },
+    {
+      "repo": "amElnagdy/guard-skills",
+      "skillCount": 5,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add amElnagdy/guard-skills --skill wp-guard"
+    },
+    {
+      "repo": "Aryanutkarsh/SeeCode",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add Aryanutkarsh/SeeCode --skill seecode"
+    },
+    {
+      "repo": "udaysharmadev/Gravitas",
+      "skillCount": 6,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add udaysharmadev/Gravitas --skill gravitas"
+    },
+    {
+      "repo": "Aaronontheweb/dotnet-skills",
+      "skillCount": 39,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add Aaronontheweb/dotnet-skills --skill cscheck"
+    },
+    {
+      "repo": "feimacode/open-design-agent-kit",
+      "skillCount": 98,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add feimacode/open-design-agent-kit --skill feima-design"
+    },
+    {
+      "repo": "OpenRaiser/NanoResearch",
+      "skillCount": 4,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add OpenRaiser/NanoResearch --skill nanoresearch-writing"
+    },
+    {
+      "repo": "getsentry/skills",
+      "skillCount": 30,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add getsentry/skills --skill commit"
+    },
+    {
+      "repo": "microsoft/power-platform-skills",
+      "skillCount": 110,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add microsoft/power-platform-skills --skill pcf"
+    },
+    {
+      "repo": "binance/binance-skills-hub",
+      "skillCount": 18,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add binance/binance-skills-hub --skill p2p"
+    },
+    {
+      "repo": "fcakyon/claude-codex-settings",
+      "skillCount": 83,
+      "categories": [
+        "review",
+        "design",
+        "growth",
+        "business",
+        "method",
+        "security",
+        "memory",
+        "motion",
+        "docs",
+        "research"
+      ],
+      "install": "npx skills add fcakyon/claude-codex-settings --skill setup"
+    },
+    {
+      "repo": "ChatCut-Inc/agent-plugin",
+      "skillCount": 19,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add ChatCut-Inc/agent-plugin --skill voice"
+    },
+    {
+      "repo": "atlassian/atlassian-mcp-server",
+      "skillCount": 14,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add atlassian/atlassian-mcp-server --skill catch-up"
+    },
+    {
+      "repo": "blotato/contentskills",
+      "skillCount": 13,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add blotato/contentskills --skill setup"
+    },
+    {
+      "repo": "rampstackco/claude-skills",
+      "skillCount": 109,
+      "categories": [
+        "design",
+        "review",
+        "growth",
+        "motion",
+        "docs",
+        "business",
+        "security",
+        "method",
+        "research",
+        "memory"
+      ],
+      "install": "npx skills add rampstackco/claude-skills --skill okr-design"
+    },
+    {
+      "repo": "kostja94/marketing-skills",
+      "skillCount": 149,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add kostja94/marketing-skills --skill keyword-mapping"
+    },
+    {
+      "repo": "superdesigndev/superdesign-skill",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add superdesigndev/superdesign-skill --skill superdesign"
+    },
+    {
+      "repo": "rorkai/app-store-connect-cli-skills",
+      "skillCount": 26,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add rorkai/app-store-connect-cli-skills --skill asc-workflow"
+    },
+    {
+      "repo": "us3ruseruseruser200/claude-motion",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add us3ruseruseruser200/claude-motion"
+    },
+    {
+      "repo": "agentscope-ai/OpenJudge",
+      "skillCount": 20,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add agentscope-ai/OpenJudge --skill mmx-cli"
+    },
+    {
+      "repo": "itsmostafa/aws-agent-skills",
+      "skillCount": 18,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add itsmostafa/aws-agent-skills --skill s3"
+    },
+    {
+      "repo": "jezweb/claude-skills",
+      "skillCount": 56,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add jezweb/claude-skills --skill vitest"
+    },
+    {
+      "repo": "bitjaru/styleseed",
+      "skillCount": 2,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add bitjaru/styleseed --skill styleseed"
+    },
+    {
+      "repo": "emotixco/claude-skills-founder",
+      "skillCount": 14,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add emotixco/claude-skills-founder --skill status"
+    },
+    {
+      "repo": "AThevon/genjutsu",
+      "skillCount": 19,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add AThevon/genjutsu --skill cast"
+    },
+    {
+      "repo": "indranilbanerjee/digital-marketing-pro",
+      "skillCount": 148,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add indranilbanerjee/digital-marketing-pro --skill cro"
+    },
+    {
+      "repo": "arnabbagxd/Brand-building-skills",
+      "skillCount": 29,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add arnabbagxd/Brand-building-skills --skill aso"
+    },
+    {
+      "repo": "LearnPrompt/humanize-ppt",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add LearnPrompt/humanize-ppt"
+    },
+    {
+      "repo": "howseen-ai/claude-motion-design",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add howseen-ai/claude-motion-design --skill motion-design"
+    },
+    {
+      "repo": "markfulton/ai-employees",
+      "skillCount": 61,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add markfulton/ai-employees --skill hire"
+    },
+    {
+      "repo": "OSideMedia/higgsfield-ai-prompt-skill",
+      "skillCount": 35,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add OSideMedia/higgsfield-ai-prompt-skill --skill higgsfield-3d"
+    },
+    {
+      "repo": "raphaelsalaja/userinterface-wiki",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add raphaelsalaja/userinterface-wiki"
+    },
+    {
+      "repo": "erkamyaman/rea-games",
+      "skillCount": 1,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add erkamyaman/rea-games --skill rea-games"
+    },
+    {
+      "repo": "Kulaxyz/self-learning-skills",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add Kulaxyz/self-learning-skills --skill self-learning"
+    },
+    {
+      "repo": "tripleyak/SkillForge",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add tripleyak/SkillForge"
+    },
+    {
+      "repo": "Moh4696/open-3d-skills",
+      "skillCount": 9,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add Moh4696/open-3d-skills --skill cursor-rig"
+    },
+    {
+      "repo": "BrownFineSecurity/iothackbot",
+      "skillCount": 14,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add BrownFineSecurity/iothackbot --skill jadx"
+    },
+    {
+      "repo": "blader/napkin",
+      "skillCount": 1,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add blader/napkin"
+    },
+    {
+      "repo": "product-on-purpose/pm-skills",
+      "skillCount": 67,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add product-on-purpose/pm-skills --skill deliver-prd"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "skillCount": 25,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add sno-ai/agent-skills --skill skill"
+    },
+    {
+      "repo": "ndpvt-web/latex-document-skill",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add ndpvt-web/latex-document-skill"
+    },
+    {
+      "repo": "Affitor/affiliate-skills",
+      "skillCount": 52,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add Affitor/affiliate-skills --skill create-skill"
+    },
+    {
+      "repo": "vostride/agent-qa",
+      "skillCount": 5,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add vostride/agent-qa --skill agent-qa-authoring"
+    },
+    {
+      "repo": "dylantarre/animation-principles",
+      "skillCount": 142,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add dylantarre/animation-principles --skill 3d-spatial"
+    },
+    {
+      "repo": "NicholasSpisak/second-brain",
+      "skillCount": 4,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add NicholasSpisak/second-brain --skill second-brain"
+    },
+    {
+      "repo": "bitwize-music-studio/claude-ai-music-skills",
+      "skillCount": 62,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add bitwize-music-studio/claude-ai-music-skills --skill help"
+    },
+    {
+      "repo": "ReflexioAI/claude-smart",
+      "skillCount": 1,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add ReflexioAI/claude-smart --skill claude-smart"
+    },
+    {
+      "repo": "decebals/claude-code-java",
+      "skillCount": 18,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add decebals/claude-code-java --skill clean-code"
+    },
+    {
+      "repo": "warpdotdev/common-skills",
+      "skillCount": 29,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add warpdotdev/common-skills --skill saga"
+    },
+    {
+      "repo": "galleonlabs/hypergrok-trading-desk",
+      "skillCount": 1,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add galleonlabs/hypergrok-trading-desk"
+    },
+    {
+      "repo": "Snowflake-Labs/cocoplus",
+      "skillCount": 147,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add Snowflake-Labs/cocoplus --skill fork"
+    },
+    {
+      "repo": "addsumtech/slides_maker",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add addsumtech/slides_maker --skill slide-maker"
+    },
+    {
+      "repo": "angular/skills",
+      "skillCount": 2,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add angular/skills --skill angular-new-app"
+    },
+    {
+      "repo": "mocasus/unprompted",
+      "skillCount": 7,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add mocasus/unprompted --skill unprompted"
+    },
+    {
+      "repo": "firecrawl/cli",
+      "skillCount": 13,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add firecrawl/cli --skill firecrawl"
+    },
+    {
+      "repo": "ehmo/platform-design-skills",
+      "skillCount": 8,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add ehmo/platform-design-skills --skill ios"
+    },
+    {
+      "repo": "arla6ka/design.how",
+      "skillCount": 14,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add arla6ka/design.how --skill lime"
+    },
+    {
+      "repo": "GTKottman/mortiflix-oss",
+      "skillCount": 11,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add GTKottman/mortiflix-oss --skill assets"
+    },
+    {
+      "repo": "LemonFace0309/charles-skills",
+      "skillCount": 20,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add LemonFace0309/charles-skills --skill charles-eli14"
+    },
+    {
+      "repo": "GeminiLight/MindOS",
+      "skillCount": 3,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add GeminiLight/MindOS --skill mindos"
+    },
+    {
+      "repo": "mhattingpete/claude-skills-marketplace",
+      "skillCount": 18,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add mhattingpete/claude-skills-marketplace --skill code-refactor"
+    },
+    {
+      "repo": "docker/skills",
+      "skillCount": 11,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add docker/skills --skill docker-docs"
+    },
+    {
+      "repo": "iannuttall/seo",
+      "skillCount": 2,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add iannuttall/seo --skill seo"
+    },
+    {
+      "repo": "n8n-io/skills",
+      "skillCount": 15,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add n8n-io/skills --skill n8n-loops-official"
+    },
+    {
+      "repo": "Sunghwan0112/spritecast",
+      "skillCount": 1,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add Sunghwan0112/spritecast --skill spritecast"
+    },
+    {
+      "repo": "evanca/flutter-ai-rules",
+      "skillCount": 36,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add evanca/flutter-ai-rules --skill bloc"
+    },
+    {
+      "repo": "codeswithroh/tastemaker",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add codeswithroh/tastemaker --skill ideagram"
+    },
+    {
+      "repo": "sparklabx/drawio-ai-kit",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add sparklabx/drawio-ai-kit --skill drawio"
+    },
+    {
+      "repo": "SeanJ1ang/design-judge-skills",
+      "skillCount": 7,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add SeanJ1ang/design-judge-skills --skill design-evaluation"
+    },
+    {
+      "repo": "transilienceai/communitytools",
+      "skillCount": 48,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add transilienceai/communitytools --skill dfir"
+    },
+    {
+      "repo": "nWave-ai/nWave",
+      "skillCount": 149,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add nWave-ai/nWave --skill nw-auto"
+    },
+    {
+      "repo": "AbubakrChan/product-launch-motion",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add AbubakrChan/product-launch-motion"
+    },
+    {
+      "repo": "marvkr/better-design",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add marvkr/better-design"
+    },
+    {
+      "repo": "codexstar69/bug-hunter",
+      "skillCount": 11,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add codexstar69/bug-hunter"
+    },
+    {
+      "repo": "fatihaydost/brand-identity-skill",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add fatihaydost/brand-identity-skill --skill brand-identity"
+    },
+    {
+      "repo": "gitroomhq/postiz-agent",
+      "skillCount": 1,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add gitroomhq/postiz-agent"
+    },
+    {
+      "repo": "heygen-com/skills",
+      "skillCount": 3,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add heygen-com/skills --skill heygen-video"
+    },
+    {
+      "repo": "elastic/agent-skills",
+      "skillCount": 31,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add elastic/agent-skills --skill onboarding"
+    },
+    {
+      "repo": "sleekdotdesign/agent-skills",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add sleekdotdesign/agent-skills --skill design-mobile-apps"
+    },
+    {
+      "repo": "solana-foundation/solana-dev-skill",
+      "skillCount": 1,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add solana-foundation/solana-dev-skill --skill solana-dev"
+    },
+    {
+      "repo": "karanb192/claude-code-hooks",
+      "skillCount": 1,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add karanb192/claude-code-hooks"
+    },
+    {
+      "repo": "posit-dev/skills",
+      "skillCount": 30,
+      "categories": [
+        "method",
+        "design",
+        "review",
+        "growth",
+        "business",
+        "security"
+      ],
+      "install": "npx skills add posit-dev/skills --skill alt-text"
+    },
+    {
+      "repo": "levnikolaevich/claude-code-skills",
+      "skillCount": 41,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add levnikolaevich/claude-code-skills --skill ln-62-release-publisher"
+    },
+    {
+      "repo": "diego3g/craft",
+      "skillCount": 8,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add diego3g/craft --skill craft"
+    },
+    {
+      "repo": "ddkbs/sketchy",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add ddkbs/sketchy --skill skill"
+    },
+    {
+      "repo": "danjdewhurst/story-skills",
+      "skillCount": 23,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add danjdewhurst/story-skills --skill research"
+    },
+    {
+      "repo": "Jakeschincariol/console-skill",
+      "skillCount": 10,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add Jakeschincariol/console-skill --skill console-mod"
+    },
+    {
+      "repo": "archlizheng/frontend-slides-editable",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add archlizheng/frontend-slides-editable"
+    },
+    {
+      "repo": "oliver-kriska/claude-elixir-phoenix",
+      "skillCount": 82,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add oliver-kriska/claude-elixir-phoenix --skill autoresearch"
+    },
+    {
+      "repo": "Romanescu11/hermes-skill-factory",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add Romanescu11/hermes-skill-factory --skill skill-factory"
+    },
+    {
+      "repo": "Nyxera0x/blueprint",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add Nyxera0x/blueprint"
+    },
+    {
+      "repo": "appariciojunior/video-editor-skills",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add appariciojunior/video-editor-skills"
+    },
+    {
+      "repo": "tzachbon/smart-ralph",
+      "skillCount": 24,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add tzachbon/smart-ralph --skill smart-ralph"
+    },
+    {
+      "repo": "firebase/agent-skills",
+      "skillCount": 13,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add firebase/agent-skills --skill firebase-analytics"
+    },
+    {
+      "repo": "sunchaokun/PPT-Design-Skill",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add sunchaokun/PPT-Design-Skill --skill skill"
+    },
+    {
+      "repo": "waybarrios/opencode-power-pack",
+      "skillCount": 48,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add waybarrios/opencode-power-pack --skill codeql"
+    },
+    {
+      "repo": "antvis/chart-visualization-skills",
+      "skillCount": 4,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add antvis/chart-visualization-skills --skill antv-t8-ntv"
+    },
+    {
+      "repo": "me2resh/apexyard",
+      "skillCount": 67,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add me2resh/apexyard --skill c4"
+    },
+    {
+      "repo": "NoizAI/skills",
+      "skillCount": 8,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add NoizAI/skills --skill tts"
+    },
+    {
+      "repo": "amd/skills",
+      "skillCount": 31,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add amd/skills --skill rocm-doctor"
+    },
+    {
+      "repo": "ancoleman/ai-design-components",
+      "skillCount": 75,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add ancoleman/ai-design-components --skill managing-dns"
+    },
+    {
+      "repo": "quodsoler/unreal-engine-skills",
+      "skillCount": 29,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add quodsoler/unreal-engine-skills --skill ue-mover"
+    },
+    {
+      "repo": "educlopez/ui-craft",
+      "skillCount": 28,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add educlopez/ui-craft --skill ui-craft"
+    },
+    {
+      "repo": "makenotion/claude-code-notion-plugin",
+      "skillCount": 13,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add makenotion/claude-code-notion-plugin --skill setup"
+    },
+    {
+      "repo": "agent-sh/agnix",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add agent-sh/agnix --skill agnix"
+    },
+    {
+      "repo": "kyy-logs/code-review-gate-skill",
+      "skillCount": 1,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add kyy-logs/code-review-gate-skill --skill code-review-gate"
+    },
+    {
+      "repo": "QuZhan51496/paper2anything",
+      "skillCount": 3,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add QuZhan51496/paper2anything --skill paper2html"
+    },
+    {
+      "repo": "mxyhi/ok-skills",
+      "skillCount": 18,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add mxyhi/ok-skills --skill ax"
+    },
+    {
+      "repo": "bencium/bencium-marketplace",
+      "skillCount": 15,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add bencium/bencium-marketplace --skill design-qe"
+    },
+    {
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "skillCount": 68,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add AlpacaLabsLLC/skills-for-architects --skill learn"
+    },
+    {
+      "repo": "jamditis/claude-skills-journalism",
+      "skillCount": 77,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add jamditis/claude-skills-journalism --skill okf-wiki"
+    },
+    {
+      "repo": "kharmanskyi/open-steps",
+      "skillCount": 8,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add kharmanskyi/open-steps --skill os-ask-simple"
+    },
+    {
+      "repo": "OneWave-AI/claude-skills",
+      "skillCount": 147,
+      "categories": [
+        "memory",
+        "motion",
+        "docs",
+        "method",
+        "niche",
+        "research",
+        "growth",
+        "review",
+        "security",
+        "business",
+        "design"
+      ],
+      "install": "npx skills add OneWave-AI/claude-skills --skill scout"
+    },
+    {
+      "repo": "lukendeasy/open-diagram",
+      "skillCount": 2,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add lukendeasy/open-diagram --skill cloud-icons"
+    },
+    {
+      "repo": "twostraws/Swift-Testing-Agent-Skill",
+      "skillCount": 1,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add twostraws/Swift-Testing-Agent-Skill --skill swift-testing-pro"
+    },
+    {
+      "repo": "kelano86/what-if-animation",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add kelano86/what-if-animation"
+    },
+    {
+      "repo": "AvdLee/Swift-Testing-Agent-Skill",
+      "skillCount": 1,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add AvdLee/Swift-Testing-Agent-Skill --skill swift-testing-expert"
+    },
+    {
+      "repo": "Community-Access/accessibility-agents",
+      "skillCount": 113,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add Community-Access/accessibility-agents --skill wcag-aaa"
+    },
+    {
+      "repo": "twostraws/SwiftData-Agent-Skill",
+      "skillCount": 1,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add twostraws/SwiftData-Agent-Skill --skill swiftdata-pro"
+    },
+    {
+      "repo": "Gabson0x/bountyforge",
+      "skillCount": 22,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add Gabson0x/bountyforge --skill fizz"
+    },
+    {
+      "repo": "zapier/mcp",
+      "skillCount": 17,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add zapier/mcp --skill zapier-status"
+    },
+    {
+      "repo": "jabrena/plinth",
+      "skillCount": 124,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add jabrena/plinth --skill 200-agents-md"
+    },
+    {
+      "repo": "lllllllama/RigorPilot-Skills",
+      "skillCount": 11,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add lllllllama/RigorPilot-Skills --skill run-train"
+    },
+    {
+      "repo": "sanjay3290/ai-skills",
+      "skillCount": 25,
+      "categories": [
+        "growth",
+        "method",
+        "memory",
+        "motion",
+        "docs",
+        "security",
+        "research",
+        "design"
+      ],
+      "install": "npx skills add sanjay3290/ai-skills --skill gmail"
+    },
+    {
+      "repo": "pablo-mano/Obsidian-CLI-skill",
+      "skillCount": 1,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add pablo-mano/Obsidian-CLI-skill --skill obsidian-cli"
+    },
+    {
+      "repo": "currents-dev/playwright-best-practices-skill",
+      "skillCount": 1,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add currents-dev/playwright-best-practices-skill --skill playwright-best-practices"
+    },
+    {
+      "repo": "codepawl/creator-generalist",
+      "skillCount": 22,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add codepawl/creator-generalist --skill 2dg"
+    },
+    {
+      "repo": "tmchow/illo-skill",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add tmchow/illo-skill --skill illo"
+    },
+    {
+      "repo": "greptileai/skills",
+      "skillCount": 3,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add greptileai/skills --skill check-pr"
+    },
+    {
+      "repo": "databricks/databricks-agent-skills",
+      "skillCount": 40,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add databricks/databricks-agent-skills --skill databricks-apps"
+    },
+    {
+      "repo": "inhouseseo/superseo-skills",
+      "skillCount": 11,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add inhouseseo/superseo-skills --skill eeat-audit"
+    },
+    {
+      "repo": "obra/superpowers-lab",
+      "skillCount": 4,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add obra/superpowers-lab --skill mcp-cli"
+    },
+    {
+      "repo": "testdino-hq/playwright-skill",
+      "skillCount": 7,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add testdino-hq/playwright-skill --skill ci"
+    },
+    {
+      "repo": "hypnguyen1209/offensive-claude",
+      "skillCount": 35,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add hypnguyen1209/offensive-claude --skill ai-security"
+    },
+    {
+      "repo": "uizze/uizze",
+      "skillCount": 5,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add uizze/uizze --skill ui-radar"
+    },
+    {
+      "repo": "tobihagemann/turbo",
+      "skillCount": 76,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add tobihagemann/turbo --skill pr"
+    },
+    {
+      "repo": "oaustegard/claude-skills",
+      "skillCount": 117,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add oaustegard/claude-skills --skill bm25"
+    },
+    {
+      "repo": "cwinvestments/memstack",
+      "skillCount": 87,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add cwinvestments/memstack --skill echo"
+    },
+    {
+      "repo": "Eyadkelleh/awesome-skills-security",
+      "skillCount": 7,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add Eyadkelleh/awesome-skills-security --skill llm-testing"
+    },
+    {
+      "repo": "ryanbbrown/revealjs-skill",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add ryanbbrown/revealjs-skill --skill revealjs"
+    },
+    {
+      "repo": "arvindrk/extract-design-system",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add arvindrk/extract-design-system --skill extract-design-system"
+    },
+    {
+      "repo": "tudoumashu/ai-memory-skillpack",
+      "skillCount": 3,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add tudoumashu/ai-memory-skillpack --skill llm-wiki"
+    },
+    {
+      "repo": "hassancs91/claude-youtube-editor",
+      "skillCount": 7,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add hassancs91/claude-youtube-editor --skill make-tsx"
+    },
+    {
+      "repo": "MrBongoC/ai-iso-skill",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add MrBongoC/ai-iso-skill --skill iso-figure"
+    },
+    {
+      "repo": "LambdaTest/agent-skills",
+      "skillCount": 91,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add LambdaTest/agent-skills --skill geb-skill"
+    },
+    {
+      "repo": "pixijs/pixijs-skills",
+      "skillCount": 2,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add pixijs/pixijs-skills --skill pixijs"
+    },
+    {
+      "repo": "witt3rd/oh-my-hermes",
+      "skillCount": 1,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add witt3rd/oh-my-hermes"
+    },
+    {
+      "repo": "JetBrains/skills",
+      "skillCount": 75,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add JetBrains/skills --skill doc"
+    },
+    {
+      "repo": "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+      "skillCount": 9,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add syahiidkamil/AI-Agent-Software-Engineer-Atlas --skill deploy"
+    },
+    {
+      "repo": "referodesign/refero_skill",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add referodesign/refero_skill --skill refero-design"
+    },
+    {
+      "repo": "Pratiyush/llm-wiki",
+      "skillCount": 6,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add Pratiyush/llm-wiki --skill wiki-all"
+    },
+    {
+      "repo": "realmyang/MLView",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add realmyang/MLView --skill mlview"
+    },
+    {
+      "repo": "SupercmoHQ/superCMO-skills",
+      "skillCount": 22,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add SupercmoHQ/superCMO-skills --skill supercmo-setup"
+    },
+    {
+      "repo": "rrezartprebreza/spring-boot-skills",
+      "skillCount": 44,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add rrezartprebreza/spring-boot-skills --skill hateoas"
+    },
+    {
+      "repo": "Neeeophytee/finding-unknowns-skills",
+      "skillCount": 13,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add Neeeophytee/finding-unknowns-skills --skill change-quiz"
+    },
+    {
+      "repo": "LuminaBench/lumina-sfx",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add LuminaBench/lumina-sfx"
+    },
+    {
+      "repo": "millionco/debug-agent",
+      "skillCount": 1,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add millionco/debug-agent"
+    },
+    {
+      "repo": "lovisdotio/motion2code",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add lovisdotio/motion2code --skill motion2code"
+    },
+    {
+      "repo": "yucezerey/turkish-anti-ai-skill",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add yucezerey/turkish-anti-ai-skill"
+    },
+    {
+      "repo": "giuseppe-trisciuoglio/developer-kit",
+      "skillCount": 116,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add giuseppe-trisciuoglio/developer-kit --skill rag"
+    },
+    {
+      "repo": "petrkindlmann/qa-skills",
+      "skillCount": 49,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add petrkindlmann/qa-skills --skill qa-do"
+    },
+    {
+      "repo": "zxkane/aws-skills",
+      "skillCount": 6,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add zxkane/aws-skills --skill aws-mcp-setup"
+    },
+    {
+      "repo": "frankxai/awesome-motion-design-agent-skills",
+      "skillCount": 5,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add frankxai/awesome-motion-design-agent-skills --skill motion-director"
+    },
+    {
+      "repo": "semgrep/skills",
+      "skillCount": 3,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add semgrep/skills --skill semgrep"
+    },
+    {
+      "repo": "iart-ai/motion-design-skills",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add iart-ai/motion-design-skills"
+    },
+    {
+      "repo": "orwa-mahmoud/nightshift",
+      "skillCount": 17,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add orwa-mahmoud/nightshift --skill install-nightshift"
+    },
+    {
+      "repo": "AIDevGTM/gtm-cofounder",
+      "skillCount": 20,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add AIDevGTM/gtm-cofounder --skill 12-pricing"
+    },
+    {
+      "repo": "akin-ozer/cc-devops-skills",
+      "skillCount": 31,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add akin-ozer/cc-devops-skills --skill k8s-debug"
+    },
+    {
+      "repo": "alextnetto/res",
+      "skillCount": 1,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add alextnetto/res --skill reverse-engineering-saas"
+    },
+    {
+      "repo": "Encod3d-Sec/TORCH",
+      "skillCount": 54,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add Encod3d-Sec/TORCH --skill wiki"
+    },
+    {
+      "repo": "grafana/skills",
+      "skillCount": 53,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add grafana/skills --skill k6"
+    },
+    {
+      "repo": "KalarisLabs/research-agent-skills",
+      "skillCount": 115,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add KalarisLabs/research-agent-skills --skill esm"
+    },
+    {
+      "repo": "AlmogBaku/debug-skill",
+      "skillCount": 1,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add AlmogBaku/debug-skill --skill debugging-code"
+    },
+    {
+      "repo": "0xS4N4TG/papercut-explainer",
+      "skillCount": 9,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add 0xS4N4TG/papercut-explainer --skill papercut-qa"
+    },
+    {
+      "repo": "readwiseio/readwise-skills",
+      "skillCount": 12,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add readwiseio/readwise-skills --skill quiz"
+    },
+    {
+      "repo": "web-infra-dev/midscene-skills",
+      "skillCount": 4,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add web-infra-dev/midscene-skills --skill browser"
+    },
+    {
+      "repo": "antithesishq/antithesis-skills",
+      "skillCount": 4,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add antithesishq/antithesis-skills --skill antithesis-research"
+    },
+    {
+      "repo": "DaleSeo/korean-skills",
+      "skillCount": 1,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add DaleSeo/korean-skills"
+    },
+    {
+      "repo": "apify/awesome-skills",
+      "skillCount": 32,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add apify/awesome-skills --skill apify-ecommerce"
+    },
+    {
+      "repo": "ferdinandobons/brand-docs",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add ferdinandobons/brand-docs"
+    },
+    {
+      "repo": "MemTensor/skills-vote",
+      "skillCount": 2,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add MemTensor/skills-vote --skill skills-vote"
+    },
+    {
+      "repo": "iart-ai/explainer-video-skills",
+      "skillCount": 5,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add iart-ai/explainer-video-skills --skill wrapped-video"
+    },
+    {
+      "repo": "majiayu000/spellbook",
+      "skillCount": 77,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add majiayu000/spellbook --skill xray"
+    },
+    {
+      "repo": "bahayonghang/drawio-skills",
+      "skillCount": 2,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add bahayonghang/drawio-skills --skill drawio"
+    },
+    {
+      "repo": "intellectronica/agent-skills",
+      "skillCount": 21,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add intellectronica/agent-skills --skill tavily"
+    },
+    {
+      "repo": "calesthio/generative-media-skills",
+      "skillCount": 149,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add calesthio/generative-media-skills --skill hume-evi"
+    },
+    {
+      "repo": "qualixar/superlocalmemory",
+      "skillCount": 19,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add qualixar/superlocalmemory --skill superlocalmemory"
+    },
+    {
+      "repo": "RobLe3/cc-blender-skill",
+      "skillCount": 30,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add RobLe3/cc-blender-skill --skill wireframe-to-3d"
+    },
+    {
+      "repo": "Hazenix/interview-prep-skills",
+      "skillCount": 1,
+      "categories": [
+        "business"
+      ],
+      "install": "npx skills add Hazenix/interview-prep-skills --skill backend-interview-simulator"
+    },
+    {
+      "repo": "qdrant/skills",
+      "skillCount": 36,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add qdrant/skills --skill qdrant-edge"
+    },
+    {
+      "repo": "bowenliang123/markdown-exporter",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add bowenliang123/markdown-exporter"
+    },
+    {
+      "repo": "mblode/agent-skills",
+      "skillCount": 30,
+      "categories": [
+        "growth",
+        "docs",
+        "review",
+        "method",
+        "business",
+        "design",
+        "research",
+        "motion",
+        "niche"
+      ],
+      "install": "npx skills add mblode/agent-skills --skill seo"
+    },
+    {
+      "repo": "CSS-Electronics/can-bus-reverse-engineering-skills",
+      "skillCount": 3,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add CSS-Electronics/can-bus-reverse-engineering-skills --skill combine-dbc"
+    },
+    {
+      "repo": "coderabbitai/skills",
+      "skillCount": 6,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add coderabbitai/skills --skill coderabbit-config"
+    },
+    {
+      "repo": "dembrandt/dembrandt-skills",
+      "skillCount": 43,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add dembrandt/dembrandt-skills --skill app-shell"
+    },
+    {
+      "repo": "secondsky/claude-skills",
+      "skillCount": 141,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add secondsky/claude-skills --skill zod"
+    },
+    {
+      "repo": "kklimuk/docx-cli",
+      "skillCount": 4,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add kklimuk/docx-cli --skill docx-cli"
+    },
+    {
+      "repo": "199-biotechnologies/motion-dev-animations-skill",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add 199-biotechnologies/motion-dev-animations-skill"
+    },
+    {
+      "repo": "gokapso/agent-skills",
+      "skillCount": 4,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add gokapso/agent-skills --skill observe-whatsapp"
+    },
+    {
+      "repo": "mrpaidsocial/mrpaidsocial-video-editor-agent",
+      "skillCount": 21,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add mrpaidsocial/mrpaidsocial-video-editor-agent --skill video-qa"
+    },
+    {
+      "repo": "jdrhyne/agent-skills",
+      "skillCount": 20,
+      "categories": [
+        "growth",
+        "business",
+        "research",
+        "memory",
+        "method",
+        "docs",
+        "design",
+        "review"
+      ],
+      "install": "npx skills add jdrhyne/agent-skills --skill ga4"
+    },
+    {
+      "repo": "Sunwood-ai-labs/hyperframes-motion-reel-skill",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add Sunwood-ai-labs/hyperframes-motion-reel-skill"
+    },
+    {
+      "repo": "scarletkc/agents",
+      "skillCount": 10,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add scarletkc/agents --skill grok-cli"
+    },
+    {
+      "repo": "touchine-ojo/OJO-Design-Skills",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add touchine-ojo/OJO-Design-Skills --skill pixel-paper-editorial"
+    },
+    {
+      "repo": "trilwu/secskills",
+      "skillCount": 92,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add trilwu/secskills --skill abusing-adcs"
+    },
+    {
+      "repo": "ADScanPro/Claude-AD",
+      "skillCount": 8,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add ADScanPro/Claude-AD --skill acl-abuse"
+    },
+    {
+      "repo": "ArtemXTech/claude-code-obsidian-starter",
+      "skillCount": 4,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add ArtemXTech/claude-code-obsidian-starter --skill query"
+    },
+    {
+      "repo": "Digital-Process-Tools/claude-remember",
+      "skillCount": 1,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add Digital-Process-Tools/claude-remember --skill remember"
+    },
+    {
+      "repo": "GaZmagik/iso-24495",
+      "skillCount": 8,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add GaZmagik/iso-24495 --skill iso-24495-1"
+    },
+    {
+      "repo": "EveryInc/hands-on-deck",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add EveryInc/hands-on-deck --skill hands-on-deck"
+    },
+    {
+      "repo": "techygarg/lattice",
+      "skillCount": 32,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add techygarg/lattice --skill review"
+    },
+    {
+      "repo": "x-glacier/kali-pentest",
+      "skillCount": 1,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add x-glacier/kali-pentest --skill kali-pentest"
+    },
+    {
+      "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+      "skillCount": 61,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add FreekHeijting/Frappe_Claude_Skill_Package --skill frappe-core-api"
+    },
+    {
+      "repo": "Liamrjohnston/remotion-motion-graphics-skill",
+      "skillCount": 4,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add Liamrjohnston/remotion-motion-graphics-skill --skill motion-graphics"
+    },
+    {
+      "repo": "alexgreensh/repo-forensics",
+      "skillCount": 2,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add alexgreensh/repo-forensics --skill forensify"
+    },
+    {
+      "repo": "iflytek/iFly-Skills",
+      "skillCount": 1,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add iflytek/iFly-Skills --skill iflytek-pdf-image-ocr"
+    },
+    {
+      "repo": "canva-sdks/canva-skills",
+      "skillCount": 15,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add canva-sdks/canva-skills --skill canva-cli"
+    },
+    {
+      "repo": "MohamedAbdallah-14/unslop",
+      "skillCount": 5,
+      "categories": [
+        "growth"
+      ],
+      "install": "npx skills add MohamedAbdallah-14/unslop --skill unslop"
+    },
+    {
+      "repo": "uxpilot-ai/frontend-design-skill",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add uxpilot-ai/frontend-design-skill --skill ui-design"
+    },
+    {
+      "repo": "firecrawl/skills",
+      "skillCount": 21,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add firecrawl/skills --skill firecrawl-build"
+    },
+    {
+      "repo": "shaom/brand-to-design-md-skill",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add shaom/brand-to-design-md-skill --skill brand-to-design-md"
+    },
+    {
+      "repo": "jwynia/agent-skills",
+      "skillCount": 117,
+      "categories": [
+        "motion",
+        "method",
+        "security",
+        "docs",
+        "memory",
+        "growth",
+        "review",
+        "design",
+        "research",
+        "niche",
+        "business"
+      ],
+      "install": "npx skills add jwynia/agent-skills --skill document-to-narration"
+    },
+    {
+      "repo": "simbajigege/book2skills",
+      "skillCount": 27,
+      "categories": [
+        "memory",
+        "growth",
+        "method",
+        "docs",
+        "business",
+        "design"
+      ],
+      "install": "npx skills add simbajigege/book2skills --skill session-dream"
+    },
+    {
+      "repo": "SkyworkAI/Skywork-Skills",
+      "skillCount": 3,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add SkyworkAI/Skywork-Skills"
+    },
+    {
+      "repo": "camilleroux/genart-skill",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add camilleroux/genart-skill --skill genart"
+    },
+    {
+      "repo": "brave/brave-search-skills",
+      "skillCount": 13,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add brave/brave-search-skills --skill bx"
+    },
+    {
+      "repo": "CesiumGS/cesiumjs-skills",
+      "skillCount": 15,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add CesiumGS/cesiumjs-skills --skill cesiumjs-camera"
+    },
+    {
+      "repo": "ayoubben18/ab-method",
+      "skillCount": 34,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add ayoubben18/ab-method --skill pr"
+    },
+    {
+      "repo": "AgriciDaniel/skill-forge",
+      "skillCount": 9,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add AgriciDaniel/skill-forge --skill skill-forge"
+    },
+    {
+      "repo": "thedaviddias/skill-check",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add thedaviddias/skill-check --skill skill-check"
+    },
+    {
+      "repo": "smnandre/symfony-ux-skills",
+      "skillCount": 20,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add smnandre/symfony-ux-skills --skill turbo"
+    },
+    {
+      "repo": "zapier/connectors",
+      "skillCount": 30,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add zapier/connectors --skill clay"
+    },
+    {
+      "repo": "georgeguimaraes/elixir-agent-tools",
+      "skillCount": 5,
+      "categories": [
+        "niche"
+      ],
+      "install": "npx skills add georgeguimaraes/elixir-agent-tools --skill otp"
+    },
+    {
+      "repo": "raintree-technology/hig-doctor",
+      "skillCount": 14,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add raintree-technology/hig-doctor --skill hig-inputs"
+    },
+    {
+      "repo": "redis/agent-skills",
+      "skillCount": 14,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add redis/agent-skills --skill add-lens"
+    },
+    {
+      "repo": "motiondivision/ai-kit",
+      "skillCount": 1,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add motiondivision/ai-kit"
+    },
+    {
+      "repo": "mattgierhart/PRD-driven-context-engineering",
+      "skillCount": 48,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add mattgierhart/PRD-driven-context-engineering --skill prd-v05-technical-stack-selection"
+    },
+    {
+      "repo": "smerchek/claude-epub-skill",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add smerchek/claude-epub-skill --skill markdown-to-epub"
+    },
+    {
+      "repo": "yizhiyanhua-ai/skills-updater",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add yizhiyanhua-ai/skills-updater"
+    },
+    {
+      "repo": "molefrog/skills",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add molefrog/skills --skill react-pdf"
+    },
+    {
+      "repo": "UiPath/coder_eval",
+      "skillCount": 6,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add UiPath/coder_eval --skill ci"
+    },
+    {
+      "repo": "video-db/skills",
+      "skillCount": 6,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add video-db/skills --skill python"
+    },
+    {
+      "repo": "smartworldarafath/REA_Skill",
+      "skillCount": 148,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add smartworldarafath/REA_Skill --skill strix"
+    },
+    {
+      "repo": "ShadowSwaps/REA-Reconstruction-Companion",
+      "skillCount": 1,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add ShadowSwaps/REA-Reconstruction-Companion --skill rea-reconstruction-companion"
+    },
+    {
+      "repo": "Fangcun-AI/SkillWard",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add Fangcun-AI/SkillWard --skill skillward-audit-skill"
+    },
+    {
+      "repo": "incogbyte/android-reverse-engineering-claude-skill",
+      "skillCount": 1,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add incogbyte/android-reverse-engineering-claude-skill --skill android-reverse-engineering"
+    },
+    {
+      "repo": "incogbyte/iOS-reverse-engineering-claude-skill",
+      "skillCount": 1,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add incogbyte/iOS-reverse-engineering-claude-skill --skill ios-reverse-engineering"
+    },
+    {
+      "repo": "Nebutra/MinerU-Skill",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add Nebutra/MinerU-Skill --skill mineru"
+    },
+    {
+      "repo": "EnzeD/r3f-skills",
+      "skillCount": 11,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add EnzeD/r3f-skills --skill r3f-loaders"
+    },
+    {
+      "repo": "LearnPrompt/andrej-karpathy-skills",
+      "skillCount": 14,
+      "categories": [
+        "method"
+      ],
+      "install": "npx skills add LearnPrompt/andrej-karpathy-skills --skill karpathy-llm-wiki"
+    },
+    {
+      "repo": "praneybehl/llm-wiki-plugin",
+      "skillCount": 1,
+      "categories": [
+        "memory"
+      ],
+      "install": "npx skills add praneybehl/llm-wiki-plugin --skill llm-wiki"
+    },
+    {
+      "repo": "zero-lab-ai/skills",
+      "skillCount": 55,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add zero-lab-ai/skills --skill rag-surface-recon"
+    },
+    {
+      "repo": "Moddingflow/better-design",
+      "skillCount": 1,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add Moddingflow/better-design --skill better-design"
+    },
+    {
+      "repo": "EncidXVII/claude-reverse-engineering-skill",
+      "skillCount": 1,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add EncidXVII/claude-reverse-engineering-skill --skill reverse-engineering"
+    },
+    {
+      "repo": "tihanyin/REx-skill",
+      "skillCount": 1,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add tihanyin/REx-skill --skill reverse-engineering"
+    },
+    {
+      "repo": "SonarSource/sonarqube-agent-plugins",
+      "skillCount": 14,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add SonarSource/sonarqube-agent-plugins --skill sonar-login"
+    },
+    {
+      "repo": "doraemonkeys/claude-code-debug-mode",
+      "skillCount": 1,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add doraemonkeys/claude-code-debug-mode --skill debug-mode"
+    },
+    {
+      "repo": "squirrelscan/skills",
+      "skillCount": 13,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add squirrelscan/skills --skill seo-audit"
+    },
+    {
+      "repo": "hassan-algo/open-sesame",
+      "skillCount": 2,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add hassan-algo/open-sesame --skill net-pentest"
+    },
+    {
+      "repo": "mastra-ai/skills",
+      "skillCount": 2,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add mastra-ai/skills --skill mastra"
+    },
+    {
+      "repo": "mukul975/Threatswarm",
+      "skillCount": 5,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add mukul975/Threatswarm --skill wordlists"
+    },
+    {
+      "repo": "frendysanusi/agent-pentest-skills",
+      "skillCount": 1,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add frendysanusi/agent-pentest-skills --skill pentest"
+    },
+    {
+      "repo": "tornikeo/declaude",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add tornikeo/declaude"
+    },
+    {
+      "repo": "clerk/skills",
+      "skillCount": 23,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add clerk/skills --skill clerk"
+    },
+    {
+      "repo": "Wtrwx/vesper",
+      "skillCount": 1,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add Wtrwx/vesper --skill vesper-ios"
+    },
+    {
+      "repo": "W4L33Dx/Cyber-Monster",
+      "skillCount": 147,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add W4L33Dx/Cyber-Monster --skill xxe"
+    },
+    {
+      "repo": "robonuggets/excalidraw-skill",
+      "skillCount": 1,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add robonuggets/excalidraw-skill --skill excalidraw"
+    },
+    {
+      "repo": "robonuggets/skill-creator-plus",
+      "skillCount": 1,
+      "categories": [
+        "start"
+      ],
+      "install": "npx skills add robonuggets/skill-creator-plus"
+    },
+    {
+      "repo": "UseOSINT/Skills",
+      "skillCount": 27,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add UseOSINT/Skills --skill useosint"
+    },
+    {
+      "repo": "assafkip/investigators-copilot",
+      "skillCount": 5,
+      "categories": [
+        "research"
+      ],
+      "install": "npx skills add assafkip/investigators-copilot --skill geo-sleuth"
+    },
+    {
+      "repo": "superagent-ai/skills",
+      "skillCount": 14,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add superagent-ai/skills --skill hacker"
+    },
+    {
+      "repo": "yoanbernabeu/supabase-pentest-skills",
+      "skillCount": 24,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add yoanbernabeu/supabase-pentest-skills --skill supabase-report"
+    },
+    {
+      "repo": "aladicf/better-web-ui",
+      "skillCount": 30,
+      "categories": [
+        "design"
+      ],
+      "install": "npx skills add aladicf/better-web-ui --skill a11y"
+    },
+    {
+      "repo": "convex/agent-skills",
+      "skillCount": 31,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add convex/agent-skills --skill convex"
+    },
+    {
+      "repo": "qodo-ai/qodo-skills",
+      "skillCount": 9,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add qodo-ai/qodo-skills --skill qodo-setup"
+    },
+    {
+      "repo": "rivet-dev/skills",
+      "skillCount": 9,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add rivet-dev/skills --skill rivet-actors"
+    },
+    {
+      "repo": "pale-knight/redteam-skill",
+      "skillCount": 13,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add pale-knight/redteam-skill --skill k8s"
+    },
+    {
+      "repo": "gl0bal01/malware-analysis-claude-skills",
+      "skillCount": 5,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add gl0bal01/malware-analysis-claude-skills --skill malware-triage"
+    },
+    {
+      "repo": "crewAIInc/skills",
+      "skillCount": 10,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add crewAIInc/skills --skill ask-docs"
+    },
+    {
+      "repo": "SlideSpeak/slide-design-skill",
+      "skillCount": 9,
+      "categories": [
+        "docs"
+      ],
+      "install": "npx skills add SlideSpeak/slide-design-skill --skill opex"
+    },
+    {
+      "repo": "amplitude/mcp-marketplace",
+      "skillCount": 38,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add amplitude/mcp-marketplace --skill taxonomy"
+    },
+    {
+      "repo": "SubhiSec/claude-ai-cyber-security-skills",
+      "skillCount": 28,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add SubhiSec/claude-ai-cyber-security-skills --skill 13-xss"
+    },
+    {
+      "repo": "cypress-io/ai-toolkit",
+      "skillCount": 5,
+      "categories": [
+        "review"
+      ],
+      "install": "npx skills add cypress-io/ai-toolkit --skill cypress-tap"
+    },
+    {
+      "repo": "betab0t/skills",
+      "skillCount": 1,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add betab0t/skills --skill gdb"
+    },
+    {
+      "repo": "Liberty91LTD/cti-skills",
+      "skillCount": 76,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add Liberty91LTD/cti-skills --skill ach"
+    },
+    {
+      "repo": "Garyson26/Trident-SecOps-Skills",
+      "skillCount": 24,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add Garyson26/Trident-SecOps-Skills --skill devsecops"
+    },
+    {
+      "repo": "digitalocean-labs/do-app-platform-skills",
+      "skillCount": 12,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add digitalocean-labs/do-app-platform-skills --skill spaces"
+    },
+    {
+      "repo": "Masriyan/Claude-Code-CyberSecurity-Skill",
+      "skillCount": 22,
+      "categories": [
+        "security"
+      ],
+      "install": "npx skills add Masriyan/Claude-Code-CyberSecurity-Skill --skill 01-recon-osint"
+    },
+    {
+      "repo": "dbos-inc/agent-skills",
+      "skillCount": 6,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add dbos-inc/agent-skills --skill dbos-java"
+    },
+    {
+      "repo": "meta-pytorch/skills",
+      "skillCount": 5,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add meta-pytorch/skills --skill abi-stable"
+    },
+    {
+      "repo": "OpenArt-AI/skills",
+      "skillCount": 10,
+      "categories": [
+        "motion"
+      ],
+      "install": "npx skills add OpenArt-AI/skills --skill pgc"
+    },
+    {
+      "repo": "elastic/integration-skills",
+      "skillCount": 15,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add elastic/integration-skills --skill cel-programs"
+    },
+    {
+      "repo": "sumsub/agent-skills",
+      "skillCount": 28,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add sumsub/agent-skills --skill sumsub-api-auth"
+    },
+    {
+      "repo": "Couchbase-Ecosystem/agent-skills",
+      "skillCount": 11,
+      "categories": [
+        "cloud"
+      ],
+      "install": "npx skills add Couchbase-Ecosystem/agent-skills --skill review-skill"
+    }
+  ]
+}
