@@ -40,3 +40,21 @@ export function CopyPrimary({ cmd, label = "Copy install command" }: { cmd: stri
     </button>
   );
 }
+
+/** Small copy button on skill cards: copies `npx skills add {repo}`. */
+export function CopyInstall({ cmd }: { cmd: string }) {
+  const [done, setDone] = useState(false);
+  async function copy(e: React.MouseEvent) {
+    e.preventDefault();
+    try {
+      await navigator.clipboard.writeText(cmd);
+      setDone(true);
+      setTimeout(() => setDone(false), 1600);
+    } catch { /* clipboard blocked */ }
+  }
+  return (
+    <button type="button" className="skill-copy" onClick={copy} title={cmd} aria-label={`Sao chép lệnh cài: ${cmd}`}>
+      {done ? "Đã sao chép ✓" : "Sao chép lệnh cài"}
+    </button>
+  );
+}

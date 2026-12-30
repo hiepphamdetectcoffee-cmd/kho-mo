@@ -8,6 +8,7 @@ import { Hero, type Slide } from "@/components/Hero";
 import { Grid } from "@/components/AppTile";
 import type { App } from "@/lib/github";
 import { catalogAll, catalogFeatured, catalogPlatform, catalogSponsored } from "@/lib/catalog";
+import { loadCollection } from "@/lib/collections";
 import { PLATFORMS, PLATFORM_ORDER, type PlatformId } from "@/lib/platforms";
 import { AdSlot } from "@/components/AdSlot";
 
@@ -32,6 +33,8 @@ export default async function Home() {
   const heroSlides = slides.map((s) => ({ ...s, title: s.title.replace("{count}", total) }));
   const picks = catalogFeatured(8);
   const sponsored = catalogSponsored(4);
+  const skills = (await loadCollection("agent-skills")).slice(0, 8);
+  const skillTotal = (await loadCollection("agent-skills")).length;
   return (
     <>
       <JsonLd data={itemListSchema("App mã nguồn mở nổi bật", lists.flat(), "/")} />
@@ -48,6 +51,15 @@ export default async function Home() {
         <section className="sec" id="picks">
           <div className="sec-h"><h2>Repo Xịn chọn lọc</h2></div>
           <Grid apps={picks} />
+        </section>
+      )}
+      {skills.length > 0 && (
+        <section className="sec" id="skill-ai">
+          <div className="sec-h">
+            <h2>Skill AI</h2>
+            <Link className="link" href="/agent-skills">Xem {skillTotal.toLocaleString("vi-VN")} repo skill</Link>
+          </div>
+          <Grid apps={skills} bare />
         </section>
       )}
       {PLATFORM_ORDER.map((id, k) => (

@@ -21,6 +21,7 @@ import { appDescription, appSchema, breadcrumbSchema, platformList } from "@/lib
 import { appPlatform, PLATFORM_BG } from "@/lib/icon";
 import { AppIcon } from "@/components/AppIcon";
 import { CopyCommand, CopyPrimary } from "@/components/CopyCommand";
+import { isSkillRepo, skillInstallCmd } from "@/lib/skills";
 import { ReleasesModal } from "@/components/ReleasesModal";
 import { BackButton } from "@/components/BackButton";
 import { Markdown } from "@/components/Markdown";
@@ -60,7 +61,7 @@ export async function generateMetadata({ params }: { params: Promise<{ owner: st
     authors: [{ name: app.owner, url: `/developer/${app.owner}` }],
     // repos with no license/release stay reachable but aren't pushed into the index
     robots: app.license || SITE.products.some((r) => r.toLowerCase() === app.fullName.toLowerCase()) ? { index: true, follow: true } : { index: false, follow: true },
-    openGraph: { type: "website", url: path, title: `${app.name}${where}`, description, images: ["/og-repoxin-3046.png"] },
+    openGraph: { type: "website", url: path, title: `${app.name}${where}`, description, images: ["/og-repoxin-3808.png"] },
     twitter: { card: "summary_large_image", title: `${app.name}${where}`, description },
   };
 }
@@ -246,6 +247,14 @@ export default async function AppPage({ params }: { params: Promise<{ owner: str
                 <span className="tx"><b>Download ZIP</b><span>Latest source, no git needed</span></span>
                 <span className="go"><Icon n="download" size={18} /></span>
               </a>
+            </section>
+          )}
+
+          {!held && isSkillRepo(catalogGet(app.fullName) ?? app) && (
+            <section className="card pad o3">
+              <h2 className="h2" style={{ fontSize: 16, marginBottom: 4 }}>Cài skill AI</h2>
+              <p className="res-note">Skill cho trợ lý lập trình AI. Đọc kỹ nội dung skill trước khi cài vì skill có thể chạy code trên máy bạn.</p>
+              <CopyCommand manager="npx" cmd={skillInstallCmd(app.fullName)} />
             </section>
           )}
 

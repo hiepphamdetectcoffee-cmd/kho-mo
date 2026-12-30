@@ -1,5 +1,6 @@
 import { catalogAll } from "./catalog";
 import type { App } from "./github";
+import { SKILL_TOPICS } from "./skills";
 /** Sidebar collections that are not a platform: matched by GitHub topic, since most have no installer. */
 export const COLLECTIONS = {
   "command-line": {
@@ -11,10 +12,10 @@ export const COLLECTIONS = {
   },
   "agent-skills": {
     path: "/agent-skills",
-    title: "Skills for AI agents",
-    description: "Open-source skills for AI coding agents such as Claude Code and Codex: reusable instructions and scripts you add to your agent.",
-    topics: ["agent-skills", "claude-skills", "claude-code-skills", "codex-skills"],
-    minStars: 500,
+    title: "Skill AI",
+    description: "Kho skill cho trợ lý lập trình AI như Claude Code và Codex: hướng dẫn, quy trình và script dùng lại được, cài bằng một lệnh npx.",
+    topics: SKILL_TOPICS,
+    minStars: 0,
   },
 };
 export type CollectionId = keyof typeof COLLECTIONS;

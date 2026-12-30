@@ -7,6 +7,8 @@ import { autoCategories, CATEGORIES } from "@/lib/categories";
 import { AppIcon } from "./AppIcon";
 import { LicenseShield } from "@/components/LicenseShield";
 import { Icon } from "./Icon";
+import { isSkillRepo, skillInstallCmd } from "@/lib/skills";
+import { CopyInstall } from "./CopyCommand";
 
 function badges(app: App): { text: string; cls: string }[] {
   const out: { text: string; cls: string }[] = [];
@@ -37,7 +39,9 @@ export function AppTile({ app, platform, bare }: { app: App; platform?: Platform
       <span className="v">{app.version ?? `★ ${compact(app.stars)}`}</span>
       <span className="c">{app.version ? `★ ${compact(app.stars)} · ` : ""}<span translate="no">{app.language ?? app.license}</span></span>
       {cat !== "other" && <span className="cat-bdg"><Icon n={CATEGORIES[cat].icon} />{CATEGORIES[cat].label}</span>}
+      {isSkillRepo(app) && <span className="bdg"><i className="skill-bdg">Skill AI</i></span>}
       {bs.length > 0 && <span className="bdg">{bs.map((b) => <i key={b.text} className={b.cls}>{b.text}</i>)}</span>}
+      {isSkillRepo(app) && <CopyInstall cmd={skillInstallCmd(app.fullName)} />}
     </div>
   );
 }

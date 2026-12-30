@@ -6,6 +6,7 @@ import { AppIcon } from "@/components/AppIcon";
 import { catalogCategoryCounts, catalogCount } from "@/lib/catalog";
 import { CATEGORIES, CATEGORY_ORDER } from "@/lib/categories";
 import { PLATFORMS, PLATFORM_ORDER } from "@/lib/platforms";
+import { loadCollection } from "@/lib/collections";
 
 export const metadata: Metadata = { title: "App categories", description: "Open-source apps by category (AI, developer tools, music & video, privacy and more) and by platform: Android, iOS, Windows, macOS, Linux and web.", alternates: { canonical: "/categories" } };
 
@@ -14,11 +15,18 @@ export const revalidate = 3600; // admin changes show up at once: the admin acti
 export default async function Categories() {
   await ensureRuntime();
   const counts = catalogCategoryCounts();
+  const skillCount = (await loadCollection("agent-skills")).length;
   return (
     <>
       <section className="sec" style={{ marginTop: 24 }}>
         <div className="sec-h"><h1>App categories</h1></div>
         <div className="cat-grid">
+          <Link href="/agent-skills" className="card cat-tile">
+            <span className="cat-ic cat-glyph" style={{ background: "#2451e6" }}><Icon n="sparkle" /></span>
+            <span className="t">Skill AI</span>
+            <span className="c">{skillCount.toLocaleString("vi-VN")} repo skill</span>
+            <span className="go"><Icon n="right" size={18} /></span>
+          </Link>
           {CATEGORY_ORDER.filter((id) => counts[id]).map((id) => (
             <Link key={id} href={`/category/${id}`} className="card cat-tile">
               <span className="cat-ic cat-glyph" style={{ background: CATEGORIES[id].bg }}><Icon n={CATEGORIES[id].icon} /></span>

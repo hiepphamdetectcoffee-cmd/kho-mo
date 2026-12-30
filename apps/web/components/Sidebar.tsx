@@ -21,7 +21,7 @@ const ITEMS = [
   { href: "/platform/linux", icon: "linux", label: "Linux" },
   { href: "/platform/web", icon: "web", label: "Web tự host" },
   { href: "/command-line", icon: "terminal", label: "Dòng lệnh" },
-  { href: "/agent-skills", icon: "sparkle", label: "Kỹ năng AI agent" },
+  { href: "/agent-skills", icon: "sparkle", label: "Skill AI" },
   { href: "/guides", icon: "book", label: "Hướng dẫn" },
 ];
 

@@ -20,7 +20,7 @@ const base: Metadata = {
   creator: "Repo Xịn",
   publisher: "Repo Xịn",
   formatDetection: { telephone: false, email: false, address: false },
-  openGraph: { type: "website", siteName: SITE.name, locale: "vi_VN", url: "/", images: ["/og-repoxin-3046.png"] },
+  openGraph: { type: "website", siteName: SITE.name, locale: "vi_VN", url: "/", images: ["/og-repoxin-3808.png"] },
   twitter: { card: "summary_large_image" },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   category: "technology",

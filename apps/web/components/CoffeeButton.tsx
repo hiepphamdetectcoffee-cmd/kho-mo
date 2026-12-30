@@ -70,7 +70,7 @@ export function CoffeeButton() {
             <span className="coffee-pill">Repo Xịn</span>
             <h2 id="coffee-title">Mời một ly cà phê</h2>
             <p className="coffee-desc">
-              3.046 app mã nguồn mở, cập nhật mỗi ngày. Thấy hữu ích, mời Sườn studio một ly nhé.
+              3.808 app mã nguồn mở, cập nhật mỗi ngày. Thấy hữu ích, mời Sườn studio một ly nhé.
             </p>
             <div className="coffee-qr">
               {/* eslint-disable-next-line @next/next/no-img-element */}

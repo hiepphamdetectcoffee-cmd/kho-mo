@@ -58,7 +58,7 @@ export function MobileNav() {
               <Link href="/get-app" className="get">Repo Xịn trên web <Icon n="download" size={18} /></Link>
               <Link href="/sponsor">Quảng cáo cùng Sườn studio <Icon n="heart" size={18} /></Link>
               <Link href="/command-line">Command-line tools</Link>
-              <Link href="/agent-skills">AI agent skills</Link>
+              <Link href="/agent-skills">Skill AI</Link>
               <Link href="/about">Giới thiệu Repo Xịn</Link>
               <Link href="/submit">Submit an app</Link>
               <Link href="/privacy">Privacy</Link>

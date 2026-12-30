@@ -973,3 +973,8 @@ body{background:
 .filter-label{display:inline-flex;align-items:center;height:34px;font-size:13px;font-weight:700;color:var(--text-2);white-space:nowrap;min-width:76px}
 .filter-count{display:inline-flex;align-items:center;height:34px;font-size:14px;font-weight:600;color:var(--text)}
 .filter-clear{color:#fff;background:var(--accent)}
+.bdg .skill-bdg{background:color-mix(in srgb,var(--lime) 45%,transparent);color:var(--text)}
+.skill-copy{position:relative;z-index:2;margin-top:10px;padding:7px 12px;border-radius:999px;border:1px solid var(--surface-3);background:var(--surface);color:var(--text);font-size:12.5px;font-weight:600;cursor:pointer}
+.skill-copy:hover{background:var(--surface-2)}
+.skill-search{display:flex;align-items:center;gap:8px;margin:14px 0 4px;max-width:560px}
+.skill-search input{flex:1;min-width:0;padding:10px 14px;border-radius:999px;border:1px solid var(--surface-3);background:var(--surface);color:var(--text);font-size:15px}
