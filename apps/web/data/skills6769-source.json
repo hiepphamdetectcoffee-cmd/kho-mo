@@ -3,12 +3,12 @@
   "skillsJson": "https://www.6769skills.com/skills.json",
   "generated": "2026-12-28",
   "note": "skills.json là catalog công khai cho AI agent (robots.txt: Allow /, Content-Signal search=yes, ai-train=no, use=reference). Gom skill theo repo GitHub; metadata lấy từ GitHub GraphQL. Cài skill: npx skills add {repo}. Chạy lại: npm run import:6769skills (apps/web).",
-  "fetchedAt": "2026-12-30T05:24:27.107Z",
+  "fetchedAt": "2026-12-30T12:31:47.781Z",
   "skillCount": 16837,
   "repoCount": 791,
-  "duplicateCount": 11,
-  "addedCount": 779,
-  "addedSkillCount": 16736,
+  "duplicateCount": 789,
+  "addedCount": 0,
+  "addedSkillCount": 0,
   "notFoundCount": 0,
   "categories": [
     {
