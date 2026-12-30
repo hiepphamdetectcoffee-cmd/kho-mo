@@ -38,6 +38,7 @@ import { fileURLToPath } from "node:url";
 const WEB_DIR = join(dirname(fileURLToPath(import.meta.url)), "..");
 const CATALOG_PATH = join(WEB_DIR, "data", "catalog.json");
 const SOURCE_PATH = join(WEB_DIR, "data", "skills6769-source.json");
+const SKILLS_PATH = join(WEB_DIR, "data", "skills6769.json");
 const CACHE_PATH = join(tmpdir(), "repoxin-6769skills-cache.json");
 const SKILLS_URL = "https://www.6769skills.com/skills.json";
 const SOURCE_URL = "https://www.6769skills.com/vi/library/";
@@ -308,6 +309,16 @@ async function main() {
   }
   const now = new Date().toISOString();
   writeFileSync(CATALOG_PATH, JSON.stringify({ generatedAt: now, apps }));
+  // Dữ liệu từng skill cho mục /agent-skills (tính theo skill, chia chuyên mục như trang gốc).
+  writeFileSync(
+    SKILLS_PATH,
+    JSON.stringify({
+      generated: data.generated,
+      categories: data.categories.map((c) => c.id),
+      fields: ["name", "repo", "cat", "desc", "stars", "pushed", "kind"],
+      skills: skills.map((s) => [s.name, s.repo, s.cat, s.desc, s.stars, s.pushed, s.kind]),
+    }),
+  );
   writeFileSync(
     SOURCE_PATH,
     JSON.stringify(

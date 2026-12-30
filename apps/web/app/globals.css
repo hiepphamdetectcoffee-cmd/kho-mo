@@ -978,3 +978,15 @@ body{background:
 .skill-copy:hover{background:var(--surface-2)}
 .skill-search{display:flex;align-items:center;gap:8px;margin:14px 0 4px;max-width:560px}
 .skill-search input{flex:1;min-width:0;padding:10px 14px;border-radius:999px;border:1px solid var(--surface-3);background:var(--surface);color:var(--text);font-size:15px}
+.skill-cats{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.skill-cats .chip{gap:6px}.skill-cats .chip b{font-weight:700;opacity:.75}
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:var(--gap);margin-top:14px}
+.skill-card{display:flex;flex-direction:column;padding:16px;border:1px solid var(--surface-2)}
+.skill-card-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.skill-card-h h3{font-size:16px;font-weight:700;color:var(--text);overflow-wrap:anywhere}
+.skill-stars{flex:none;font-size:13px;font-weight:600;color:var(--text-2)}
+.skill-desc{flex:1;margin-top:8px;font-size:14px;line-height:20px;color:var(--text-2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.skill-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+.skill-repo{font-size:13px;color:var(--accent);overflow-wrap:anywhere}
+.skill-card .skill-copy{align-self:flex-start}
+.skill-pager{margin-top:18px;align-items:center}
